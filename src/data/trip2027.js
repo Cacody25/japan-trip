@@ -10,7 +10,7 @@ export const cityTone = {
 };
 
 // One keyword per day. Empty means the day is still open.
-// Feb 25–Mar 2 Tokyo, Mar 3–6 Osaka, Mar 7–10 Tokyo.
+// Feb 25–Mar 2 Tokyo, Mar 3–7 Osaka, Mar 8–10 Tokyo.
 export const days2027 = [
   {
     date: "2027-02-25",
@@ -332,15 +332,15 @@ export const days2027 = [
       },
     ],
   },
+  { date: "2027-03-07", city: "Osaka", keyword: "", title: "", note: "", stops: [] },
   {
-    date: "2027-03-07",
+    date: "2027-03-08",
     city: "Tokyo",
     keyword: "Tokyo",
     title: "Back to Tokyo",
-    note: "Return from Osaka. The finisher days are still open.",
+    note: "Train back from Osaka.",
     stops: [],
   },
-  { date: "2027-03-08", city: "Tokyo", keyword: "", title: "", note: "", stops: [] },
   {
     date: "2027-03-09",
     city: "Tokyo",
@@ -438,8 +438,8 @@ export const daysByDate = Object.fromEntries(days2027.map((day) => [day.date, da
 
 export const legs = [
   { city: "Tokyo", start: "2027-02-25", end: "2027-03-02" },
-  { city: "Osaka", start: "2027-03-03", end: "2027-03-06" },
-  { city: "Tokyo", start: "2027-03-07", end: "2027-03-10" },
+  { city: "Osaka", start: "2027-03-03", end: "2027-03-07" },
+  { city: "Tokyo", start: "2027-03-08", end: "2027-03-10" },
 ];
 
 export function parseTripDate(iso) {
