@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 
 export default function Layout() {
   const { pathname } = useLocation();
-  const isHome = pathname === "/";
+  const isHome = pathname === "/" || pathname === "/2026";
 
   return (
     <div className="relative min-h-[100dvh] bg-background text-foreground">

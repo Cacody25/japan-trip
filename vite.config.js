@@ -23,7 +23,7 @@ function githubPagesFallback() {
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Japan 2026</title>
+    <title>Japan 2027</title>
     <script>
       (function () {
         var pathSegmentsToKeep = ${segments};

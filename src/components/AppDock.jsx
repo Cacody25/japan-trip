@@ -5,7 +5,7 @@ import { appIcons } from "@/data/apps";
 
 export default function AppDock() {
   const { pathname } = useLocation();
-  if (pathname === "/") return null;
+  if (pathname === "/" || pathname === "/2026") return null;
 
   const current = appIcons.find((app) => app.to === pathname);
 
@@ -13,7 +13,7 @@ export default function AppDock() {
     <nav className="fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2">
       <div className="mx-auto flex w-full max-w-[420px] items-center gap-3 rounded-full border border-white/10 bg-[#0b0c10]/88 px-2 py-2 shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-xl">
         <Link
-          to="/"
+          to="/2026"
           aria-label="Home"
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-vermilion/20 text-foreground transition-colors hover:bg-vermilion/30"
         >

@@ -5,7 +5,7 @@ import {
   Music,
   Wine,
   Zap,
-  Ghost,
+  Package,
   Camera,
   NotebookPen,
   Languages,
@@ -75,8 +75,8 @@ export const appIcons = [
   },
   {
     to: "/halloween",
-    label: "Halloween!",
-    Icon: Ghost,
+    label: "Packs!",
+    Icon: Package,
     color: "#F07A28",
   },
   {

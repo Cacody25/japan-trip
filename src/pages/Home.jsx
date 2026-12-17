@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { appIcons, dockApps } from "@/data/apps";
 import { trip } from "@/data/itinerary";
+import TripSwitch from "@/components/TripSwitch";
 
 function AppTile({ app, showLabel = true }) {
   const { to, label, Icon, color } = app;
@@ -69,6 +70,9 @@ export default function Home() {
       />
 
       <div className="relative mx-auto flex w-full max-w-[420px] flex-col">
+        <div className="flex justify-center pt-4">
+          <TripSwitch current="2026" />
+        </div>
         <header className="pt-6 text-center">
           <div className="grid grid-cols-2 gap-4">
             {CLOCKS.map((clock) => {
