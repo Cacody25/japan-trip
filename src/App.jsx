@@ -7,6 +7,7 @@ import Home from "@/pages/Home";
 import Home2027 from "@/pages/Home2027";
 import Days from "@/pages/Days";
 import Food from "@/pages/Food";
+import Food2027 from "@/pages/Food2027";
 import MomAndPop from "@/pages/MomAndPop";
 import JazzCafes from "@/pages/JazzCafes";
 import Bars from "@/pages/Bars";
@@ -21,6 +22,7 @@ import Translate from "@/pages/Translate";
 import Table from "@/pages/Table";
 import Watches from "@/pages/Watches";
 import MapPage from "@/pages/MapPage";
+import OsakaMapPage from "@/pages/OsakaMapPage";
 
 const baseUrl = import.meta.env.BASE_URL ?? "/";
 const basename = baseUrl === "/" ? undefined : baseUrl.replace(/\/$/, "");
@@ -35,6 +37,7 @@ function App() {
           <Route path="/2026" element={<Home />} />
           <Route path="/days" element={<Days />} />
           <Route path="/food" element={<Food />} />
+          <Route path="/food-2027" element={<Food2027 />} />
           <Route path="/mom-and-pop" element={<MomAndPop />} />
           <Route path="/jazz-cafes" element={<JazzCafes />} />
           <Route path="/bars" element={<Bars />} />
@@ -45,6 +48,7 @@ function App() {
           <Route path="/intro" element={<Intro />} />
           <Route path="/check-in" element={<CheckIn />} />
           <Route path="/map" element={<MapPage />} />
+          <Route path="/map-osaka" element={<OsakaMapPage />} />
           <Route path="/notes" element={<Notes />} />
           <Route path="/translate" element={<Translate />} />
           <Route path="/table" element={<Table />} />

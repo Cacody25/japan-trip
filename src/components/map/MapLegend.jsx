@@ -1,12 +1,13 @@
 import React from "react";
 import { PLACE_KINDS } from "@/data/mapPlaces";
 
-const ORDER = ["stay", "sight", "nature", "shop", "food", "bar", "watch", "skin", "record", "bookoff", "shrine", "temple", "gundam", "speakeasy", "coin"];
+const ORDER = ["stay", "sight", "nature", "shop", "poke", "food", "bar", "watch", "skin", "record", "bookoff", "shrine", "temple", "gundam", "speakeasy", "coin"];
 
-export default function MapLegend({ count }) {
+export default function MapLegend({ count, kinds }) {
+  const order = kinds ?? ORDER.filter((key) => key !== "poke");
   return (
     <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-      {ORDER.map((key) => (
+      {order.map((key) => (
         <span
           key={key}
           className="flex items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-muted-foreground"

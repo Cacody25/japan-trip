@@ -1,6 +1,6 @@
 export const trip2027 = {
   name: "Japan 2.0",
-  range: "Feb 25 — Mar 10",
+  range: "Feb 24 — Mar 10",
   year: 2027,
 };
 
@@ -10,18 +10,18 @@ export const cityTone = {
 };
 
 // One keyword per day. Empty means the day is still open.
-// Feb 25–Mar 2 Tokyo, Mar 3–7 Osaka, Mar 8–10 Tokyo.
+// Feb 24–25 Tokyo, Feb 26–Mar 2 Osaka, Mar 3–10 Tokyo.
 export const days2027 = [
   {
-    date: "2027-02-25",
+    date: "2027-02-24",
     city: "Tokyo",
     keyword: "Fly",
     title: "Fly out",
-    note: "Fly out Thursday. You land Friday night.",
+    note: "Fly out Wednesday. You land Thursday night.",
     stops: [],
   },
   {
-    date: "2027-02-26",
+    date: "2027-02-25",
     city: "Tokyo",
     keyword: "Shinjuku",
     title: "Shinjuku",
@@ -50,7 +50,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-02-27",
+    date: "2027-03-06",
     city: "Tokyo",
     keyword: "Shibuya",
     chef: "Kobe",
@@ -160,7 +160,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-01",
+    date: "2027-03-04",
     city: "Tokyo",
     keyword: "Akiba",
     chef: "Michiba",
@@ -206,12 +206,12 @@ export const days2027 = [
         title: "Hibiya Rokusantei (日比谷ろくさん亭)",
         kind: "food",
         detail:
-          "Michiba Rokusan’s soba kaiseki, same dinner as the first trip. Tokyo Midtown Hibiya 3F, 1-1-2 Yurakucho, connected to Hibiya Station. Leave Akihabara around 6:00 — Hibiya Line, one stop. About 25 seats. Dinner 17:30–21:00, last order 20:30. Closed Wednesday, so this Monday is an open night. Rokuzan Tasting Course ¥13,000. Drinks about ¥1,500. Service ¥1,450 (10%). About ¥15,950. Not booked yet. Call 03-6812-7123.",
+          "Michiba Rokusan’s soba kaiseki, same dinner as the first trip. Tokyo Midtown Hibiya 3F, 1-1-2 Yurakucho, connected to Hibiya Station. Leave Akihabara around 6:00 — Hibiya Line, one stop. About 25 seats. Dinner 17:30–21:00, last order 20:30. Closed Wednesday, so this Thursday is an open night. Rokuzan Tasting Course ¥13,000. Drinks about ¥1,500. Service ¥1,450 (10%). About ¥15,950. Not booked yet. Call 03-6812-7123.",
       },
     ],
   },
   {
-    date: "2027-02-28",
+    date: "2027-03-07",
     city: "Tokyo",
     keyword: "Akasaka",
     chef: "Sakai",
@@ -246,7 +246,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-02",
+    date: "2027-03-05",
     city: "Tokyo",
     keyword: "Akasaka",
     chef: "Chen",
@@ -258,31 +258,60 @@ export const days2027 = [
         title: "Akasaka Shisen Hanten (赤坂四川飯店)",
         kind: "food",
         detail:
-          "Chen Kenichi’s family restaurant, now run by his son Chen Kentaro. Order Chen’s mapo tofu. Zenkoku Ryokan Kaikan 5F/6F, 2-5-5 Hirakawacho — about 3 minutes from Nagatacho Station Exit 4. Dinner 17:00–22:00, last order 21:00. Closed Mondays, so this Tuesday works. Standard Multi-Course ¥11,000. Drinks about ¥1,400. Service ¥1,240 (10%). About ¥13,640. Not booked yet. Call 03-3263-9371.",
+          "Chen Kenichi’s family restaurant, now run by his son Chen Kentaro. Order Chen’s mapo tofu. Zenkoku Ryokan Kaikan 5F/6F, 2-5-5 Hirakawacho — about 3 minutes from Nagatacho Station Exit 4. Dinner 17:00–22:00, last order 21:00. Closed Mondays, so this Friday works. Standard Multi-Course ¥11,000. Drinks about ¥1,400. Service ¥1,240 (10%). About ¥13,640. Not booked yet. Call 03-3263-9371.",
       },
     ],
   },
   {
-    date: "2027-03-03",
+    date: "2027-02-26",
     city: "Osaka",
     keyword: "Train",
     title: "Train to Osaka",
-    note: "Travel day. First night in Osaka stays light.",
+    note: "Travel day. After check-in, the short card walk from the hotel. These shops close around 20:00.",
     stops: [
       {
         time: "Day",
         title: "Shinkansen to Shin-Osaka",
         kind: "train",
-        detail: "Leave Tokyo and ride to Shin-Osaka, then check in. Nothing else planned on the train day.",
+        detail:
+          "Leave Tokyo and ride to Shin-Osaka, then check in at Osaka Teikoku Hotel, 2-8-17 Nishishinsaibashi. Check-in is 15:00. The walk below starts from the hotel.",
+      },
+      {
+        time: "After check-in",
+        title: "Pokémon Center OSAKA DX",
+        kind: "shop",
+        detail:
+          "Daimaru Shinsaibashi main building 9F, 1-7-1 Shinsaibashisuji. About 3–5 minutes from the hotel. Official hours 10:00–20:00, so take it before close. The café and MINT are on this floor. The same floor is on the March 1 afternoon if tonight runs short.",
+      },
+      {
+        time: "Same neighborhood",
+        title: "TCG shop by NastyDog",
+        kind: "tcg",
+        detail:
+          "TRN Shinsaibashi 1F, 2-10-32 Nishishinsaibashi. About 4 minutes from the hotel, on the way back from Daimaru. Daily 11:00–20:00.",
+      },
+      {
+        time: "Next door",
+        title: "Toreca no Mori (トレカの森)",
+        kind: "tcg",
+        detail:
+          "Preview Building 2F, inside the Grizzly vintage shop, 2-10-24 Nishishinsaibashi. Next to NastyDog. Daily 12:00–20:00. 06-6241-0070.",
+      },
+      {
+        time: "Until 22:00",
+        title: "TCG Shop MAGIC PLANET Sennichimae",
+        kind: "tcg",
+        detail:
+          "1-2-3 Namba. About 9 minutes south of the hotel, so it is the far end of this walk. Daily 12:00–22:00. Do it last if the train gets in late.",
       },
     ],
   },
   {
-    date: "2027-03-04",
+    date: "2027-03-01",
     city: "Osaka",
     keyword: "Pokemon",
     title: "Pokémon Centers",
-    note: "Day 2 in Osaka. The two official stores.",
+    note: "Umeda in the morning, Shinsaibashi in the afternoon, jazz in that neighborhood after.",
     stops: [
       {
         time: "Late morning",
@@ -292,20 +321,50 @@ export const days2027 = [
           "LUCUA SOUTH 13F, 3-1-1 Umeda, Kita-ku. About 5 minutes from JR Osaka Station central exit. Official hours 10:00–20:00 daily — confirm before you go. Start in Umeda, then ride the Midosuji Line south.",
       },
       {
+        time: "Same morning",
+        title: "Ohatsu Tenjin",
+        kind: "sight",
+        detail:
+          "Tsuyuten Shrine, 2-5-4 Sonezaki. About 5 minutes from JR Osaka, so take it with the Umeda Pokémon Center before you ride south.",
+      },
+      {
         time: "Afternoon",
         title: "Pokémon Center OSAKA DX",
         kind: "shop",
         detail:
-          "Daimaru Shinsaibashi main building 9F, 1-7-1 Shinsaibashisuji, Chuo-ku. Osaka Metro Midosuji Line, Shinsaibashi Station Exit 4, underground passage. Official hours 10:00–20:00 daily. Pokémon Cafe OSAKA is on the same floor if you want to reserve it. The cafe is not a third store.",
+          "Daimaru Shinsaibashi main building 9F, 1-7-1 Shinsaibashisuji, Chuo-ku. Osaka Metro Midosuji Line, Shinsaibashi Station Exit 4, underground passage. Official hours 10:00–20:00 daily. Pokémon Cafe OSAKA is on the same floor. MINT is on that floor too. MINT Games is a short walk west, Big Step B1F, 1-6-14 Nishishinsaibashi.",
+      },
+      {
+        time: "Around the store",
+        title: "Shinsaibashi shrines",
+        kind: "sight",
+        detail: "Ikasuri is on the ride down from Umeda. The other two are a walk from Daimaru.",
+        items: [
+          "Ikasuri Shrine — 4-1-3 Kyutaromachi, just north of Shinsaibashi, so it is on the way",
+          "Nanba Shrine — 4-1-3 Bakurocho, off Midosuji between Shinsaibashi and Nagahoribashi",
+          "Samuhara Shrine — 2-5-26 Itachibori, about 15 minutes west",
+        ],
+      },
+      {
+        time: "Evening",
+        title: "Shinsaibashi and Namba jazz",
+        kind: "food",
+        detail: "bird, Milk, and Bar JAZZ are open this Monday. Proust takes Monday off.",
+        items: [
+          "bird/56 — 1-6-18 Namba 3F. Vinyl only, 8-seat counter, open until 2:00",
+          "Milk Bar — 1-6-23 Higashishinsaibashi 4F. Daily 19:00–24:00",
+          "Bar JAZZ — 1-17-27 Higashishinsaibashi. Closed Wednesday, so Monday works",
+          "Closed this Monday — Live Jazz & Bar Proust, 1-19-6 Higashishinsaibashi 1F. Music charge about ¥2,500. Closed Monday",
+        ],
       },
     ],
   },
   {
-    date: "2027-03-05",
+    date: "2027-03-02",
     city: "Osaka",
     keyword: "USJ",
     title: "Universal Studios",
-    note: "Park day. Super Nintendo World is inside Universal Studios Japan.",
+    note: "Park day. Harry Potter first, then the coasters and Super Nintendo World.",
     stops: [
       {
         time: "All day",
@@ -314,15 +373,96 @@ export const days2027 = [
         detail:
           "2-1-33 Sakurajima, Konohana-ku. From Osaka Station, take the JR Loop Line to Nishikujo, then the Yumesaki Line one stop to Universal City. The entrance is a short walk from the station. Super Nintendo World is an area inside the park, not a separate ticket. A Studio Pass gets you into the park. On a busy day you also need an Area Timed Entry from the official app after you are inside, or an Express Pass that includes the area. Park hours change by date, so check the schedule when you buy the ticket.",
       },
+      {
+        time: "Start here",
+        title: "Harry Potter and the Forbidden Journey",
+        kind: "sight",
+        detail:
+          "Robotic-arm dark ride through Hogwarts: Dementors, a dragon, and Quidditch. It has a single-rider line. Do this early.",
+      },
+      {
+        time: "Evening",
+        title: "Hogsmeade and Hogwarts Castle",
+        kind: "sight",
+        detail:
+          "Snow-capped village, non-alcoholic Butterbeer, and the evening projection on the castle. Flight of the Hippogriff is the small outdoor coaster with the castle view.",
+      },
+      {
+        time: "Wands",
+        title: "Hogsmeade wand spots",
+        kind: "sight",
+        detail: "Interactive wand spots around the village. Each one is a named spell.",
+        items: [
+          "Cistem Aperio — beside the Hogwarts Express, pops open stacked trunks",
+          "Alohomora — stone wall near Hogsmeade Station, unlocks a village door",
+          "Incendio — beside that door, flames from a chimney",
+          "Arresto Momentum — Dervish and Banges window, freezes a music box",
+          "Aguamenti — in front of Dervish and Banges, water pours from a jar",
+          "Meteolojinx — behind Honeydukes, makes it snow",
+          "Wingardium Leviosa — Spintwitches window, levitates a Quaffle",
+          "Ventus — past Hogwarts Castle, wind on the Quidditch flags",
+        ],
+      },
+      {
+        time: "Also ride",
+        title: "Coasters, Nintendo, and shows",
+        kind: "sight",
+        detail:
+          "The rest of the day, in whatever order the app gives you. Check Jurassic Park – The Ride that morning. It sometimes closes for maintenance.",
+        items: [
+          "The Flying Dinosaur — face-down flying coaster in Jurassic Park",
+          "Mine Cart Madness — Donkey Kong coaster in Super Nintendo World. The cart looks like it jumps a broken rail",
+          "Mario Kart: Koopa’s Challenge — Bowser’s Castle. Steer, drift, and throw shells",
+          "Hollywood Dream – The Ride — outdoor coaster with onboard music. Backdrop is the same ride in reverse",
+          "Jurassic Park – The Ride — river raft, with an 85-foot drop at the end",
+          "WaterWorld — jet skis, fire, and a crashing seaplane. A seat between coasters",
+          "Universal Cool Japan — rotating 4D and walkthroughs. Check the 2027 lineup for Detective Conan, Resident Evil, and Frieren",
+          "Despicable Me: Minion Mayhem — 3D motion simulator, or spend the extra time in Super Nintendo World",
+        ],
+      },
     ],
   },
   {
-    date: "2027-03-06",
+    date: "2027-02-27",
     city: "Osaka",
     keyword: "Fuku",
     title: "Fuku no Ne",
-    note: "Dinner at the Kitashinchi annex. Daytime is still open.",
+    note: "Den Den Town in the afternoon, then Tenmangu and Fuku north of Umeda.",
     stops: [
+      {
+        time: "From 12:00",
+        title: "cardshop Gotcha!",
+        kind: "tcg",
+        detail:
+          "Kotobuki Building 4F, 2-6-1 Namba-naka, on Otaroad. About 17 minutes south of the hotel. 12:00–20:00. Closed Tuesdays, so this Saturday works. 070-4807-7059.",
+      },
+      {
+        time: "Same walk",
+        title: "Card Shop Allium",
+        kind: "tcg",
+        detail:
+          "Room 203, 1-4-19 Nipponbashi-nishi. About 21 minutes from the hotel. 12:00–20:00, buyback until 19:00.",
+      },
+      {
+        time: "Far end",
+        title: "Suruga-ya Osaka Nipponbashi",
+        kind: "shop",
+        detail:
+          "Main building, 4-11-3 Nipponbashi. About 25 minutes from the hotel. The big used floor: figures, games, and hobbies. 10:00–21:00, open daily. 06-6641-2500.",
+      },
+      {
+        time: "Next door",
+        title: "Mandarake Grand Chaos",
+        kind: "shop",
+        detail:
+          "4-12-6 Nipponbashi, beside Suruga-ya. Six floors of used manga, toys, and doujinshi. 12:00–20:00, open daily. Buyback until 19:30. 06-6636-7077.",
+      },
+      {
+        time: "Then north",
+        title: "Osaka Tenmangu",
+        kind: "sight",
+        detail: "2-1-8 Tenjinbashi. North of Umeda along Tenjinbashisuji. Ride up from Namba after the card shops, and do this before dinner in Kitashinchi.",
+      },
       {
         time: "Dinner",
         title: "Fuku no Ne Kitashinchi Annex (福の根 別館)",
@@ -330,11 +470,62 @@ export const days2027 = [
         detail:
           "Canon Plaza Building 1F, 1-2-10 Sonezakishinchi, Kita-ku. Order the anago chawanmushi — conger eel, the dish from his Iron Chef win. Dinner only: the official site lists 17:00–23:00, food last order 22:00, drinks 22:30. Tabelog lists a 17:30 open as of April 2026, so confirm when you book. Closed Sunday and holidays, and lunch service has ended. Saturday is an open night. About 3 minutes from JR Tozai Kitashinchi Station, or a short walk from Nishi-Umeda on the Yotsubashi Line. Reserve at 06-6347-4580.",
       },
+      {
+        time: "After dinner",
+        title: "Kafka the Listening & BAR",
+        kind: "food",
+        detail: "3-3-4 Nakazakinishi 1F. Hi-fi Japanese jazz and vinyl, a short walk north of Umeda from Kitashinchi.",
+      },
     ],
   },
-  { date: "2027-03-07", city: "Osaka", keyword: "", title: "", note: "", stops: [] },
   {
-    date: "2027-03-08",
+    date: "2027-02-28",
+    city: "Osaka",
+    keyword: "Nipponbashi",
+    title: "Den Den Town",
+    note: "Otaroad card shops, the shrines around Namba, then a jazz kissa toward Tanimachi.",
+    stops: [
+      {
+        time: "Late morning",
+        title: "Otaroad card shops",
+        kind: "tcg",
+        detail:
+          "Start at Namba and walk north into Otaroad. Sunday hours are the longer ones. Nin-Nin opens at 11:00. Yellow Submarine closes at 19:00 on Sunday.",
+        items: [
+          "Furuichi Toreka Park — 2-4-9 Namba-naka, about 100 meters up from Nankai Namba. 10:00–21:00. ¥500 bulk packs",
+          "Yellow Submarine Namba — 2-1-3 Namba-naka. Sunday 11:00–19:00",
+          "Hareruya Nipponbashi — 2-2-15 Namba-naka, Takasago Building 2F",
+          "Hareruya 2 Namba — COCONAMBA 5F, 7-10 Namba-sennichimae",
+          "Dragon Star main — 2-5-12 Namba-naka, and the Otaroad store next door at 2-5-10",
+          "Champion Collectibles — 1-21-20 Nipponbashi 4F, about 2 minutes from Kintetsu Nipponbashi. 11:00–21:00",
+          "Play'z — 3-7-6 Nipponbashi. Weekends 10:00–22:00",
+          "Nin-Nin main — 3-8-26 Nipponbashi 1F, and the second store at 1-2-25 Nipponbashi-nishi 2F. Sunday 11:00–20:00",
+          "C-Labo — Animate building 5F and 7F, 1-1-3 Nipponbashi-nishi. Weekends 10:00–20:00",
+        ],
+      },
+      {
+        time: "Between shops",
+        title: "Namba and Nipponbashi shrines",
+        kind: "sight",
+        detail: "These ring the card walk. Sumiyoshi is the one that needs a train.",
+        items: [
+          "Namba Yasaka Shrine — 2-9-19 Motomachi, the lion-head stage, about 6 minutes from Namba",
+          "Imamiya Ebisu Shrine — 1-6-10 Ebisunishi, just south of Den Den Town",
+          "Ikukunitama Shrine — 13-9 Ikutamacho, about 10 minutes east of Nipponbashi",
+          "Yasui Shrine — 1-3-24 Ōsaka, Tennoji, the hill by Shinsekai",
+          "Sumiyoshi Taisha — Nankai from Namba, about 15 minutes, then a short walk. 2-9-89 Sumiyoshi",
+        ],
+      },
+      {
+        time: "Evening",
+        title: "SUB Jazz Cafe",
+        kind: "food",
+        detail: "2-4-6 Ueshio B1F. Underground jazz kissa near Tanimachi 9-chome, on the east side of this walk by Ikukunitama.",
+      },
+    ],
+  },
+  {
+    date: "2027-03-03",
     city: "Tokyo",
     keyword: "Tokyo",
     title: "Back to Tokyo",
@@ -342,11 +533,11 @@ export const days2027 = [
     stops: [],
   },
   {
-    date: "2027-03-09",
+    date: "2027-03-08",
     city: "Tokyo",
     keyword: "Yokohama",
     title: "Yokohama",
-    note: "Pokémon Center, then the card shops. East side first, then west through Okano to the shrines at Hiranumabashi, and back through 2-chome after 1:00. Two Okano shops are closed this Tuesday.",
+    note: "Pokémon Center, then the card shops. East side first, then west through Okano to the shrines at Hiranumabashi, and back through 2-chome after 1:00. Toreca Top is closed this Monday.",
     stops: [
       {
         time: "Morning",
@@ -364,10 +555,17 @@ export const days2027 = [
       },
       {
         time: "Same building",
+        title: "Suruga-ya Yokohama",
+        kind: "shop",
+        detail:
+          "Sky Building 7F, 2-19-12 Takashima — one floor below the Center, so take it on the way down. The big used floor: Pokémon, games, and other secondhand goods. Hours follow the building, about 10:30–20:30, so Monday morning works. 045-534-3212.",
+      },
+      {
+        time: "Same floor",
         title: "MINT Yokohama",
         kind: "tcg",
         detail:
-          "Sky Building 7F, same address, one floor below the Center — take it on the way down. Curated high-end singles. Hours are not listed here, so confirm before you count on a morning visit.",
+          "Sky Building 7F, same floor as Suruga-ya. Curated high-end singles. Hours are not listed here, so confirm before you count on a morning visit.",
       },
       {
         time: "Then",
@@ -384,14 +582,20 @@ export const days2027 = [
           "1-5-30 Minamisaiwai B1F, Nishi-ku. First stop out of the West Exit. Singles, slabs, and oripa.",
       },
       {
+        time: "From 12:00",
+        title: "Toreca Camp Yokohama",
+        kind: "tcg",
+        detail:
+          "Yokohama ST Building B105, 1-11-15 Kitasaiwai, Nishi-ku. Pokémon specialty. About 3 minutes from JOINUS underground south exit 10, on the northwest side of the station, so it is the stop between Assist and the Okano cluster. 12:00–22:00. Closed Thursday, so this Monday works. 045-577-4810.",
+      },
+      {
         time: "5–7 min",
         title: "Okano cluster",
         kind: "tcg",
         detail:
-          "From the West Exit, about 5–7 minutes to Okano. Keep going the same direction afterward — Hiranumabashi is a few minutes past these shops. The two you can walk into today are next to each other: Traca Park Yokohama Nishiguchi, 1-12-14 Okano 3F (modern singles and sealed, tax-free), then Toreca Doraku Yokohama West Exit, 1-13-3 Okano 4F (PSA 10 slabs and playable singles).",
+          "From the West Exit, about 5–7 minutes to Okano. Keep going the same direction afterward — Hiranumabashi is a few minutes past these shops. Three shops are open today: Traca Park Yokohama Nishiguchi, 1-12-14 Okano 3F (modern singles and sealed, tax-free), Toreca Doraku Yokohama West Exit, 1-13-3 Okano 4F (PSA 10 slabs and playable singles), and Toreca Soul Yokohama, 1-12-18 Okano 1F (vintage and modern, cash only, closed Tuesdays).",
         items: [
-          "Closed this Tuesday — Toreca Top Yokohama, 1-1-20 Okano 2F. Vintage old back, e-Series, and promos. Wed–Sun 13:00–18:30.",
-          "Closed this Tuesday — Toreca Soul Yokohama, 1-12-18 Okano 1F. Vintage and modern, cash only, closed Tuesdays.",
+          "Closed this Monday — Toreca Top Yokohama, 1-1-20 Okano 2F. Vintage old back, e-Series, and promos. Wed–Sun 13:00–18:30.",
         ],
       },
       {
@@ -425,6 +629,14 @@ export const days2027 = [
     ],
   },
   {
+    date: "2027-03-09",
+    city: "Tokyo",
+    keyword: "Special",
+    title: "Special",
+    note: "Free day before the flight home.",
+    stops: [],
+  },
+  {
     date: "2027-03-10",
     city: "Tokyo",
     keyword: "Home",
@@ -437,9 +649,9 @@ export const days2027 = [
 export const daysByDate = Object.fromEntries(days2027.map((day) => [day.date, day]));
 
 export const legs = [
-  { city: "Tokyo", start: "2027-02-25", end: "2027-03-02" },
-  { city: "Osaka", start: "2027-03-03", end: "2027-03-07" },
-  { city: "Tokyo", start: "2027-03-08", end: "2027-03-10" },
+  { city: "Tokyo", start: "2027-02-24", end: "2027-02-25" },
+  { city: "Osaka", start: "2027-02-26", end: "2027-03-02" },
+  { city: "Tokyo", start: "2027-03-03", end: "2027-03-10" },
 ];
 
 export function parseTripDate(iso) {
@@ -458,6 +670,24 @@ export function monthCells(year, monthIndex) {
   for (let day = 1; day <= count; day += 1) cells.push(day);
   while (cells.length % 7 !== 0) cells.push(null);
   return cells;
+}
+
+export function tripMonthCells(year, monthIndex) {
+  const cells = monthCells(year, monthIndex);
+  const weeks = [];
+  for (let i = 0; i < cells.length; i += 7) weeks.push(cells.slice(i, i + 7));
+
+  const weekHasTripDay = (week) =>
+    week.some((day) => day != null && daysByDate[isoDate(year, monthIndex, day)]);
+
+  let start = 0;
+  while (start < weeks.length && !weekHasTripDay(weeks[start])) start += 1;
+
+  let end = weeks.length - 1;
+  while (end >= start && !weekHasTripDay(weeks[end])) end -= 1;
+
+  if (start > end) return [];
+  return weeks.slice(start, end + 1).flat();
 }
 
 export function isoDate(year, monthIndex, day) {

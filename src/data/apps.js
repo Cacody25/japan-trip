@@ -13,7 +13,6 @@ import {
   QrCode,
   UtensilsCrossed,
   HandHeart,
-  Gift,
   Map as MapIcon,
 } from "lucide-react";
 
@@ -21,9 +20,15 @@ import {
 export const appIcons = [
   {
     to: "/map",
-    label: "Map",
+    label: "Tokyo",
     Icon: MapIcon,
     color: "#4C7FD1",
+  },
+  {
+    to: "/map-osaka",
+    label: "Osaka",
+    Icon: MapIcon,
+    color: "#8FB0EA",
   },
   {
     to: "/days",
@@ -109,14 +114,9 @@ export const appIcons = [
     Icon: Watch,
     color: "#E0B04A",
   },
-  {
-    to: "/gifts",
-    label: "Gifts!",
-    Icon: Gift,
-    color: "#E2A03F",
-  },
 ];
 
 export const dockApps = appIcons.filter(
-  (app) => app.to === "/map" || app.to === "/days" || app.to === "/intro" || app.to === "/poke",
+  (app) =>
+    app.to === "/map" || app.to === "/map-osaka" || app.to === "/days" || app.to === "/intro" || app.to === "/poke",
 );

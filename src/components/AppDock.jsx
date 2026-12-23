@@ -2,25 +2,38 @@ import React from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Home as HomeIcon } from "lucide-react";
 import { appIcons } from "@/data/apps";
+import GyozaIcon from "@/components/GyozaIcon";
+
+const apps2027 = [
+  {
+    to: "/food-2027",
+    label: "Food!",
+    Icon: GyozaIcon,
+    color: "#E4573D",
+  },
+];
 
 export default function AppDock() {
   const { pathname } = useLocation();
   if (pathname === "/" || pathname === "/2026") return null;
 
-  const current = appIcons.find((app) => app.to === pathname);
+  const current2027 = apps2027.find((app) => app.to === pathname);
+  const current = current2027 ?? appIcons.find((app) => app.to === pathname);
+  const homeTo = current2027 ? "/" : "/2026";
+  const homeLabel = current2027 ? "Japan 2.0" : "Japan 2026";
 
   return (
     <nav className="fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2">
       <div className="mx-auto flex w-full max-w-[420px] items-center gap-3 rounded-full border border-white/10 bg-[#0b0c10]/88 px-2 py-2 shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-xl">
         <Link
-          to="/2026"
+          to={homeTo}
           aria-label="Home"
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-vermilion/20 text-foreground transition-colors hover:bg-vermilion/30"
         >
           <HomeIcon className="h-5 w-5" strokeWidth={1.7} />
         </Link>
         <div className="min-w-0 flex-1">
-          <p className="truncate text-[13px] font-medium text-foreground">{current?.label ?? "Japan 2026"}</p>
+          <p className="truncate text-[13px] font-medium text-foreground">{current?.label ?? homeLabel}</p>
           <p className="truncate text-[10px] uppercase tracking-[0.16em] text-muted-foreground">Tap home for all apps</p>
         </div>
         {current ? (

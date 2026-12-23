@@ -1,15 +1,16 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   cityTone,
   daysByDate,
   formatTripDate,
   isoDate,
-  legs,
-  monthCells,
   trip2027,
+  tripMonthCells,
 } from "@/data/trip2027";
 import TripSwitch from "@/components/TripSwitch";
 import StopRow from "@/components/StopRow";
+import GyozaIcon from "@/components/GyozaIcon";
 import { cn } from "@/lib/utils";
 
 const WEEKDAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"];
@@ -17,12 +18,30 @@ const MONTHS = [
   { label: "February", monthIndex: 1 },
   { label: "March", monthIndex: 2 },
 ];
+const CLOCKS = [
+  { id: "local", label: "California", zone: "America/Los_Angeles" },
+  { id: "tokyo", label: "Tokyo", zone: "Asia/Tokyo" },
+];
 
-function shortRange(start, end) {
-  const sameMonth = start.slice(0, 7) === end.slice(0, 7);
-  const startLabel = formatTripDate(start, { month: "short", day: "numeric" });
-  const endLabel = formatTripDate(end, sameMonth ? { day: "numeric" } : { month: "short", day: "numeric" });
-  return `${startLabel}–${endLabel}`;
+function formatClock(now, timeZone) {
+  const time = new Intl.DateTimeFormat("en-US", {
+    timeZone,
+    hour: "numeric",
+    minute: "2-digit",
+  }).format(now);
+
+  const weekday = new Intl.DateTimeFormat("en-US", {
+    timeZone,
+    weekday: "long",
+  }).format(now);
+
+  const date = new Intl.DateTimeFormat("en-US", {
+    timeZone,
+    month: "long",
+    day: "numeric",
+  }).format(now);
+
+  return { time, weekday, date };
 }
 
 function DayCell({ iso, day, selected, onSelect }) {
@@ -68,7 +87,7 @@ function DayCell({ iso, day, selected, onSelect }) {
 }
 
 function Month({ label, monthIndex, selected, onSelect }) {
-  const cells = monthCells(trip2027.year, monthIndex);
+  const cells = tripMonthCells(trip2027.year, monthIndex);
 
   return (
     <section>
@@ -93,9 +112,16 @@ function Month({ label, monthIndex, selected, onSelect }) {
 }
 
 export default function Home2027() {
-  const [selected, setSelected] = useState("2027-02-26");
+  const [selected, setSelected] = useState("2027-02-25");
+  const [now, setNow] = useState(() => new Date());
   const day = daysByDate[selected];
   const tone = day ? cityTone[day.city] : null;
+
+  useEffect(() => {
+    const tick = () => setNow(new Date());
+    const id = window.setInterval(tick, 15_000);
+    return () => window.clearInterval(id);
+  }, []);
 
   return (
     <div className="relative min-h-[100dvh] overflow-hidden px-5 pb-12 pt-[max(1.25rem,env(safe-area-inset-top))]">
@@ -113,26 +139,44 @@ export default function Home2027() {
         </div>
 
         <header className="pt-6 text-center">
-          <p className="text-[10px] uppercase tracking-[0.28em] text-gold/85">{trip2027.year}</p>
-          <h1 className="mt-2 font-display text-[40px] leading-none text-foreground">{trip2027.name}</h1>
-          <p className="mt-2 text-[13px] text-muted-foreground">{trip2027.range}</p>
+          <div className="grid grid-cols-2 gap-4">
+            {CLOCKS.map((clock) => {
+              const { time, weekday, date } = formatClock(now, clock.zone);
+              return (
+                <div key={clock.id} className="min-w-0">
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">{clock.label}</p>
+                  <p className="mt-2 text-[34px] font-light leading-none tracking-tight text-foreground tabular-nums sm:text-[38px]">
+                    {time}
+                  </p>
+                  <p className="mt-2.5 text-[12px] font-medium leading-tight text-foreground/90">{weekday}</p>
+                  <p className="mt-0.5 text-[12px] leading-tight text-muted-foreground">{date}</p>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-5 text-[10px] uppercase tracking-[0.28em] text-gold/85">{trip2027.year}</p>
+          <div className="mt-2 grid grid-cols-[62px_1fr_62px] items-center gap-2">
+            <Link to="/food-2027" aria-label="Food!" className="group flex flex-col items-center gap-1.5">
+              <span
+                className="relative flex h-[62px] w-[62px] items-center justify-center overflow-hidden rounded-[16px] shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition-transform duration-200 group-active:scale-90"
+                style={{ backgroundColor: "#E4573D" }}
+              >
+                <span className="absolute inset-0 bg-gradient-to-b from-white/25 to-black/35" />
+                <GyozaIcon className="relative h-7 w-7 text-white drop-shadow" strokeWidth={1.7} />
+              </span>
+              <span className="max-w-[72px] truncate text-center text-[11px] font-medium leading-tight text-foreground/95">
+                Food!
+              </span>
+            </Link>
+            <div>
+              <h1 className="font-display text-[40px] leading-none text-foreground">{trip2027.name}</h1>
+              <p className="mt-2 text-[13px] text-muted-foreground">{trip2027.range}</p>
+            </div>
+            <span aria-hidden="true" />
+          </div>
         </header>
 
-        <div className="mt-6 grid grid-cols-3 gap-2">
-          {legs.map((leg) => {
-            const legTone = cityTone[leg.city];
-            return (
-              <div key={leg.start} className="rounded-2xl border border-white/10 bg-white/[0.04] px-2.5 py-2.5">
-                <p className="text-[10px] uppercase tracking-[0.16em]" style={{ color: legTone.ink }}>
-                  {leg.city}
-                </p>
-                <p className="mt-1 text-[12px] leading-tight text-foreground/90">{shortRange(leg.start, leg.end)}</p>
-              </div>
-            );
-          })}
-        </div>
-
-        <div className="mt-8 space-y-8">
+        <div className="mt-6 space-y-8">
           {MONTHS.map((month) => (
             <Month
               key={month.label}

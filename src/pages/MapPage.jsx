@@ -5,6 +5,7 @@ import PlaceMap from "@/components/map/PlaceMap";
 import MapLegend from "@/components/map/MapLegend";
 import { mapPlaces } from "@/data/mapPlaces";
 import { foodMapPlaces } from "@/data/food";
+import { food2027TokyoMapPlaces } from "@/data/food2027";
 import { momAndPopMapPlaces } from "@/data/momAndPop";
 import { jazzCafeMapPlaces } from "@/data/jazzCafes";
 import { barMapPlaces } from "@/data/bars";
@@ -21,7 +22,7 @@ import { days as itineraryDays } from "@/data/itinerary";
 import { cn } from "@/lib/utils";
 
 const LAYERS = [
-  { id: "food", label: "Food!", places: foodMapPlaces },
+  { id: "food", label: "Food!", places: [...foodMapPlaces, ...food2027TokyoMapPlaces] },
   { id: "mom", label: "Mom+Pop", places: momAndPopMapPlaces },
   { id: "jazz", label: "Jazz", places: jazzCafeMapPlaces },
   { id: "bars", label: "Bars", places: barMapPlaces },
@@ -117,9 +118,9 @@ export default function MapPage() {
   return (
     <>
       <SectionHeading
-        eyebrow="Reference"
+        eyebrow="Tokyo"
         title="Map"
-        subtitle="All days, or one day. Each row of switches turns a list on or off without hiding the sights. Positions are approximate, for orientation."
+        subtitle="Tokyo only. All days, or one day. Each row of switches turns a list on or off without hiding the sights. Positions are approximate, for orientation."
       />
 
       <div className="sticky top-0 z-30 mt-5 border-b border-white/[0.06] bg-background/85 px-5 py-3 backdrop-blur-xl md:px-8">

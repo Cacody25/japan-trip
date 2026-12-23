@@ -101,7 +101,7 @@ export default function Home() {
 
         <div className="mt-auto pt-12">
           <div className="rounded-[28px] border border-white/10 bg-white/[0.08] px-4 py-3.5 backdrop-blur-2xl">
-            <div className="grid grid-cols-4 gap-2">
+            <div className="grid grid-cols-5 gap-2">
               {dockApps.map((app) => (
                 <AppTile key={`dock-${app.to}`} app={app} showLabel={false} />
               ))}

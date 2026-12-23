@@ -44,6 +44,16 @@ export default function FoodCard({ spot, tone = "food" }) {
           {spot.note ? (
             <p className="mt-2.5 text-[12.5px] leading-relaxed text-muted-foreground md:mt-2 md:text-[11.5px]">{spot.note}</p>
           ) : null}
+          {spot.url ? (
+            <a
+              href={spot.url}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-2.5 inline-block text-[11px] uppercase tracking-[0.16em] text-gold/90 hover:text-gold"
+            >
+              Site
+            </a>
+          ) : null}
         </div>
       </div>
     </article>

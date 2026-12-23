@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { Minus, Plus, X } from "lucide-react";
 
 import { PLACE_KINDS } from "@/data/mapPlaces";
 
@@ -52,7 +53,11 @@ function circleIcon(color, radius) {
 }
 
 function buildContent(place) {
-  const days = Array.isArray(place.days) ? place.days.join(", ") : place.days;
+  const days = place.when
+    ? place.when
+    : Array.isArray(place.days)
+      ? `Day ${place.days.join(", ")}`
+      : `Day ${place.days}`;
   const note = place.note
     ? `<p style="margin:6px 0 0;font-size:11.5px;line-height:1.4;color:#475569;">${place.note}</p>`
     : "";
@@ -61,19 +66,34 @@ function buildContent(place) {
     : "";
   return `<div style="min-width:150px;max-width:220px;font-family:inherit;">
     <p style="margin:0;font-size:13px;font-weight:600;line-height:1.3;color:#0f172a;">${place.name}</p>
-    <p style="margin:4px 0 0;font-size:10px;text-transform:uppercase;letter-spacing:0.12em;color:#64748b;">${place.area} · Day ${days}</p>
+    <p style="margin:4px 0 0;font-size:10px;text-transform:uppercase;letter-spacing:0.12em;color:#64748b;">${place.area} · ${days}</p>
     ${note}${items}
   </div>`;
 }
 
-export default function PlaceMap({ places }) {
+export default function PlaceMap({ places, center = TOKYO }) {
   const containerRef = useRef(null);
   const mapRef = useRef(null);
   const infoRef = useRef(null);
   const markersRef = useRef([]);
+  const openMarkerRef = useRef(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [mapReady, setMapReady] = useState(false);
+  const [selectedName, setSelectedName] = useState(null);
+
+  const closeDetails = () => {
+    infoRef.current?.close();
+    openMarkerRef.current = null;
+    setSelectedName(null);
+  };
+
+  const changeZoom = (delta) => {
+    const map = mapRef.current;
+    if (!map) return;
+    const current = map.getZoom() ?? 11;
+    map.setZoom(Math.max(3, Math.min(20, current + delta)));
+  };
 
   // Initialize the map once the API key is fetched and the script is loaded.
   useEffect(() => {
@@ -87,15 +107,27 @@ export default function PlaceMap({ places }) {
 
         const g = window.google.maps;
         mapRef.current = new g.Map(containerRef.current, {
-          center: TOKYO,
+          center,
           zoom: 11,
           styles: MAP_STYLE,
           scrollwheel: false,
+          gestureHandling: "cooperative",
+          zoomControl: false,
           mapTypeControl: false,
           streetViewControl: false,
           fullscreenControl: true,
+          clickableIcons: false,
         });
         infoRef.current = new g.InfoWindow();
+        mapRef.current.addListener("click", () => {
+          infoRef.current.close();
+          openMarkerRef.current = null;
+          setSelectedName(null);
+        });
+        infoRef.current.addListener("closeclick", () => {
+          openMarkerRef.current = null;
+          setSelectedName(null);
+        });
         setLoading(false);
         setMapReady(true);
       } catch (e) {
@@ -118,6 +150,9 @@ export default function PlaceMap({ places }) {
 
     markersRef.current.forEach((m) => m.setMap(null));
     markersRef.current = [];
+    openMarkerRef.current = null;
+    infoRef.current?.close();
+    setSelectedName(null);
     const bounds = new g.LatLngBounds();
 
     places.forEach((place) => {
@@ -130,8 +165,16 @@ export default function PlaceMap({ places }) {
         title: place.name,
       });
       marker.addListener("click", () => {
+        if (openMarkerRef.current === marker) {
+          infoRef.current.close();
+          openMarkerRef.current = null;
+          setSelectedName(null);
+          return;
+        }
+        openMarkerRef.current = marker;
         infoRef.current.setContent(buildContent(place));
         infoRef.current.open(map, marker);
+        setSelectedName(place.name);
       });
       markersRef.current.push(marker);
       bounds.extend({ lat: place.lat, lng: place.lng });
@@ -145,18 +188,41 @@ export default function PlaceMap({ places }) {
     }
   }, [places, mapReady]);
 
+  const controlClass =
+    "flex h-11 items-center justify-center rounded-full border border-white/10 text-foreground/90 transition-colors hover:text-foreground disabled:pointer-events-none disabled:opacity-25";
+
   return (
-    <div className="relative z-0 overflow-hidden rounded-3xl border border-white/[0.07] bg-card/60">
-      <div ref={containerRef} className="h-[56vh] min-h-[360px] w-full md:h-[64vh]" />
-      {(loading || error) && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-card/80 text-center backdrop-blur-sm">
-          {loading ? (
-            <div className="w-7 h-7 border-4 border-white/15 border-t-vermilion rounded-full animate-spin" />
-          ) : (
-            <p className="max-w-sm px-6 text-[13px] leading-relaxed text-muted-foreground">{error}</p>
-          )}
-        </div>
-      )}
+    <div>
+      <div className="mb-3 flex items-center gap-2">
+        <button type="button" aria-label="Zoom out" disabled={!mapReady} onClick={() => changeZoom(-1)} className={`${controlClass} w-11`}>
+          <Minus className="pointer-events-none h-4 w-4" strokeWidth={1.7} />
+        </button>
+        <button type="button" aria-label="Zoom in" disabled={!mapReady} onClick={() => changeZoom(1)} className={`${controlClass} w-11`}>
+          <Plus className="pointer-events-none h-4 w-4" strokeWidth={1.7} />
+        </button>
+        <button
+          type="button"
+          aria-label={selectedName ? `Close ${selectedName}` : "Close place details"}
+          disabled={!selectedName}
+          onClick={closeDetails}
+          className={`${controlClass} gap-1.5 px-4 text-[11px] uppercase tracking-[0.14em]`}
+        >
+          <X className="pointer-events-none h-3.5 w-3.5" strokeWidth={1.7} />
+          Close
+        </button>
+      </div>
+      <div className="relative z-0 overflow-hidden rounded-3xl border border-white/[0.07] bg-card/60">
+        <div ref={containerRef} className="h-[56vh] min-h-[360px] w-full md:h-[64vh]" />
+        {(loading || error) && (
+          <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-card/80 text-center backdrop-blur-sm">
+            {loading ? (
+              <div className="w-7 h-7 border-4 border-white/15 border-t-vermilion rounded-full animate-spin" />
+            ) : (
+              <p className="max-w-sm px-6 text-[13px] leading-relaxed text-muted-foreground">{error}</p>
+            )}
+          </div>
+        )}
+      </div>
     </div>
   );
 }
