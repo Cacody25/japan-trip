@@ -5,6 +5,7 @@ import ScrollToTop from "./components/ScrollToTop";
 import Layout from "@/components/Layout";
 import Home from "@/pages/Home";
 import Home2027 from "@/pages/Home2027";
+import Goal180 from "@/pages/Goal180";
 import Days from "@/pages/Days";
 import Food from "@/pages/Food";
 import Food2027 from "@/pages/Food2027";
@@ -35,6 +36,7 @@ function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home2027 />} />
           <Route path="/2026" element={<Home />} />
+          <Route path="/180" element={<Goal180 />} />
           <Route path="/days" element={<Days />} />
           <Route path="/food" element={<Food />} />
           <Route path="/food-2027" element={<Food2027 />} />

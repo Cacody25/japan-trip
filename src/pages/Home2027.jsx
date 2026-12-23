@@ -13,7 +13,7 @@ import StopRow from "@/components/StopRow";
 import GyozaIcon from "@/components/GyozaIcon";
 import { cn } from "@/lib/utils";
 
-const WEEKDAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"];
+const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
 const MONTHS = [
   { label: "February", monthIndex: 1 },
   { label: "March", monthIndex: 2 },

@@ -15,7 +15,7 @@ const apps2027 = [
 
 export default function AppDock() {
   const { pathname } = useLocation();
-  if (pathname === "/" || pathname === "/2026") return null;
+  if (pathname === "/" || pathname === "/2026" || pathname === "/180") return null;
 
   const current2027 = apps2027.find((app) => app.to === pathname);
   const current = current2027 ?? appIcons.find((app) => app.to === pathname);

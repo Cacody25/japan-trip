@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils";
 const TRIPS = [
   { id: "2027", to: "/", label: "Japan 2.0" },
   { id: "2026", to: "/2026", label: "Japan 1.0" },
+  { id: "180", to: "/180", label: "180" },
 ];
 
 export default function TripSwitch({ current }) {
@@ -12,7 +13,7 @@ export default function TripSwitch({ current }) {
       {TRIPS.map((trip) => {
         const active = trip.id === current;
         const className = cn(
-          "rounded-full px-3.5 py-1.5 text-[10px] uppercase tracking-[0.16em] transition-colors",
+          "rounded-full px-3 py-1.5 text-[10px] uppercase tracking-[0.16em] transition-colors",
           active ? "bg-white/12 text-foreground" : "text-muted-foreground hover:text-foreground",
         );
         if (active) {

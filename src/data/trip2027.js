@@ -664,7 +664,7 @@ export function formatTripDate(iso, options) {
 
 export function monthCells(year, monthIndex) {
   const firstWeekday = new Date(Date.UTC(year, monthIndex, 1)).getUTCDay();
-  const leading = (firstWeekday + 6) % 7;
+  const leading = firstWeekday;
   const count = new Date(Date.UTC(year, monthIndex + 1, 0)).getUTCDate();
   const cells = Array.from({ length: leading }, () => null);
   for (let day = 1; day <= count; day += 1) cells.push(day);

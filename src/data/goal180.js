@@ -1,0 +1,108 @@
+export const GOAL_180 = {
+  name: "180",
+  startDate: "2026-12-26",
+  goalDate: "2027-02-24",
+  startWeight: 196,
+  targetWeight: 180,
+  circuit: "20 push-ups · 20 squats · 20 lunges × 3",
+  bike: "30–60 min on the bike",
+};
+
+export const GOAL_MONTHS = [
+  { label: "December", year: 2026, monthIndex: 11 },
+  { label: "January", year: 2027, monthIndex: 0 },
+  { label: "February", year: 2027, monthIndex: 1 },
+];
+
+export function parseIso(iso) {
+  const [year, month, day] = iso.split("-").map(Number);
+  return new Date(year, month - 1, day);
+}
+
+export function toIso(date) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+export function todayIso() {
+  return toIso(new Date());
+}
+
+export function isoDate(year, monthIndex, day) {
+  const month = String(monthIndex + 1).padStart(2, "0");
+  const date = String(day).padStart(2, "0");
+  return `${year}-${month}-${date}`;
+}
+
+export function addDays(iso, amount) {
+  const date = parseIso(iso);
+  date.setDate(date.getDate() + amount);
+  return toIso(date);
+}
+
+export function daysBetween(startIso, endIso) {
+  const start = parseIso(startIso);
+  const end = parseIso(endIso);
+  return Math.round((end - start) / 86_400_000);
+}
+
+export function eachDay(startIso, endIso) {
+  const days = [];
+  let cursor = startIso;
+  while (cursor <= endIso) {
+    days.push(cursor);
+    cursor = addDays(cursor, 1);
+  }
+  return days;
+}
+
+export function inGoalRange(iso) {
+  return iso >= GOAL_180.startDate && iso <= GOAL_180.goalDate;
+}
+
+export function formatGoalDate(iso, options) {
+  return parseIso(iso).toLocaleDateString("en-US", options);
+}
+
+export function monthCells(year, monthIndex) {
+  const first = new Date(year, monthIndex, 1);
+  const sundayOffset = first.getDay();
+  const daysInMonth = new Date(year, monthIndex + 1, 0).getDate();
+  const cells = Array.from({ length: sundayOffset }, () => null);
+  for (let day = 1; day <= daysInMonth; day += 1) cells.push(day);
+  while (cells.length % 7 !== 0) cells.push(null);
+  return cells;
+}
+
+export function goalMonthCells(year, monthIndex) {
+  const cells = monthCells(year, monthIndex).map((day) => {
+    if (day == null) return null;
+    return inGoalRange(isoDate(year, monthIndex, day)) ? day : null;
+  });
+  const weeks = [];
+  for (let i = 0; i < cells.length; i += 7) weeks.push(cells.slice(i, i + 7));
+
+  const weekHasGoalDay = (week) => week.some((day) => day != null);
+
+  let start = 0;
+  while (start < weeks.length && !weekHasGoalDay(weeks[start])) start += 1;
+
+  let end = weeks.length - 1;
+  while (end >= start && !weekHasGoalDay(weeks[end])) end -= 1;
+
+  if (start > end) return [];
+  return weeks.slice(start, end + 1).flat();
+}
+
+export function expectedWeight(iso) {
+  if (iso <= GOAL_180.startDate) return GOAL_180.startWeight;
+  if (iso >= GOAL_180.goalDate) return GOAL_180.targetWeight;
+  const total = daysBetween(GOAL_180.startDate, GOAL_180.goalDate);
+  const elapsed = daysBetween(GOAL_180.startDate, iso);
+  const lost = (GOAL_180.startWeight - GOAL_180.targetWeight) * (elapsed / total);
+  return Math.round((GOAL_180.startWeight - lost) * 10) / 10;
+}
+
+export const GOAL_DAYS = eachDay(GOAL_180.startDate, GOAL_180.goalDate);
