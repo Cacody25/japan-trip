@@ -663,7 +663,7 @@ export const days2027 = [
     city: "Osaka",
     keyword: "Nipponbashi",
     title: "Den Den Town",
-    note: "Otaroad card shops, the shrines around Namba, then a jazz kissa toward Tanimachi.",
+    note: "Otaroad card shops, the shrines around Namba, jazz toward Tanimachi, then dinner east at Imazato.",
     stops: [
       {
         time: "Late morning",
@@ -701,6 +701,13 @@ export const days2027 = [
         title: "SUB Jazz Cafe",
         kind: "food",
         detail: "2-4-6 Ueshio B1F. Underground jazz kissa near Tanimachi 9-chome, on the east side of this walk by Ikukunitama.",
+      },
+      {
+        time: "Dinner",
+        title: "Ittouya Oimazato (一燈屋 大今里店)",
+        kind: "food",
+        detail:
+          "Domestic beef offal yakiniku, with motsu-nabe and chiritori nabe. 1-37-15 Oimazato, Higashinari-ku, in the Imazato Shindo shopping street. About 2 minutes from Imazato Station Exit 7. From Tanimachi 9-chome, two stops east on the Sennichimae Line. Sunday 16:00–23:00, food last order 22:30. No regular closing day. 06-6976-6855.",
       },
     ],
   },

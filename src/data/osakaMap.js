@@ -534,6 +534,16 @@ export const osakaPlaces = [
     note: "2-4-6 Ueshio B1F. Underground jazz kissa near Tanimachi 9-chome, on the way toward Ikukunitama.",
   }),
   place({
+    id: "ittoya",
+    name: "Ittouya Oimazato",
+    area: "Imazato",
+    kind: "food",
+    days: [JAN31],
+    lat: 34.6714,
+    lng: 135.54373,
+    note: "1-37-15 Oimazato. Domestic beef offal yakiniku. About 2 minutes from Imazato Station Exit 7. Sunday 16:00–23:00.",
+  }),
+  place({
     id: "sumiyoshi",
     name: "Sumiyoshi Taisha",
     area: "Sumiyoshi",
