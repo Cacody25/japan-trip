@@ -449,6 +449,8 @@ export const days2027 = [
     keyword: "Dotonbori",
     title: "Dotonbori walk",
     note: "Cody's 15-stop Minami walk. Stops are 1–5 minutes apart. Start at Doguyasuji in the late morning, finish in American Village in the afternoon, then ride north for Fuku no Ne. Ebisu Bridge and the canal are best after dark; dinner is in Kitashinchi, so the walk stays in daylight.",
+    image: "dotonbori-route.jpg",
+    imageAlt: "Dotonbori walking route photos and numbered map of the 15 stops",
     stops: [
       {
         time: "1",

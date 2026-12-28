@@ -204,6 +204,14 @@ export default function Home2027() {
             <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground">
               {day.note || "One word for this day goes here. Shibuya, Disney, whatever the idea is."}
             </p>
+            {day.image ? (
+              <img
+                src={`${import.meta.env.BASE_URL}${String(day.image).replace(/^\//, "")}`}
+                alt={day.imageAlt || day.title || "Day map"}
+                className="mt-4 h-auto w-full rounded-[18px]"
+                decoding="async"
+              />
+            ) : null}
             {day.stops?.length ? (
               <div className="mt-6">
                 {day.stops.map((stop) => (
