@@ -81,6 +81,36 @@ export const noteSections = [
           "Monaka Ice Cream Sandwich",
         ],
       },
+      {
+        heading: "FamilyMart ice cream",
+        bullets: [
+          "1 Waffle Cone Vanilla ¥248",
+          "2 Premium Vanilla ¥298",
+          "3 Cookies & Cream ¥248",
+          "4 Chocolate & Vanilla Swirl ¥248",
+          "5 Chocolate Bar (Almond) ¥218",
+        ],
+      },
+      {
+        heading: "7-Eleven ice cream",
+        bullets: [
+          "1 7Premium Monaka Vanilla ¥149",
+          "2 Gold Milk Ice Cream ¥321",
+          "3 Choco Mint Bar ¥194",
+          "4 PARM (Chocolate) ¥194",
+          "5 Milk Vanilla Soft Serve ¥300",
+        ],
+      },
+      {
+        heading: "Lawson ice cream",
+        bullets: [
+          "1 Melon Pan Ice Cream ¥203",
+          "2 Uchi Café Milk Vanilla ¥248",
+          "3 Crunchy Chocolate Bar ¥214",
+          "4 Uchi Café Café Latte ¥248",
+          "5 Uchi Café Premium Roll Cake Ice Cream ¥268",
+        ],
+      },
     ],
   },
 ];
