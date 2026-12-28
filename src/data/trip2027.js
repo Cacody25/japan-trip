@@ -214,9 +214,8 @@ export const days2027 = [
     date: "2027-02-07",
     city: "Tokyo",
     keyword: "Akasaka",
-    chef: "Sakai",
     title: "Akasaka",
-    note: "Harry Potter exit, Hie Shrine, then Sakai at La Rochelle.",
+    note: "Harry Potter exit, then Hie Shrine.",
     stops: [
       {
         time: "Afternoon",
@@ -235,13 +234,6 @@ export const days2027 = [
         title: "Hie Shrine",
         kind: "sight",
         detail: "Striking red torii staircase up the hill. Short walk from Tameike-Sanno / Kokkai-gijomae.",
-      },
-      {
-        time: "Dinner",
-        title: "La Rochelle Sanno",
-        kind: "food",
-        detail:
-          "Iron Chef Hiroyuki Sakai. Tokyu Capitol Tower 1F, 2-10-3 Nagatacho — the entrance faces the street, not the hotel lobby. Tameike-Sanno Exit 5 (Ginza or Namboku) or Kokkai-gijidomae Exit 5 (Marunouchi or Chiyoda). Dinner from 18:00, last order 20:00. Closed Monday and Tuesday except national holidays, so this Sunday is an open night. Standard Seasonal Dinner ¥16,500. Drinks about ¥1,800. Service ¥1,830 (10%). About ¥20,130. Reservations open 60 days ahead. Not booked yet. Call 03-3500-1031.",
       },
     ],
   },
@@ -771,10 +763,19 @@ export const days2027 = [
   {
     date: "2027-02-13",
     city: "Tokyo",
-    keyword: "Open",
-    title: "Open",
-    note: "Open day before the flight home.",
-    stops: [],
+    keyword: "Akasaka",
+    chef: "Sakai",
+    title: "La Rochelle",
+    note: "Dinner is Sakai at La Rochelle. Daytime is still open.",
+    stops: [
+      {
+        time: "Dinner",
+        title: "La Rochelle Sanno",
+        kind: "food",
+        detail:
+          "Iron Chef Hiroyuki Sakai. Tokyu Capitol Tower 1F, 2-10-3 Nagatacho — the entrance faces the street, not the hotel lobby. Tameike-Sanno Exit 5 (Ginza or Namboku) or Kokkai-gijidomae Exit 5 (Marunouchi or Chiyoda). Dinner from 18:00, last order 20:00. Closed Monday and Tuesday except national holidays, so this Saturday is an open night. The February calendar is not posted yet. Standard Seasonal Dinner ¥16,500. Drinks about ¥1,800. Service ¥1,830 (10%). About ¥20,130. Reservations open 60 days ahead. Not booked yet. Call 03-3500-1031.",
+      },
+    ],
   },
   {
     date: "2027-02-14",
