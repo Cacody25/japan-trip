@@ -418,7 +418,7 @@ export const days2027 = [
     city: "Osaka",
     keyword: "Pokemon",
     title: "Pokémon Centers",
-    note: "Umeda in the morning, Shinsaibashi in the afternoon, jazz in that neighborhood after.",
+    note: "Umeda in the morning, including the RX-78F00/E Gundam Head on LUCUA South 10F, then Shinsaibashi in the afternoon, jazz in that neighborhood after.",
     stops: [
       {
         time: "Late morning",
@@ -426,6 +426,13 @@ export const days2027 = [
         kind: "shop",
         detail:
           "LUCUA SOUTH 13F, 3-1-1 Umeda, Kita-ku. About 5 minutes from JR Osaka Station central exit. Official hours 10:00–20:00 daily — confirm before you go. Start in Umeda, then ride the Midosuji Line south.",
+      },
+      {
+        time: "Same morning",
+        title: "RX-78F00/E Gundam Head",
+        kind: "sight",
+        detail:
+          "GUNDAM HEAD LAB, LUCUA South 10F, LUCUA Characters World, 3-1-1 Umeda. The Expo 2025 life-size Gundam head, about 2.2 m tall. Opened December 4, 2026, with no closing date. Expected to stay at least through the February 2027 grand opening of THE GUNDAM BASE OSAKA one floor above, on 11F. Hours 10:00–20:00. Same building as the Pokémon Center, three floors down.",
       },
       {
         time: "Same morning",

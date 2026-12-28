@@ -54,6 +54,16 @@ export const osakaPlaces = [
     note: "LUCUA South 13F, 3-1-1 Umeda. About 5 minutes from JR Osaka. 10:00–20:00.",
   }),
   place({
+    id: "gundam-head",
+    name: "RX-78F00/E Gundam Head",
+    area: "Umeda",
+    kind: "sight",
+    days: [FEB1],
+    lat: 34.7027,
+    lng: 135.4963,
+    note: "GUNDAM HEAD LAB, LUCUA South 10F. Opened Dec 4, 2026, no closing date. 10:00–20:00. Same building as the Pokémon Center.",
+  }),
+  place({
     id: "ohatsu",
     name: "Tsuyuten Shrine (Ohatsu Tenjin)",
     area: "Umeda",
