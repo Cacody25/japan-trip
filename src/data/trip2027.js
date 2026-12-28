@@ -446,43 +446,114 @@ export const days2027 = [
   {
     date: "2027-01-30",
     city: "Osaka",
-    keyword: "Fuku",
-    title: "Fuku no Ne",
-    note: "Den Den Town in the afternoon, then Tenmangu and Fuku north of Umeda.",
+    keyword: "Dotonbori",
+    title: "Dotonbori walk",
+    note: "Cody's 15-stop Minami walk. Stops are 1–5 minutes apart. Start at Doguyasuji in the late morning, finish in American Village in the afternoon, then ride north for Fuku no Ne. Ebisu Bridge and the canal are best after dark; dinner is in Kitashinchi, so the walk stays in daylight.",
     stops: [
       {
-        time: "From 12:00",
-        title: "cardshop Gotcha!",
-        kind: "tcg",
-        detail:
-          "Kotobuki Building 4F, 2-6-1 Namba-naka, on Otaroad. About 17 minutes south of the hotel. 12:00–20:00. Closed Tuesdays, so this Saturday works. 070-4807-7059.",
-      },
-      {
-        time: "Same walk",
-        title: "Card Shop Allium",
-        kind: "tcg",
-        detail:
-          "Room 203, 1-4-19 Nipponbashi-nishi. About 21 minutes from the hotel. 12:00–20:00, buyback until 19:00.",
-      },
-      {
-        time: "Far end",
-        title: "Suruga-ya Osaka Nipponbashi",
+        time: "1",
+        title: "Sennichimae Doguyasuji Shopping Street",
         kind: "shop",
         detail:
-          "Main building, 4-11-3 Nipponbashi. About 25 minutes from the hotel. The big used floor: figures, games, and hobbies. 10:00–21:00, open daily. 06-6641-2500.",
+          "Covered kitchenware arcade from 1882. Sakai Ichimonji Mitsuhide knives with engraving and flight packing. Cast-iron takoyaki plates, Nambu ironware, copper pans. Osaka Shikki tableware. Design Pocket food replicas. Stainless knives travel easier than high-carbon steel.",
       },
       {
-        time: "Next door",
-        title: "Mandarake Grand Chaos",
-        kind: "shop",
+        time: "2",
+        title: "Kuromon Market",
+        kind: "food",
         detail:
-          "4-12-6 Nipponbashi, beside Suruga-ya. Six floors of used manga, toys, and doujinshi. 12:00–20:00, open daily. Buyback until 19:30. 06-6636-7077.",
+          "Osaka's Kitchen, about 150 stalls. Maguroya Kurogin tuna, Kuromon Sanpei uni, crab, and scallops, wagyu, tamagoyaki, fruit, winter pufferfish. Eat at stall seating, not while walking. Keep cameras small.",
+      },
+      {
+        time: "3",
+        title: "Naruto Taiyaki Hompo",
+        kind: "food",
+        detail:
+          "Sennichimae / Aiaibashi. Baked one at a time. Azuki, Naruto Kintoki, egg-yolk custard. Split head or tail first.",
+      },
+      {
+        time: "4",
+        title: "Sennichimae (Nipponbashi) Street",
+        kind: "sight",
+        detail:
+          "Connects Den Den Town and Namba. Kinryu Ramen since 1982, arcades, pachinko, Namba Grand Kagetsu, takoyaki.",
+      },
+      {
+        time: "5",
+        title: "Hozenji Temple",
+        kind: "sight",
+        detail:
+          "Founded 1637. Mizukake Fudo survived 1945. Pour water with a ladle. Bow, no flash, don't photograph people praying.",
+      },
+      {
+        time: "6",
+        title: "Hozenji Yokocho",
+        kind: "food",
+        detail: "Stone alleys. Meoto Zenzai est. 1883, kappo, yakitori, Yakizen modanyaki. No tripods.",
+      },
+      {
+        time: "7",
+        title: "Ukiyo Koji",
+        kind: "sight",
+        detail:
+          "Between Hozenji Yokocho and Dotonbori, next to Dotonbori Imai. Dioramas, lanterns, Issun-boshi shrine.",
+      },
+      {
+        time: "8",
+        title: "Dotonbori",
+        kind: "sight",
+        detail:
+          "Canal from 1612. Glico, Kani Doraku crab, Kuidaore Taro, Shochikuza. Takoya Dotonbori Kukuru, okonomiyaki, kushikatsu.",
+      },
+      {
+        time: "9",
+        title: "Ebisu Bashi-Suji Shopping Street",
+        kind: "shop",
+        detail: "Otora Kamaboko since 1876, 551 Horai. Look up for old plasterwork.",
+      },
+      {
+        time: "10",
+        title: "Ebisu Bridge",
+        kind: "sight",
+        detail: "Best Glico view. Photo from the eastern railing facing northwest after dark.",
+      },
+      {
+        time: "11",
+        title: "Tombori River Walk",
+        kind: "sight",
+        detail: "Opened 2004. Neon reflections, cruise boats. Quieter south side, best evening.",
+      },
+      {
+        time: "12",
+        title: "Soemoncho",
+        kind: "sight",
+        detail: "North of the canal. Neon, yakitori, ramen, izakaya, Acchichi Honpo. Skip street touts.",
+      },
+      {
+        time: "13",
+        title: "Shinsaibashi-Suji Shopping Street",
+        kind: "shop",
+        detail: "Daimaru Shinsaibashi, cosmetics, fashion, tea, lacquer. Passport for tax-free.",
+      },
+      {
+        time: "14",
+        title: "Mido-Suji",
+        kind: "sight",
+        detail: "44m boulevard, ginkgo trees, 29 sculptures, luxury shops.",
+      },
+      {
+        time: "15",
+        title: "American Village",
+        kind: "sight",
+        detail:
+          "Triangle Park, Peace on Earth mural, street lamps, vintage, Time Bomb Records, Big Step. Kogaryu takoyaki. Afternoons liveliest.",
       },
       {
         time: "Then north",
-        title: "Osaka Tenmangu",
-        kind: "sight",
-        detail: "2-1-8 Tenjinbashi. North of Umeda along Tenjinbashisuji. Ride up from Namba after the card shops, and do this before dinner in Kitashinchi.",
+        title: "Ride to Kitashinchi",
+        kind: "train",
+        detail:
+          "Fuku no Ne is in Kitashinchi, north of Umeda. From Shinsaibashi or Namba, ride the Midosuji Line toward Umeda. Dinner opens at 17:00, food last order 22:00. Saturday is an open night.",
       },
       {
         time: "Dinner",
