@@ -643,10 +643,36 @@ export const days2027 = [
   {
     date: "2027-02-09",
     city: "Tokyo",
-    keyword: "Open",
-    title: "Open",
-    note: "Open day in Tokyo.",
-    stops: [],
+    keyword: "Akiba",
+    title: "Akihabara",
+    note: "Japan 1.0 Akihabara stops: the shop hunt, bamboo-leaf sushi, then mAach and 2k540.",
+    stops: [
+      {
+        time: "Afternoon",
+        title: "Akihabara: otaku, TCG & watch hunt",
+        kind: "tcg",
+        items: [
+          "Retro & pop culture — Mandarake Complex, Super Potato, Radio Kaikan, Radio Center (1-14-2 Sotokanda — electronics under the tracks), Don Quijote, Yodobashi Camera, BOOKOFF Akihabara Station (1 min from the central gate, 10:00–22:00)",
+          "Gunpla gifts — EG & HG: Yodobashi Akiba 6F first (MSRP + tax-free), then Bic Camera AKIBA 7F if shelves look thin. Yellow Submarine Radio Kaikan 6F and VOLKS Hobby Tengoku 2 for kits + nippers. Suruga-ya Plamodel (Chuo-dori) for sealed used HG bargains.",
+          "TCG shops — Hareruya 2, Magi Akihabara, Fukufuku, Taro, Card Secret, Valuable Card Tokyo, Trading Card Shop YK",
+          "Watch shops — VIN Time (Ginza), Mizutani Camera (Akihabara)",
+          "Culture & solo spot — Hanabusa Inari Shrine, Kanda Myojin (the big shrine 5 min north), Dashiya (solo dashi / ochazuke)",
+        ],
+      },
+      {
+        time: "Before they sell out",
+        title: "Sasamaki Kenuki Sushi (笹巻けぬきすし総本店)",
+        kind: "food",
+        detail:
+          "Udagawa Bldg 1F, 2-12 Kanda Ogawacho — Edo-era (1702) bamboo-leaf sushi, takeout classic (best ~3 hrs after making). Mon–Sat ~10:00 until sold out · closed Sun/holidays · cash · ~3 min from Ogawamachi. Hit before they sell out, then on to mAach.",
+      },
+      {
+        time: "Late afternoon",
+        title: "mAach ecute & 2k540 Aki-Oka Artisan",
+        kind: "shop",
+        detail: "Kanda Manseibashi, plus artisan shops under the train tracks between Akihabara and Okachimachi.",
+      },
+    ],
   },
   {
     date: "2027-02-10",
