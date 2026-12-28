@@ -53,9 +53,8 @@ export const days2027 = [
     date: "2027-02-06",
     city: "Tokyo",
     keyword: "Shibuya",
-    chef: "Kobe",
     title: "Meiji & Shibuya",
-    note: "Meiji Shrine, the Shibuya walk, then dinner in Ebisu.",
+    note: "Meiji Shrine, then the Shibuya walk.",
     stops: [
       {
         time: "Morning",
@@ -128,13 +127,6 @@ export const days2027 = [
         kind: "food",
         detail:
           "Shoriki Bldg B1F, 1-5-4 Dogenzaka — giant shrimp + king crab tempura + Wagyu sukiyaki piled in one bowl (Wagyu Sukiyaki Chanko Tendon ¥4,980). Daily 12:00–23:00 · Sun until 22:30.",
-      },
-      {
-        time: "Dinner",
-        title: "Cantina degli Amici Ebisu",
-        kind: "food",
-        detail:
-          "Chef Yohei Yoshida (吉田 洋平). He trained alongside Masahiko Kobe for about twenty years, took over as head chef of Ristorante Massa in 2019, and now leads this wine cantina in the same Ebisu room. Kobayashi Tekko Building 1F, 1-23-22 Ebisu. From JR Ebisu East Exit, walk straight on Ebisu-dori, turn left at the Ebisu 4-chome crossing, and it is on the right. One Yamanote stop from Shibuya. A la carte Italian. The shop page has no hours posted — book at ristorantemassaclub@gmail.com. Chef's Omakase Prix Fixe ¥10,780. Non-alc about ¥1,500. Service ¥0–¥1,228. About ¥12,280–¥13,508. Not booked yet.",
       },
       {
         time: "After, if you stay",
@@ -659,10 +651,19 @@ export const days2027 = [
   {
     date: "2027-02-10",
     city: "Tokyo",
-    keyword: "Open",
-    title: "Open",
-    note: "Open day in Tokyo.",
-    stops: [],
+    keyword: "Ebisu",
+    chef: "Kobe",
+    title: "Cantina degli Amici",
+    note: "Dinner is Kobe at Cantina degli Amici. Daytime is still open. Hours are not posted, so confirm before you go.",
+    stops: [
+      {
+        time: "Dinner",
+        title: "Cantina degli Amici Ebisu",
+        kind: "food",
+        detail:
+          "Chef Yohei Yoshida (吉田 洋平). He trained alongside Masahiko Kobe for about twenty years, took over as head chef of Ristorante Massa in 2019, and now leads this wine cantina in the same Ebisu room. Kobayashi Tekko Building 1F, 1-23-22 Ebisu. From JR Ebisu East Exit, walk straight on Ebisu-dori, turn left at the Ebisu 4-chome crossing, and it is on the right. One Yamanote stop from Shibuya. A la carte Italian. The shop page has no hours posted, and the previous restaurant in this room was closed on Wednesday, so confirm this Wednesday night before you go. Book at ristorantemassaclub@gmail.com. Chef's Omakase Prix Fixe ¥10,780. Non-alc about ¥1,500. Service ¥0–¥1,228. About ¥12,280–¥13,508. Not booked yet.",
+      },
+    ],
   },
   {
     date: "2027-02-08",
