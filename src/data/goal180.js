@@ -1,17 +1,16 @@
 export const GOAL_180 = {
-  name: "180",
-  startDate: "2026-12-26",
-  goalDate: "2027-02-24",
+  name: "185",
+  startDate: "2026-12-28",
+  goalDate: "2027-01-27",
   startWeight: 196,
-  targetWeight: 180,
+  targetWeight: 185,
   circuit: "20 push-ups · 20 squats · 20 lunges × 3",
-  bike: "30–60 min on the bike",
+  bike: "30 min on the bike, then optional +30 min blocks",
 };
 
 export const GOAL_MONTHS = [
   { label: "December", year: 2026, monthIndex: 11 },
   { label: "January", year: 2027, monthIndex: 0 },
-  { label: "February", year: 2027, monthIndex: 1 },
 ];
 
 export function parseIso(iso) {

@@ -1,6 +1,6 @@
 export const trip2027 = {
   name: "Japan 2.0",
-  range: "Feb 24 — Mar 10",
+  range: "Jan 27 — Feb 14",
   year: 2027,
 };
 
@@ -10,10 +10,10 @@ export const cityTone = {
 };
 
 // One keyword per day. Empty means the day is still open.
-// Feb 24–25 Tokyo, Feb 26–Mar 2 Osaka, Mar 3–10 Tokyo.
+// Jan 27–28 Tokyo, Jan 29–Feb 5 Osaka, Feb 5–14 Tokyo. Feb 3 is the Kyoto day trip. Feb 5 is the train back. Feb 9 is the Mount Fuji day trip.
 export const days2027 = [
   {
-    date: "2027-02-24",
+    date: "2027-01-27",
     city: "Tokyo",
     keyword: "Fly",
     title: "Fly out",
@@ -21,7 +21,7 @@ export const days2027 = [
     stops: [],
   },
   {
-    date: "2027-02-25",
+    date: "2027-01-28",
     city: "Tokyo",
     keyword: "Shinjuku",
     title: "Shinjuku",
@@ -50,12 +50,11 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-06",
+    date: "2027-02-06",
     city: "Tokyo",
     keyword: "Shibuya",
-    chef: "Kobe",
     title: "Meiji & Shibuya",
-    note: "Meiji Shrine, the Shibuya walk, then dinner in Ebisu.",
+    note: "Meiji Shrine, then the Shibuya walk.",
     stops: [
       {
         time: "Morning",
@@ -130,13 +129,6 @@ export const days2027 = [
           "Shoriki Bldg B1F, 1-5-4 Dogenzaka — giant shrimp + king crab tempura + Wagyu sukiyaki piled in one bowl (Wagyu Sukiyaki Chanko Tendon ¥4,980). Daily 12:00–23:00 · Sun until 22:30.",
       },
       {
-        time: "Dinner",
-        title: "Cantina degli Amici Ebisu",
-        kind: "food",
-        detail:
-          "Chef Yohei Yoshida (吉田 洋平). He trained alongside Masahiko Kobe for about twenty years, took over as head chef of Ristorante Massa in 2019, and now leads this wine cantina in the same Ebisu room. Kobayashi Tekko Building 1F, 1-23-22 Ebisu. From JR Ebisu East Exit, walk straight on Ebisu-dori, turn left at the Ebisu 4-chome crossing, and it is on the right. One Yamanote stop from Shibuya. A la carte Italian. The shop page has no hours posted — book at ristorantemassaclub@gmail.com. Chef's Omakase Prix Fixe ¥10,780. Non-alc about ¥1,500. Service ¥0–¥1,228. About ¥12,280–¥13,508. Not booked yet.",
-      },
-      {
         time: "After, if you stay",
         title: "PASS — hi-fi listening bar (Shibuya)",
         kind: "food",
@@ -160,7 +152,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-04",
+    date: "2027-02-11",
     city: "Tokyo",
     keyword: "Akiba",
     chef: "Michiba",
@@ -211,48 +203,163 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-07",
+    date: "2027-02-07",
     city: "Tokyo",
-    keyword: "Akasaka",
-    chef: "Sakai",
-    title: "Akasaka",
-    note: "Harry Potter exit, Hie Shrine, then Sakai at La Rochelle.",
+    keyword: "Odaiba",
+    title: "Toyosu / Tsukiji & Odaiba",
+    note: "Market breakfast by the bay, then a waterfront day. Toyosu Market is closed this Sunday.",
     stops: [
       {
-        time: "Afternoon",
-        title: "Akasaka Station — Harry Potter Exit 3B",
-        kind: "sight",
+        time: "9:00 AM",
+        title: "Market breakfast",
+        kind: "food",
         detail:
-          "Tokyo Metro Chiyoda Line. Exit 3B has a wizarding-themed red staircase, Hogwarts-style portraits, magical creature shadows, a large Time-Turner sculpture, and Harry Potter theme music.",
+          "Toyosu Market is closed on Sunday, so start at Tsukiji Outer Market. Many shops close on Sunday, so eat at the counters that are open. Namiyoke Inari is in the stalls and Tsukiji Hongan-ji is the temple across the street.",
+      },
+      {
+        time: "Daytime",
+        title: "Toyosu Bay + Odaiba (keep the bay together)",
+        kind: "sight",
+        detail: "Yurikamome links Toyosu → Shin-Toyosu (teamLab Planets) → Odaiba — avoid criss-crossing the city. teamLab Planets is open this Sunday.",
         items: [
-          "TBS Akasaka ACT Theater — Harry Potter and the Cursed Child",
-          "Official Harry Potter Café — just outside the station",
-          "Harry Potter Mahou Dokoro — official merchandise shop",
+          "teamLab Planets TOKYO (Shin-Toyosu) — book timed tickets ahead",
+          "Odaiba Seaside Park (Odaiba Kaihin Koen)",
+          "DiverCity Tokyo Plaza — life-sized Unicorn Gundam Statue · THE GUNDAM BASE TOKYO on 7F (official EG & HG + exclusives, MSRP)",
+          "Panasonic Center Tokyo & Miraikan — National Museum of Emerging Science and Innovation",
+          "Fuji TV Building",
+          "Tokyo Joypolis — indoor arcade and amusement park",
         ],
       },
       {
-        time: "Nearby",
-        title: "Hie Shrine",
-        kind: "sight",
-        detail: "Striking red torii staircase up the hill. Short walk from Tameike-Sanno / Kokkai-gijomae.",
+        time: "Optional Poke!",
+        title: "Pokémon Center TOKYO-BAY",
+        kind: "shop",
+        detail:
+          "LaLaport TOKYO-BAY West Wing 2F (Funabashi) — full official Center across the bay if you want a detour from Toyosu / Odaiba (~30–40 min).",
+      },
+      {
+        time: "Lunch / if nearby",
+        title: "Tempura Kakiage Nomura (Shinbashi)",
+        kind: "food",
+        detail:
+          "6-13-13 Shinbashi 1F — ~4 min from Onarimon. Michelin Bib Gourmand kakiage don (shrimp, ¥1,600 / special ¥2,100). Closed Sunday, so this stop does not work today.",
       },
       {
         time: "Dinner",
-        title: "La Rochelle Sanno",
+        title: "Shinbashi Yakiniku New Myondon",
         kind: "food",
         detail:
-          "Iron Chef Hiroyuki Sakai. Tokyu Capitol Tower 1F, 2-10-3 Nagatacho — the entrance faces the street, not the hotel lobby. Tameike-Sanno Exit 5 (Ginza or Namboku) or Kokkai-gijidomae Exit 5 (Marunouchi or Chiyoda). Dinner from 18:00, last order 20:00. Closed Monday and Tuesday except national holidays, so this Sunday is an open night. Standard Seasonal Dinner ¥16,500. Drinks about ¥1,800. Service ¥1,830 (10%). About ¥20,130. Reservations open 60 days ahead. Not booked yet. Call 03-3500-1031.",
+          "6-22-7 Shinbashi — Korean BBQ house near Onarimon (Exit A3b, ~3 min), right by Tokyo Tower. Miyazaki wagyu skirt steak + secret sauce · dinner course ¥5,000–7,000 · AYCE drinks +¥2,000. Closed Monday, Sunday, and holidays, so this Sunday dinner does not work.",
+      },
+      {
+        time: "Evening",
+        title: "Tokyo Tower",
+        kind: "sight",
+        detail: "Nighttime views over the city — short hop from Onarimon. Zojo-ji is the temple at the foot of the tower.",
+      },
+      {
+        time: "If nearby",
+        title: "Skin — Roppongi & Motoazabu",
+        kind: "note",
+        detail:
+          "One stop from Kamiyacho. Azabu Beauty Clinic — AXALL ROPPONGI 6F, 7-8-6 Roppongi, closed Sunday. Motoazabu Skin Clinic — Cadre 2F, 3-10-5 Motoazabu, ~2 min from Roppongi Hills (reception 9:00–18:00).",
       },
     ],
   },
   {
-    date: "2027-03-05",
+    date: "2027-02-12",
     city: "Tokyo",
-    keyword: "Akasaka",
+    keyword: "Asakusa",
     chef: "Chen",
-    title: "Shisen Hanten",
-    note: "Dinner is Chen at Shisen Hanten. Daytime is still open.",
+    title: "Tokyo on foot",
+    note: "Cody's 12-stop walk, about 7.6 km, from Kaminarimon to Yanaka Ginza. Dinner is Chen at Shisen Hanten.",
+    image: "tokyo-on-foot.jpg",
+    imageAlt: "Illustrated Tokyo on foot map of the 12 stops from Kaminarimon Gate to Yanaka Ginza",
     stops: [
+      {
+        time: "Start",
+        title: "Ride to Asakusa",
+        kind: "train",
+        detail: "From the hotel, ride to Asakusa and start at Kaminarimon. The walk runs north through Ueno and ends in Yanaka.",
+      },
+      {
+        time: "1",
+        title: "Kaminarimon Gate",
+        kind: "sight",
+        detail: "The Thunder Gate at the south entrance to Senso-ji. Start the walk here.",
+      },
+      {
+        time: "2",
+        title: "Nakamise Street",
+        kind: "shop",
+        detail: "The shopping street from Kaminarimon to the temple. Snacks and souvenirs on the way in.",
+      },
+      {
+        time: "3",
+        title: "Senso-ji Temple",
+        kind: "sight",
+        detail: "Asakusa's main temple. The grounds sit at the north end of Nakamise.",
+      },
+      {
+        time: "4",
+        title: "Asakusa Shrine",
+        kind: "sight",
+        detail: "The Shinto shrine beside the main hall. This is the one where you clap.",
+      },
+      {
+        time: "5",
+        title: "Kappabashi Kitchenware Street",
+        kind: "shop",
+        detail: "Professional knives and kitchen goods, west of Asakusa on the way toward Ueno.",
+      },
+      {
+        time: "6",
+        title: "Ameyoko Shopping Street",
+        kind: "shop",
+        detail: "Market street under the tracks between Okachimachi and Ueno. Street food along the walk.",
+      },
+      {
+        time: "7",
+        title: "Shinobazu Pond",
+        kind: "sight",
+        detail: "The pond on the south side of Ueno Park. The Benten hall sits on the island.",
+      },
+      {
+        time: "8",
+        title: "Ueno Park",
+        kind: "sight",
+        detail: "Walk the park north from Shinobazu Pond toward the shrine and the museum.",
+      },
+      {
+        time: "9",
+        title: "Ueno Toshogu Shrine",
+        kind: "sight",
+        detail: "The shrine inside Ueno Park, on the path toward the Tokyo National Museum.",
+      },
+      {
+        time: "10",
+        title: "Tokyo National Museum",
+        kind: "sight",
+        detail: "At the north end of Ueno Park. Go in if the galleries fit the afternoon, then continue to Yanaka.",
+      },
+      {
+        time: "11",
+        title: "Yanaka Cemetery",
+        kind: "sight",
+        detail: "The cemetery walk north of Ueno. Tenno-ji is the temple beside it.",
+      },
+      {
+        time: "12",
+        title: "Yanaka Ginza",
+        kind: "shop",
+        detail: "The shopping street at the end of the walk. Tiny shops, snacks, and the old neighborhood streets.",
+      },
+      {
+        time: "Then west",
+        title: "Ride to Nagatacho",
+        kind: "train",
+        detail: "After Yanaka Ginza, ride to Nagatacho for dinner. Chen is about 3 minutes from Exit 4. Dinner opens at 17:00, last order 21:00.",
+      },
       {
         time: "Dinner",
         title: "Akasaka Shisen Hanten (赤坂四川飯店)",
@@ -263,7 +370,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-02-26",
+    date: "2027-01-29",
     city: "Osaka",
     keyword: "Train",
     title: "Train to Osaka",
@@ -281,7 +388,7 @@ export const days2027 = [
         title: "Pokémon Center OSAKA DX",
         kind: "shop",
         detail:
-          "Daimaru Shinsaibashi main building 9F, 1-7-1 Shinsaibashisuji. About 3–5 minutes from the hotel. Official hours 10:00–20:00, so take it before close. The café and MINT are on this floor. The same floor is on the March 1 afternoon if tonight runs short.",
+          "Daimaru Shinsaibashi main building 9F, 1-7-1 Shinsaibashisuji. About 3–5 minutes from the hotel. Official hours 10:00–20:00, so take it before close. The café and MINT are on this floor. The same floor is on the Feb 1 afternoon if tonight runs short.",
       },
       {
         time: "Same neighborhood",
@@ -307,11 +414,11 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-01",
+    date: "2027-02-01",
     city: "Osaka",
     keyword: "Pokemon",
     title: "Pokémon Centers",
-    note: "Umeda in the morning, Shinsaibashi in the afternoon, jazz in that neighborhood after.",
+    note: "Umeda in the morning, including the RX-78F00/E Gundam Head on LUCUA South 10F, then Shinsaibashi in the afternoon, jazz in that neighborhood after.",
     stops: [
       {
         time: "Late morning",
@@ -319,6 +426,13 @@ export const days2027 = [
         kind: "shop",
         detail:
           "LUCUA SOUTH 13F, 3-1-1 Umeda, Kita-ku. About 5 minutes from JR Osaka Station central exit. Official hours 10:00–20:00 daily — confirm before you go. Start in Umeda, then ride the Midosuji Line south.",
+      },
+      {
+        time: "Same morning",
+        title: "RX-78F00/E Gundam Head",
+        kind: "sight",
+        detail:
+          "GUNDAM HEAD LAB, LUCUA South 10F, LUCUA Characters World, 3-1-1 Umeda. The Expo 2025 life-size Gundam head, about 2.2 m tall. Opened December 4, 2026, with no closing date. Expected to stay at least through the February 2027 grand opening of THE GUNDAM BASE OSAKA one floor above, on 11F. Hours 10:00–20:00. Same building as the Pokémon Center, three floors down.",
       },
       {
         time: "Same morning",
@@ -360,7 +474,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-02",
+    date: "2027-02-02",
     city: "Osaka",
     keyword: "USJ",
     title: "Universal Studios",
@@ -423,45 +537,125 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-02-27",
+    date: "2027-01-30",
     city: "Osaka",
-    keyword: "Fuku",
-    title: "Fuku no Ne",
-    note: "Den Den Town in the afternoon, then Tenmangu and Fuku north of Umeda.",
+    keyword: "Dotonbori",
+    title: "Dotonbori walk",
+    note: "Cody's 15-stop Minami walk. Stops are 1–5 minutes apart. Optional early start: Hinomaru Market at Osaka Gokoku Shrine, 7:00–15:00. Start at Doguyasuji in the late morning, finish in American Village in the afternoon, then ride north for Fuku no Ne. Ebisu Bridge and the canal are best after dark; dinner is in Kitashinchi, so the walk stays in daylight.",
+    image: "dotonbori-route.jpg",
+    imageAlt: "Dotonbori walking route photos and numbered map of the 15 stops",
     stops: [
       {
-        time: "From 12:00",
-        title: "cardshop Gotcha!",
-        kind: "tcg",
-        detail:
-          "Kotobuki Building 4F, 2-6-1 Namba-naka, on Otaroad. About 17 minutes south of the hotel. 12:00–20:00. Closed Tuesdays, so this Saturday works. 070-4807-7059.",
-      },
-      {
-        time: "Same walk",
-        title: "Card Shop Allium",
-        kind: "tcg",
-        detail:
-          "Room 203, 1-4-19 Nipponbashi-nishi. About 21 minutes from the hotel. 12:00–20:00, buyback until 19:00.",
-      },
-      {
-        time: "Far end",
-        title: "Suruga-ya Osaka Nipponbashi",
+        time: "Optional",
+        title: "Hinomaru Market",
         kind: "shop",
         detail:
-          "Main building, 4-11-3 Nipponbashi. About 25 minutes from the hotel. The big used floor: figures, games, and hobbies. 10:00–21:00, open daily. 06-6641-2500.",
+          "Optional, not a required stop. Osaka Gokoku Shrine, 1-1-77 Minami-Kagaya, Suminoe-ku. Second-to-last day of the month, so this Saturday. About 40 stalls, 7:00–15:00, free. Antiques, ceramics, vintage tools, kimono. Outside Suminoekoen Station on the Yotsubashi Line, about 15–20 minutes south of Namba and Dotonbori. Go early if you want it, then come back for the late-morning walk. The market stays open until 15:00.",
       },
       {
-        time: "Next door",
-        title: "Mandarake Grand Chaos",
+        time: "1",
+        title: "Sennichimae Doguyasuji Shopping Street",
         kind: "shop",
         detail:
-          "4-12-6 Nipponbashi, beside Suruga-ya. Six floors of used manga, toys, and doujinshi. 12:00–20:00, open daily. Buyback until 19:30. 06-6636-7077.",
+          "Covered kitchenware arcade from 1882. Sakai Ichimonji Mitsuhide knives with engraving and flight packing. Cast-iron takoyaki plates, Nambu ironware, copper pans. Osaka Shikki tableware. Design Pocket food replicas. Stainless knives travel easier than high-carbon steel.",
+      },
+      {
+        time: "2",
+        title: "Kuromon Market",
+        kind: "food",
+        detail:
+          "Osaka's Kitchen, about 150 stalls. Maguroya Kurogin tuna, Kuromon Sanpei uni, crab, and scallops, wagyu, tamagoyaki, fruit, winter pufferfish. Eat at stall seating, not while walking. Keep cameras small.",
+      },
+      {
+        time: "3",
+        title: "Naruto Taiyaki Hompo",
+        kind: "food",
+        detail:
+          "Sennichimae / Aiaibashi. Baked one at a time. Azuki, Naruto Kintoki, egg-yolk custard. Split head or tail first.",
+      },
+      {
+        time: "4",
+        title: "Sennichimae (Nipponbashi) Street",
+        kind: "sight",
+        detail:
+          "Connects Den Den Town and Namba. Kinryu Ramen since 1982, arcades, pachinko, Namba Grand Kagetsu, takoyaki.",
+      },
+      {
+        time: "5",
+        title: "Hozenji Temple",
+        kind: "sight",
+        detail:
+          "Founded 1637. Mizukake Fudo survived 1945. Pour water with a ladle. Bow, no flash, don't photograph people praying.",
+      },
+      {
+        time: "6",
+        title: "Hozenji Yokocho",
+        kind: "food",
+        detail: "Stone alleys. Meoto Zenzai est. 1883, kappo, yakitori, Yakizen modanyaki. No tripods.",
+      },
+      {
+        time: "7",
+        title: "Ukiyo Koji",
+        kind: "sight",
+        detail:
+          "Between Hozenji Yokocho and Dotonbori, next to Dotonbori Imai. Dioramas, lanterns, Issun-boshi shrine.",
+      },
+      {
+        time: "8",
+        title: "Dotonbori",
+        kind: "sight",
+        detail:
+          "Canal from 1612. Glico, Kani Doraku crab, Kuidaore Taro, Shochikuza. Takoya Dotonbori Kukuru, okonomiyaki, kushikatsu.",
+      },
+      {
+        time: "9",
+        title: "Ebisu Bashi-Suji Shopping Street",
+        kind: "shop",
+        detail: "Otora Kamaboko since 1876, 551 Horai. Look up for old plasterwork.",
+      },
+      {
+        time: "10",
+        title: "Ebisu Bridge",
+        kind: "sight",
+        detail: "Best Glico view. Photo from the eastern railing facing northwest after dark.",
+      },
+      {
+        time: "11",
+        title: "Tombori River Walk",
+        kind: "sight",
+        detail: "Opened 2004. Neon reflections, cruise boats. Quieter south side, best evening.",
+      },
+      {
+        time: "12",
+        title: "Soemoncho",
+        kind: "sight",
+        detail: "North of the canal. Neon, yakitori, ramen, izakaya, Acchichi Honpo. Skip street touts.",
+      },
+      {
+        time: "13",
+        title: "Shinsaibashi-Suji Shopping Street",
+        kind: "shop",
+        detail: "Daimaru Shinsaibashi, cosmetics, fashion, tea, lacquer. Passport for tax-free.",
+      },
+      {
+        time: "14",
+        title: "Mido-Suji",
+        kind: "sight",
+        detail: "44m boulevard, ginkgo trees, 29 sculptures, luxury shops.",
+      },
+      {
+        time: "15",
+        title: "American Village",
+        kind: "sight",
+        detail:
+          "Triangle Park, Peace on Earth mural, street lamps, vintage, Time Bomb Records, Big Step. Kogaryu takoyaki. Afternoons liveliest.",
       },
       {
         time: "Then north",
-        title: "Osaka Tenmangu",
-        kind: "sight",
-        detail: "2-1-8 Tenjinbashi. North of Umeda along Tenjinbashisuji. Ride up from Namba after the card shops, and do this before dinner in Kitashinchi.",
+        title: "Ride to Kitashinchi",
+        kind: "train",
+        detail:
+          "Fuku no Ne is in Kitashinchi, north of Umeda. From Shinsaibashi or Namba, ride the Midosuji Line toward Umeda. Dinner opens at 17:00, food last order 22:00. Saturday is an open night.",
       },
       {
         time: "Dinner",
@@ -479,12 +673,19 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-02-28",
+    date: "2027-01-31",
     city: "Osaka",
     keyword: "Nipponbashi",
     title: "Den Den Town",
-    note: "Otaroad card shops, the shrines around Namba, then a jazz kissa toward Tanimachi.",
+    note: "Optional early start: Koshin-do Early Morning Fair at Shitenno-ji, 7:00–9:00. Then Otaroad card shops, the shrines around Namba, jazz toward Tanimachi, and dinner east at Imazato.",
     stops: [
+      {
+        time: "Optional",
+        title: "Koshin-do Early Morning Fair",
+        kind: "shop",
+        detail:
+          "Optional, not a required stop. Shitenno-ji Koshin-do, 2-15 Horikoshicho, Tennoji-ku, just south of the temple. Every Sunday 7:00–9:00, about 30 antique and pottery dealers. Just south of Nipponbashi and Den Den Town. Easy before the card shops open around 10:00–11:00. About 5 minutes from Shitennoji-mae Yuhigaoka on the Tanimachi Line.",
+      },
       {
         time: "Late morning",
         title: "Otaroad card shops",
@@ -522,18 +723,274 @@ export const days2027 = [
         kind: "food",
         detail: "2-4-6 Ueshio B1F. Underground jazz kissa near Tanimachi 9-chome, on the east side of this walk by Ikukunitama.",
       },
+      {
+        time: "Dinner",
+        title: "Ittouya Oimazato (一燈屋 大今里店)",
+        kind: "food",
+        detail:
+          "Domestic beef offal yakiniku, with motsu-nabe and chiritori nabe. 1-37-15 Oimazato, Higashinari-ku, in the Imazato Shindo shopping street. About 2 minutes from Imazato Station Exit 7. From Tanimachi 9-chome, two stops east on the Sennichimae Line. Sunday 16:00–23:00, food last order 22:30. No regular closing day. 06-6976-6855.",
+      },
     ],
   },
   {
-    date: "2027-03-03",
+    date: "2027-02-03",
+    city: "Osaka",
+    keyword: "Kyoto",
+    title: "Kyoto",
+    note: "Early train from Osaka. Fushimi Inari, the Kawaramachi shops, then Heian-jingu, Kiyomizu-dera, and Gion.",
+    stops: [
+      {
+        time: "06:15–07:30",
+        title: "Train to Fushimi Inari",
+        kind: "train",
+        detail:
+          "Leave Osaka Teikoku Hotel, 2-8-17 Nishishinsaibashi, Chuo-ku, and ride to Fushimi Inari. Arrive by 07:30.",
+      },
+      {
+        time: "07:30–09:30",
+        title: "Fushimi Inari Taisha",
+        kind: "sight",
+        detail:
+          "68 Fukakusa Yabunouchicho, Fushimi-ku. The grounds and the torii path are open 24 hours, and entry is free. JR Inari Station is beside the shrine. Keihan Fushimi-Inari is about 5 minutes east.",
+      },
+      {
+        time: "09:30–10:00",
+        title: "Train north to Shijo / Karasuma",
+        kind: "train",
+        detail: "Ride north from Fushimi Inari to Shijo and Karasuma for the 10:00 opening.",
+      },
+      {
+        time: "10:00–10:45",
+        title: "Pokémon Center KYOTO",
+        kind: "shop",
+        detail:
+          "Kyoto Economy Center SUINA Muromachi 2F, 78 Higashi-iru Hakoyahokomachi, Muromachi, Shijo-dori. Hankyu Karasuma Exit 26 connects to the building. Subway Shijo Station is the other way in. Opens 10:00. The plan treats Friday as closed, and this Wednesday is an open day.",
+      },
+      {
+        time: "11:00–12:00",
+        title: "Nishiki Market",
+        kind: "food",
+        detail:
+          "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Lunch and grazing. Each shop sets its own hours, and many close on Wednesday, so eat at the shops that are open. The market asks visitors not to walk and eat.",
+      },
+      {
+        time: "12:00–12:40",
+        title: "Treca Capital EDION 6F",
+        kind: "tcg",
+        detail:
+          "EDION Kyoto Kawaramachi 6F, 68 Higashi-iru Shincho, Kawaramachi, Shijo-dori. Hankyu Kyoto-Kawaramachi Exit 2 connects to the store. Weekdays 10:30–21:00. About 80 duel seats, plus new packs, singles, and buyback.",
+      },
+      {
+        time: "12:45–13:25",
+        title: "TCG SHOP CARD MIXX KYOTO",
+        kind: "tcg",
+        detail:
+          "Shinkyogoku-dori, 520-1 Higashigawacho, Nakagyo-ku, just south of Takoyakushi. About 3–4 minutes from Hankyu Kyoto-Kawaramachi Exit 9. The plan uses a 12:00 open. Pokémon and One Piece boxes, singles, and PSA cards.",
+      },
+      {
+        time: "13:25–14:00",
+        title: "Coffee and arcade buffer",
+        kind: "rest",
+        detail: "Stay around Kawaramachi until magi opens at 14:00.",
+      },
+      {
+        time: "14:00–14:30",
+        title: "magi Kawaramachi 5F",
+        kind: "tcg",
+        detail:
+          "Kawaramachi New Tokyo Building 5F, 391 Yoneya-cho, Kawaramachi-dori, Shijo-agaru. About 1 minute from Hankyu Kyoto-Kawaramachi. Daily 14:00–19:30. Pokémon, Yu-Gi-Oh!, and One Piece. No duel space.",
+      },
+      {
+        time: "14:30–14:50",
+        title: "Taxi or transit to Okazaki",
+        kind: "train",
+        detail: "Head northeast to Okazaki for Heian-jingu.",
+      },
+      {
+        time: "14:50–15:40",
+        title: "Heian-jingu Shrine",
+        kind: "sight",
+        detail:
+          "97 Okazaki Nishitennocho, Sakyo-ku. From November through the end of February the shrine closes at 17:00. The garden reception ends at 16:30. This stop is the shrine grounds.",
+      },
+      {
+        time: "15:40–16:05",
+        title: "Taxi or transit to Higashiyama",
+        kind: "train",
+        detail: "Head south to Higashiyama for Kiyomizu-dera.",
+      },
+      {
+        time: "16:05–17:15",
+        title: "Kiyomizu-dera",
+        kind: "sight",
+        detail:
+          "1-294 Kiyomizu, Higashiyama-ku. Opens at 06:00 and closes at 18:00 outside the night-viewing dates. Adults ¥500 at the gate. The wooden stage looks over the city.",
+      },
+      {
+        time: "17:15–17:40",
+        title: "Higashiyama lanes",
+        kind: "sight",
+        detail: "Walk downhill from Kiyomizu-dera through Sannenzaka and Ninenzaka toward Yasaka.",
+      },
+      {
+        time: "17:40–18:10",
+        title: "Yasaka Shrine",
+        kind: "sight",
+        detail:
+          "625 Gionmachi Kitagawa, Higashiyama-ku, at the east end of Shijo. The grounds are open 24 hours, and entry is free. The lanterns are lit at dusk.",
+      },
+      {
+        time: "18:15–20:30",
+        title: "Gion, then Keihan back to Osaka",
+        kind: "food",
+        detail:
+          "Dinner and a walk in Gion. Then take the Keihan Line from Gion-Shijo back toward Osaka, and return to the hotel in Nishishinsaibashi.",
+      },
+    ],
+  },
+  {
+    date: "2027-02-04",
+    city: "Osaka",
+    keyword: "Castle",
+    title: "Osaka Castle",
+    note: "Osaka Castle is the plan: the park, the keep, and Nishinomaru Garden.",
+    stops: [
+      {
+        time: "Morning",
+        title: "Ride to Tanimachi 4-chome",
+        kind: "train",
+        detail:
+          "From the hotel in Nishishinsaibashi, ride to Tanimachi 4-chome. The park entrance is about 18 minutes on foot from the station. Enter by Otemon Gate.",
+      },
+      {
+        time: "Late morning",
+        title: "Osaka Castle Park",
+        kind: "sight",
+        detail:
+          "Osaka Castle, Chuo-ku. The park is open all day and free. Walk the moat and stone walls toward the keep.",
+      },
+      {
+        time: "Midday",
+        title: "Osaka Castle keep",
+        kind: "sight",
+        detail:
+          "The main tower. Open 9:00–18:00, last entry 17:30. Closed Dec 28–Jan 1, so this Thursday is open. Adult ticket ¥1,200, including the Toyotomi stone wall exhibit.",
+      },
+      {
+        time: "Afternoon",
+        title: "Nishinomaru Garden",
+        kind: "sight",
+        detail:
+          "Garden on the west side of the park, with the keep view across the lawn. February hours 9:00–16:30, last entry 16:00. Closed Mondays, so Thursday works. Adult ¥300.",
+      },
+    ],
+  },
+  {
+    date: "2027-02-05",
     city: "Tokyo",
     keyword: "Tokyo",
     title: "Back to Tokyo",
-    note: "Train back from Osaka.",
+    note: "Last Osaka morning, then the train back to Tokyo. Tokyo stay starts today.",
     stops: [],
   },
   {
-    date: "2027-03-08",
+    date: "2027-02-09",
+    city: "Tokyo",
+    keyword: "Fuji",
+    title: "Mount Fuji",
+    note: "Winter day trip from Shinjuku. Chureito Pagoda, the Fujiyoshida streets, then Kawaguchiko, Tenku no Torii, Oishi Park, and the Lawson.",
+    stops: [
+      {
+        time: "07:30–09:13",
+        title: "Shinjuku Station — limited express",
+        kind: "train",
+        detail:
+          "Leave early. Fuji Excursion 3 leaves Shinjuku at 07:30 and reaches Shimoyoshida at 09:13. Sit in cars 1–3; the train splits at Otsuki. Reserved seats only. Shinjuku to Shimoyoshida is ¥4,010 one way. Tickets go on sale at 10:00, one month ahead.",
+      },
+      {
+        time: "09:20–10:40",
+        title: "Chureito Pagoda",
+        kind: "sight",
+        detail:
+          "Iconic Fuji viewpoint. Arakurayama Sengen Park, 2-4-1 Asama, Fujiyoshida. About 20 minutes on foot from Shimoyoshida Station, then 398 steps to the observation deck. The park is open 24 hours and entry is free. Go in the morning for the Fuji view.",
+      },
+      {
+        time: "Optional",
+        title: "Gekkouji 7-Eleven",
+        kind: "shop",
+        detail:
+          "Optional swap on the way from Chureito Pagoda. 7-Eleven Fujiyoshida Gekkoji, 1-4-12 Midorigaoka, about 2 minutes from Gekkouji Station. Fuji sits behind the store. Open 24 hours.",
+      },
+      {
+        time: "Late morning",
+        title: "Honcho Street",
+        kind: "sight",
+        detail:
+          "Retro street with Fuji at the end. About 20 minutes on foot from Chureito Pagoda. Stay on the sidewalk and follow the crossing guards at the Honcho intersection. Stepping into the road for a photo is illegal.",
+      },
+      {
+        time: "Before lunch",
+        title: "Kanadorii Torii Gate",
+        kind: "sight",
+        detail:
+          "Torii gate framing Fuji. About 15–20 minutes on foot from Honcho Street. Near 1-10 Kamiyoshida, about 5 minutes from Fujisan Station. The gate stands over the road, so wait for a gap in traffic and stay out of the lane.",
+      },
+      {
+        time: "Lunch",
+        title: "Kawaguchiko Station",
+        kind: "food",
+        detail:
+          "Transit hub, lunch, and rest. From Fujisan Station, one stop on the Fujikyu Line. The red sightseeing bus, the Kofu bus for Tenku no Torii, and the Fuji Excursion home all leave from here.",
+      },
+      {
+        time: "Afternoon",
+        title: "Tenku no Torii",
+        kind: "sight",
+        detail:
+          "Uphill viewpoint overlooking the lake and Fuji. About a 30-minute hike from Kawaguchi Asama Shrine. Kofu-bound bus from Kawaguchiko Station stop 5 to Kawaguchi-kyokumae, about 10 minutes, ¥350, then a short walk to the shrine. Adult contribution ¥200, cash. The operator publishes no hours. The path above the torii toward Haha no Shirataki has been closed since the June 2026 earthquake.",
+      },
+      {
+        time: "Late afternoon",
+        title: "Oishi Park",
+        kind: "sight",
+        detail:
+          "Lakeside view of Fuji. Red Line sightseeing bus from Kawaguchiko Station to the Natural Living Center stop, about 27 minutes. The park is always open and free. No flower season in January or February.",
+      },
+      {
+        time: "Before the train",
+        title: "Lawson Kawaguchiko Ekimae",
+        kind: "shop",
+        detail:
+          "The famous Mt. Fuji Lawson. 3495-2 Funatsu, about 2–3 minutes on foot west of Kawaguchiko Station. The Fuji shot is from the pavement across the road. Cross at the signal, and stay behind the low barrier.",
+      },
+      {
+        time: "16:48–18:48",
+        title: "Fuji Excursion back to Shinjuku",
+        kind: "train",
+        detail:
+          "Fuji Excursion 44 leaves Kawaguchiko at 16:48 and reaches Shinjuku at 18:48. This Tuesday also has the extra 15:39 train, Fuji Excursion 94, into Shinjuku at 17:45. The last Fuji Excursion leaves Kawaguchiko at 17:41 and reaches Shinjuku at 19:48.",
+      },
+    ],
+  },
+  {
+    date: "2027-02-10",
+    city: "Tokyo",
+    keyword: "Ebisu",
+    chef: "Kobe",
+    title: "Cantina degli Amici",
+    note: "Dinner is Kobe at Cantina degli Amici. Daytime is still open. Hours are not posted, so confirm before you go.",
+    stops: [
+      {
+        time: "Dinner",
+        title: "Cantina degli Amici Ebisu",
+        kind: "food",
+        detail:
+          "Chef Yohei Yoshida (吉田 洋平). He trained alongside Masahiko Kobe for about twenty years, took over as head chef of Ristorante Massa in 2019, and now leads this wine cantina in the same Ebisu room. Kobayashi Tekko Building 1F, 1-23-22 Ebisu. From JR Ebisu East Exit, walk straight on Ebisu-dori, turn left at the Ebisu 4-chome crossing, and it is on the right. One Yamanote stop from Shibuya. A la carte Italian. The shop page has no hours posted, and the previous restaurant in this room was closed on Wednesday, so confirm this Wednesday night before you go. Book at ristorantemassaclub@gmail.com. Chef's Omakase Prix Fixe ¥10,780. Non-alc about ¥1,500. Service ¥0–¥1,228. About ¥12,280–¥13,508. Not booked yet.",
+      },
+    ],
+  },
+  {
+    date: "2027-02-08",
     city: "Tokyo",
     keyword: "Yokohama",
     title: "Yokohama",
@@ -629,15 +1086,24 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-09",
+    date: "2027-02-13",
     city: "Tokyo",
-    keyword: "Special",
-    title: "Special",
-    note: "Free day before the flight home.",
-    stops: [],
+    keyword: "Akasaka",
+    chef: "Sakai",
+    title: "La Rochelle",
+    note: "Dinner is Sakai at La Rochelle. Daytime is still open.",
+    stops: [
+      {
+        time: "Dinner",
+        title: "La Rochelle Sanno",
+        kind: "food",
+        detail:
+          "Iron Chef Hiroyuki Sakai. Tokyu Capitol Tower 1F, 2-10-3 Nagatacho — the entrance faces the street, not the hotel lobby. Tameike-Sanno Exit 5 (Ginza or Namboku) or Kokkai-gijidomae Exit 5 (Marunouchi or Chiyoda). Dinner from 18:00, last order 20:00. Closed Monday and Tuesday except national holidays, so this Saturday is an open night. The February calendar is not posted yet. Standard Seasonal Dinner ¥16,500. Drinks about ¥1,800. Service ¥1,830 (10%). About ¥20,130. Reservations open 60 days ahead. Not booked yet. Call 03-3500-1031.",
+      },
+    ],
   },
   {
-    date: "2027-03-10",
+    date: "2027-02-14",
     city: "Tokyo",
     keyword: "Home",
     title: "Fly home",
@@ -649,9 +1115,9 @@ export const days2027 = [
 export const daysByDate = Object.fromEntries(days2027.map((day) => [day.date, day]));
 
 export const legs = [
-  { city: "Tokyo", start: "2027-02-24", end: "2027-02-25" },
-  { city: "Osaka", start: "2027-02-26", end: "2027-03-02" },
-  { city: "Tokyo", start: "2027-03-03", end: "2027-03-10" },
+  { city: "Tokyo", start: "2027-01-27", end: "2027-01-28" },
+  { city: "Osaka", start: "2027-01-29", end: "2027-02-05" },
+  { city: "Tokyo", start: "2027-02-05", end: "2027-02-14" },
 ];
 
 export function parseTripDate(iso) {

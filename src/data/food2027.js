@@ -1,6 +1,6 @@
 // Japan 2.0 food list. Nearby branches are for orientation — hours can change.
 
-const OSAKA_DAYS = ["2027-02-26", "2027-02-27", "2027-02-28", "2027-03-01", "2027-03-02"];
+const OSAKA_DAYS = ["2027-01-29", "2027-01-30", "2027-01-31", "2027-02-01", "2027-02-02", "2027-02-04", "2027-02-05"];
 
 export const food2027Categories = [
   {
@@ -203,7 +203,7 @@ export const food2027Categories = [
         address: "Kamata Bldg 1F, 3-1-1 Motomachi, Naniwa-ku, Osaka",
         access: "About 8 minutes from Namba Station.",
         hours: "24 hours",
-        note: "Set meals near Namba Yasaka, useful on the Feb 28 walk.",
+        note: "Set meals near Namba Yasaka, useful on the Jan 31 walk.",
         tags: ["teishoku", "set meal"],
         url: "https://www.yayoiken.com/",
         lat: 34.6586,
@@ -341,7 +341,7 @@ export const food2027Categories = [
         address: "2-12-33 Motomachi, Naniwa-ku, Osaka",
         access: "About 6 minutes from JR Namba.",
         hours: "11:00–20:00 · closed Sunday",
-        note: "Katsudon and cutlet sets. Closed Sunday, so skip it on Feb 28.",
+        note: "Katsudon and cutlet sets. Closed Sunday, so skip it on Jan 31.",
         tags: ["tonkatsu", "katsudon"],
         url: "https://www.katsuya.co.jp/",
         lat: 34.6624,

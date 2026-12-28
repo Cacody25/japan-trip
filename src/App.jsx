@@ -1,5 +1,5 @@
 import { Toaster } from "@/components/ui/toaster";
-import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import { BrowserRouter as Router, Navigate, Route, Routes } from "react-router-dom";
 import PageNotFound from "./lib/PageNotFound";
 import ScrollToTop from "./components/ScrollToTop";
 import Layout from "@/components/Layout";
@@ -36,7 +36,8 @@ function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home2027 />} />
           <Route path="/2026" element={<Home />} />
-          <Route path="/180" element={<Goal180 />} />
+          <Route path="/185" element={<Goal180 />} />
+          <Route path="/180" element={<Navigate to="/185" replace />} />
           <Route path="/days" element={<Days />} />
           <Route path="/food" element={<Food />} />
           <Route path="/food-2027" element={<Food2027 />} />

@@ -5,6 +5,7 @@ import {
   GOAL_180,
   GOAL_DAYS,
   GOAL_MONTHS,
+  addDays,
   daysBetween,
   expectedWeight,
   formatGoalDate,
@@ -15,6 +16,8 @@ import {
 } from "@/data/goal180";
 import {
   calorieAverage,
+  BIKE_BONUS_BOXES,
+  countBikeBonus,
   countChecked,
   dayComplete,
   dayHasEntry,
@@ -30,7 +33,9 @@ import { cn } from "@/lib/utils";
 
 const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
 const ACCENT = "#3DDC97";
-const CHART_TICKS = ["2026-12-26", "2027-01-10", "2027-01-25", "2027-02-09", "2027-02-24"];
+const GOAL_SPAN = daysBetween(GOAL_180.startDate, GOAL_180.goalDate);
+const CHART_TICKS = [0, 0.25, 0.5, 0.75, 1].map((part) => addDays(GOAL_180.startDate, Math.round(GOAL_SPAN * part)));
+const GOAL_RANGE = `${formatGoalDate(GOAL_180.startDate, { month: "short", day: "numeric" })} – ${formatGoalDate(GOAL_180.goalDate, { month: "short", day: "numeric" })}`;
 
 function ChartTooltip({ active, payload }) {
   if (!active || !payload?.length) return null;
@@ -47,7 +52,7 @@ function ProgressionChart({ data }) {
   return (
     <section className="mt-6 rounded-[28px] border border-white/[0.07] bg-card/70 px-4 py-5">
       <p className="px-1 text-[10px] uppercase tracking-[0.22em] text-[#3DDC97]">Progression</p>
-      <h2 className="mt-2 px-1 font-display text-[22px] leading-none text-foreground">Dec 26 – Feb 24</h2>
+      <h2 className="mt-2 px-1 font-display text-[22px] leading-none text-foreground">{GOAL_RANGE}</h2>
       <div className="mt-4 h-[180px] w-full">
         <ResponsiveContainer width="100%" height="100%">
           <LineChart data={data} margin={{ top: 8, right: 16, left: 4, bottom: 0 }}>
@@ -61,8 +66,8 @@ function ProgressionChart({ data }) {
               interval={0}
             />
             <YAxis
-              domain={[178, 198]}
-              ticks={[180, 186, 192, 196]}
+              domain={[183, 198]}
+              ticks={[185, 188, 192, 196]}
               tick={{ fill: "rgba(255,255,255,0.45)", fontSize: 10 }}
               axisLine={false}
               tickLine={false}
@@ -170,7 +175,7 @@ function DayCell({ iso, day, selected, today, log, onSelect }) {
         <span className={cn("h-1.5 w-1.5 rounded-full", entry.weight != null ? "bg-[#3DDC97]" : "bg-white/15")} />
         <span className={cn("h-1.5 w-1.5 rounded-full", entry.calories != null ? "bg-[#3DDC97]" : "bg-white/15")} />
         <span className={cn("h-1.5 w-1.5 rounded-full", entry.circuit ? "bg-[#3DDC97]" : missed ? "bg-vermilion/70" : "bg-white/15")} />
-        <span className={cn("h-1.5 w-1.5 rounded-full", entry.bike30 ? "bg-[#3DDC97]" : missed ? "bg-vermilion/70" : "bg-white/15")} />
+        <span className={cn("h-1.5 w-1.5 rounded-full", entry.bike30 ? "bg-[#E0B04A]" : missed ? "bg-vermilion/70" : "bg-white/15")} />
       </span>
     </button>
   );
@@ -201,7 +206,7 @@ export default function Goal180() {
   const completeDays = GOAL_DAYS.filter((iso) => dayComplete(getDay(log, iso))).length;
 
   useEffect(() => {
-    document.title = "180 · Weight Goal";
+    document.title = "185 · Weight Goal";
     return () => {
       document.title = "Japan 2027 · Trip Companion";
     };
@@ -221,8 +226,9 @@ export default function Goal180() {
     setLog((prev) => {
       const current = getDay(prev, iso);
       const next = { ...current, ...patch };
-      if (next.bike60) next.bike30 = true;
-      if (!next.bike30) next.bike60 = false;
+      next.bikeBonus = Math.max(0, Math.min(BIKE_BONUS_BOXES, Math.round(Number(next.bikeBonus) || 0)));
+      if (next.bikeBonus > 0) next.bike30 = true;
+      if (!next.bike30) next.bikeBonus = 0;
       return { ...prev, [iso]: next };
     });
   }
@@ -251,14 +257,14 @@ export default function Goal180() {
 
       <div className="relative mx-auto w-full max-w-[420px]">
         <div className="flex justify-center pt-4">
-          <TripSwitch current="180" />
+          <TripSwitch current="185" />
         </div>
 
         <header className="pt-7 text-center">
           <p className="text-[10px] uppercase tracking-[0.28em] text-[#3DDC97]/90">Weight goal</p>
-          <h1 className="mt-2 font-display text-[56px] leading-none text-foreground">180</h1>
+          <h1 className="mt-2 font-display text-[56px] leading-none text-foreground">{GOAL_180.name}</h1>
           <p className="mt-3 text-[13px] text-muted-foreground">
-            {GOAL_180.startWeight} → {GOAL_180.targetWeight} · Dec 26 – Feb 24
+            {GOAL_180.startWeight} → {GOAL_180.targetWeight} · {GOAL_RANGE}
           </p>
         </header>
 
@@ -371,23 +377,57 @@ export default function Goal180() {
               onToggle={() =>
                 updateDay(selected, {
                   bike30: !selectedDay.bike30,
-                  bike60: selectedDay.bike30 ? false : selectedDay.bike60,
+                  bikeBonus: selectedDay.bike30 ? 0 : selectedDay.bikeBonus,
                 })
               }
             />
-            <CheckRow
-              checked={selectedDay.bike60}
-              disabled={!canEdit}
-              label="Bike 60"
-              hint="Bonus if you stay on for the full hour"
-              bonus
-              onToggle={() =>
-                updateDay(selected, {
-                  bike60: !selectedDay.bike60,
-                  bike30: !selectedDay.bike60 ? true : selectedDay.bike30,
-                })
-              }
-            />
+            <div
+              className={cn(
+                "rounded-2xl border px-3.5 py-3",
+                selectedDay.bikeBonus > 0 ? "border-[#E0B04A]/40 bg-[#E0B04A]/10" : "border-white/10 bg-white/[0.03]",
+                !canEdit ? "opacity-45" : "",
+              )}
+            >
+              <div className="flex items-center gap-2">
+                <span className="text-[14px] font-medium text-foreground">Bike bonus</span>
+                <span className="rounded-full border border-[#E0B04A]/35 px-2 py-0.5 text-[9px] uppercase tracking-[0.16em] text-[#E0B04A]">
+                  +30 min
+                </span>
+              </div>
+              <p className="mt-1 text-[12px] leading-relaxed text-muted-foreground">
+                Each box is another 30 minutes after the standard ride
+                {selectedDay.bikeBonus ? ` · ${selectedDay.bikeBonus * 30} extra min` : ""}.
+              </p>
+              <div className="mt-3 grid grid-cols-6 gap-1.5">
+                {Array.from({ length: BIKE_BONUS_BOXES }, (_, index) => {
+                  const count = index + 1;
+                  const checked = selectedDay.bikeBonus >= count;
+                  return (
+                    <button
+                      key={count}
+                      type="button"
+                      disabled={!canEdit}
+                      aria-pressed={checked}
+                      aria-label={`Bike bonus ${count * 30} extra minutes`}
+                      onClick={() =>
+                        updateDay(selected, {
+                          bikeBonus: selectedDay.bikeBonus === count ? count - 1 : count,
+                          bike30: true,
+                        })
+                      }
+                      className={cn(
+                        "flex h-10 items-center justify-center rounded-xl border text-[11px] font-medium tabular-nums transition-colors",
+                        checked
+                          ? "border-[#E0B04A] bg-[#E0B04A] text-[#1a1406]"
+                          : "border-white/15 bg-white/[0.03] text-muted-foreground",
+                      )}
+                    >
+                      {count * 30}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           </div>
 
           {!canEdit && selected > today ? (
@@ -458,8 +498,8 @@ export default function Goal180() {
         </div>
 
         <p className="mt-8 text-center text-[11px] leading-relaxed text-muted-foreground">
-          {countChecked(log, "circuit")} circuits · {countChecked(log, "bike30")} bike 30s · {countChecked(log, "bike60")}{" "}
-          bike 60s. Saved on this device only.
+          {countChecked(log, "circuit")} circuits · {countChecked(log, "bike30")} bike rides · {countBikeBonus(log)} extra
+          30 min blocks. Saved on this device only.
         </p>
       </div>
     </div>
