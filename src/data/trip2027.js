@@ -534,10 +534,17 @@ export const days2027 = [
     city: "Osaka",
     keyword: "Dotonbori",
     title: "Dotonbori walk",
-    note: "Cody's 15-stop Minami walk. Stops are 1–5 minutes apart. Start at Doguyasuji in the late morning, finish in American Village in the afternoon, then ride north for Fuku no Ne. Ebisu Bridge and the canal are best after dark; dinner is in Kitashinchi, so the walk stays in daylight.",
+    note: "Cody's 15-stop Minami walk. Stops are 1–5 minutes apart. Optional early start: Hinomaru Market at Osaka Gokoku Shrine, 7:00–15:00. Start at Doguyasuji in the late morning, finish in American Village in the afternoon, then ride north for Fuku no Ne. Ebisu Bridge and the canal are best after dark; dinner is in Kitashinchi, so the walk stays in daylight.",
     image: "dotonbori-route.jpg",
     imageAlt: "Dotonbori walking route photos and numbered map of the 15 stops",
     stops: [
+      {
+        time: "Optional",
+        title: "Hinomaru Market",
+        kind: "shop",
+        detail:
+          "Optional, not a required stop. Osaka Gokoku Shrine, 1-1-77 Minami-Kagaya, Suminoe-ku. Second-to-last day of the month, so this Saturday. About 40 stalls, 7:00–15:00, free. Antiques, ceramics, vintage tools, kimono. Outside Suminoekoen Station on the Yotsubashi Line, about 15–20 minutes south of Namba and Dotonbori. Go early if you want it, then come back for the late-morning walk. The market stays open until 15:00.",
+      },
       {
         time: "1",
         title: "Sennichimae Doguyasuji Shopping Street",
@@ -663,8 +670,15 @@ export const days2027 = [
     city: "Osaka",
     keyword: "Nipponbashi",
     title: "Den Den Town",
-    note: "Otaroad card shops, the shrines around Namba, jazz toward Tanimachi, then dinner east at Imazato.",
+    note: "Optional early start: Koshin-do Early Morning Fair at Shitenno-ji, 7:00–9:00. Then Otaroad card shops, the shrines around Namba, jazz toward Tanimachi, and dinner east at Imazato.",
     stops: [
+      {
+        time: "Optional",
+        title: "Koshin-do Early Morning Fair",
+        kind: "shop",
+        detail:
+          "Optional, not a required stop. Shitenno-ji Koshin-do, 2-15 Horikoshicho, Tennoji-ku, just south of the temple. Every Sunday 7:00–9:00, about 30 antique and pottery dealers. Just south of Nipponbashi and Den Den Town. Easy before the card shops open around 10:00–11:00. About 5 minutes from Shitennoji-mae Yuhigaoka on the Tanimachi Line.",
+      },
       {
         time: "Late morning",
         title: "Otaroad card shops",
