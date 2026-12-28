@@ -194,6 +194,16 @@ export const osakaPlaces = [
     note: "1-19-6 Higashishinsaibashi 1F. Live sets, music charge about ¥2,500. Closed Monday, so this day is off.",
   }),
   place({
+    id: "osaka-castle",
+    name: "Osaka Castle",
+    area: "Osaka Castle",
+    kind: "sight",
+    days: [FEB4],
+    lat: 34.6873,
+    lng: 135.5262,
+    note: "Park and keep. About 18 minutes on foot from Tanimachi 4-chome. Keep 9:00–18:00. Nishinomaru Garden 9:00–16:30 in February.",
+  }),
+  place({
     id: "usj",
     name: "Universal Studios Japan",
     area: "Sakurajima",

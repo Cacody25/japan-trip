@@ -830,10 +830,39 @@ export const days2027 = [
   {
     date: "2027-02-04",
     city: "Osaka",
-    keyword: "Open",
-    title: "Open",
-    note: "Open day in Osaka. The plan is still open.",
-    stops: [],
+    keyword: "Castle",
+    title: "Osaka Castle",
+    note: "Osaka Castle is the plan: the park, the keep, and Nishinomaru Garden.",
+    stops: [
+      {
+        time: "Morning",
+        title: "Ride to Tanimachi 4-chome",
+        kind: "train",
+        detail:
+          "From the hotel in Nishishinsaibashi, ride to Tanimachi 4-chome. The park entrance is about 18 minutes on foot from the station. Enter by Otemon Gate.",
+      },
+      {
+        time: "Late morning",
+        title: "Osaka Castle Park",
+        kind: "sight",
+        detail:
+          "Osaka Castle, Chuo-ku. The park is open all day and free. Walk the moat and stone walls toward the keep.",
+      },
+      {
+        time: "Midday",
+        title: "Osaka Castle keep",
+        kind: "sight",
+        detail:
+          "The main tower. Open 9:00–18:00, last entry 17:30. Closed Dec 28–Jan 1, so this Thursday is open. Adult ticket ¥1,200, including the Toyotomi stone wall exhibit.",
+      },
+      {
+        time: "Afternoon",
+        title: "Nishinomaru Garden",
+        kind: "sight",
+        detail:
+          "Garden on the west side of the park, with the keep view across the lawn. February hours 9:00–16:30, last entry 16:00. Closed Mondays, so Thursday works. Adult ¥300.",
+      },
+    ],
   },
   {
     date: "2027-02-05",
