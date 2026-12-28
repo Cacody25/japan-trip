@@ -682,48 +682,70 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Fuji",
     title: "Mount Fuji",
-    note: "Early Fuji Excursion from Shinjuku. Chureito Pagoda, then Lake Kawaguchi. Akihabara stays on Feb 11.",
+    note: "Winter day trip from Shinjuku. Chureito Pagoda, the Fujiyoshida streets, then Kawaguchiko, Tenku no Torii, Oishi Park, and the Lawson.",
     stops: [
       {
         time: "07:30–09:13",
-        title: "Fuji Excursion to Shimoyoshida",
+        title: "Shinjuku Station — limited express",
         kind: "train",
         detail:
-          "Fuji Excursion 3 leaves Shinjuku at 07:30 and reaches Shimoyoshida at 09:13. Sit in cars 1–3; the train splits at Otsuki. Reserved seats only. Shinjuku to Shimoyoshida is ¥4,010 one way. Tickets go on sale at 10:00, one month ahead.",
+          "Leave early. Fuji Excursion 3 leaves Shinjuku at 07:30 and reaches Shimoyoshida at 09:13. Sit in cars 1–3; the train splits at Otsuki. Reserved seats only. Shinjuku to Shimoyoshida is ¥4,010 one way. Tickets go on sale at 10:00, one month ahead.",
       },
       {
-        time: "09:20–10:50",
+        time: "09:20–10:40",
         title: "Chureito Pagoda",
         kind: "sight",
         detail:
-          "Arakurayama Sengen Park, 2-4-1 Asama, Fujiyoshida. About 25 minutes on foot from Shimoyoshida Station, then 398 steps to the observation deck. The park is open 24 hours and entry is free. Go in the morning for the Fuji view. Winter lights run 16:00–21:50, but after dark the mountain is only a silhouette.",
+          "Iconic Fuji viewpoint. Arakurayama Sengen Park, 2-4-1 Asama, Fujiyoshida. About 20 minutes on foot from Shimoyoshida Station, then 398 steps to the observation deck. The park is open 24 hours and entry is free. Go in the morning for the Fuji view.",
       },
       {
-        time: "11:00",
-        title: "Train to Kawaguchiko",
-        kind: "train",
-        detail: "Fujikyu from Shimoyoshida to Kawaguchiko, about 15 minutes. The lake, the ropeway, and the red sightseeing bus all start from Kawaguchiko Station.",
+        time: "Optional",
+        title: "Gekkouji 7-Eleven",
+        kind: "shop",
+        detail:
+          "Optional swap on the way from Chureito Pagoda. 7-Eleven Fujiyoshida Gekkoji, 1-4-12 Midorigaoka, about 2 minutes from Gekkouji Station. Fuji sits behind the store. Open 24 hours.",
       },
       {
         time: "Late morning",
-        title: "Mt. Fuji Panoramic Ropeway",
+        title: "Honcho Street",
         kind: "sight",
         detail:
-          "Kawaguchi lakeside station, a short walk from Kawaguchiko Station. The ride is about 3 minutes to the 1,075 m deck on Mt. Tenjo, with Fuji and the lake below. Adult round trip ¥1,200. From December 1 through February 28 the last ride up is 16:20 and the last ride down is 16:40. Snow, ice, or strong wind can delay the start or stop the ropeway, so check that morning.",
+          "Retro street with Fuji at the end. About 20 minutes on foot from Chureito Pagoda. Stay on the sidewalk and follow the crossing guards at the Honcho intersection. Stepping into the road for a photo is illegal.",
+      },
+      {
+        time: "Before lunch",
+        title: "Kanadorii Torii Gate",
+        kind: "sight",
+        detail:
+          "Torii gate framing Fuji. About 15–20 minutes on foot from Honcho Street. Near 1-10 Kamiyoshida, about 5 minutes from Fujisan Station. The gate stands over the road, so wait for a gap in traffic and stay out of the lane.",
+      },
+      {
+        time: "Lunch",
+        title: "Kawaguchiko Station",
+        kind: "food",
+        detail:
+          "Transit hub, lunch, and rest. From Fujisan Station, one stop on the Fujikyu Line. The red sightseeing bus, the Kofu bus for Tenku no Torii, and the Fuji Excursion home all leave from here.",
       },
       {
         time: "Afternoon",
+        title: "Tenku no Torii",
+        kind: "sight",
+        detail:
+          "Uphill viewpoint overlooking the lake and Fuji. About a 30-minute hike from Kawaguchi Asama Shrine. Kofu-bound bus from Kawaguchiko Station stop 5 to Kawaguchi-kyokumae, about 10 minutes, ¥350, then a short walk to the shrine. Adult contribution ¥200, cash. The operator publishes no hours. The path above the torii toward Haha no Shirataki has been closed since the June 2026 earthquake.",
+      },
+      {
+        time: "Late afternoon",
         title: "Oishi Park",
         kind: "sight",
         detail:
-          "North shore of Lake Kawaguchi, looking across the water to Fuji. Red Line sightseeing bus from Kawaguchiko Station to the Natural Living Center stop, about 27 minutes. The park is always open and free. From November through February the Natural Living Center shop is 09:00–17:15.",
+          "Lakeside view of Fuji. Red Line sightseeing bus from Kawaguchiko Station to the Natural Living Center stop, about 27 minutes. The park is always open and free. No flower season in January or February.",
       },
       {
-        time: "If the road is open",
-        title: "Fuji Subaru Line 5th Station",
-        kind: "note",
+        time: "Before the train",
+        title: "Lawson Kawaguchiko Ekimae",
+        kind: "shop",
         detail:
-          "Fujikyu bus from Kawaguchiko Station, about 55 minutes, only on days the Subaru Line is open to the 5th Station. Snow can close the road or stop it short. The summit trails are closed in February, so this is a viewpoint only. Check the road status that morning before you count on it.",
+          "The famous Mt. Fuji Lawson. 3495-2 Funatsu, about 2–3 minutes on foot west of Kawaguchiko Station. The Fuji shot is from the pavement across the road. Cross at the signal, and stay behind the low barrier.",
       },
       {
         time: "16:48–18:48",
