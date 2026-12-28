@@ -10,7 +10,7 @@ export const cityTone = {
 };
 
 // One keyword per day. Empty means the day is still open.
-// Jan 27–28 Tokyo, Jan 29–Feb 5 Osaka, Feb 5–14 Tokyo. Feb 3 is the Kyoto day trip. Feb 5 is the train back.
+// Jan 27–28 Tokyo, Jan 29–Feb 5 Osaka, Feb 5–14 Tokyo. Feb 3 is the Kyoto day trip. Feb 5 is the train back. Feb 9 is the Mount Fuji day trip.
 export const days2027 = [
   {
     date: "2027-01-27",
@@ -680,34 +680,57 @@ export const days2027 = [
   {
     date: "2027-02-09",
     city: "Tokyo",
-    keyword: "Akiba",
-    title: "Akihabara",
-    note: "Japan 1.0 Akihabara stops: the shop hunt, bamboo-leaf sushi, then mAach and 2k540.",
+    keyword: "Fuji",
+    title: "Mount Fuji",
+    note: "Early Fuji Excursion from Shinjuku. Chureito Pagoda, then Lake Kawaguchi. Akihabara stays on Feb 11.",
     stops: [
       {
-        time: "Afternoon",
-        title: "Akihabara: otaku, TCG & watch hunt",
-        kind: "tcg",
-        items: [
-          "Retro & pop culture — Mandarake Complex, Super Potato, Radio Kaikan, Radio Center (1-14-2 Sotokanda — electronics under the tracks), Don Quijote, Yodobashi Camera, BOOKOFF Akihabara Station (1 min from the central gate, 10:00–22:00)",
-          "Gunpla gifts — EG & HG: Yodobashi Akiba 6F first (MSRP + tax-free), then Bic Camera AKIBA 7F if shelves look thin. Yellow Submarine Radio Kaikan 6F and VOLKS Hobby Tengoku 2 for kits + nippers. Suruga-ya Plamodel (Chuo-dori) for sealed used HG bargains.",
-          "TCG shops — Hareruya 2, Magi Akihabara, Fukufuku, Taro, Card Secret, Valuable Card Tokyo, Trading Card Shop YK",
-          "Watch shops — VIN Time (Ginza), Mizutani Camera (Akihabara)",
-          "Culture & solo spot — Hanabusa Inari Shrine, Kanda Myojin (the big shrine 5 min north), Dashiya (solo dashi / ochazuke)",
-        ],
-      },
-      {
-        time: "Before they sell out",
-        title: "Sasamaki Kenuki Sushi (笹巻けぬきすし総本店)",
-        kind: "food",
+        time: "07:30–09:13",
+        title: "Fuji Excursion to Shimoyoshida",
+        kind: "train",
         detail:
-          "Udagawa Bldg 1F, 2-12 Kanda Ogawacho — Edo-era (1702) bamboo-leaf sushi, takeout classic (best ~3 hrs after making). Mon–Sat ~10:00 until sold out · closed Sun/holidays · cash · ~3 min from Ogawamachi. Hit before they sell out, then on to mAach.",
+          "Fuji Excursion 3 leaves Shinjuku at 07:30 and reaches Shimoyoshida at 09:13. Sit in cars 1–3; the train splits at Otsuki. Reserved seats only. Shinjuku to Shimoyoshida is ¥4,010 one way. Tickets go on sale at 10:00, one month ahead.",
       },
       {
-        time: "Late afternoon",
-        title: "mAach ecute & 2k540 Aki-Oka Artisan",
-        kind: "shop",
-        detail: "Kanda Manseibashi, plus artisan shops under the train tracks between Akihabara and Okachimachi.",
+        time: "09:20–10:50",
+        title: "Chureito Pagoda",
+        kind: "sight",
+        detail:
+          "Arakurayama Sengen Park, 2-4-1 Asama, Fujiyoshida. About 25 minutes on foot from Shimoyoshida Station, then 398 steps to the observation deck. The park is open 24 hours and entry is free. Go in the morning for the Fuji view. Winter lights run 16:00–21:50, but after dark the mountain is only a silhouette.",
+      },
+      {
+        time: "11:00",
+        title: "Train to Kawaguchiko",
+        kind: "train",
+        detail: "Fujikyu from Shimoyoshida to Kawaguchiko, about 15 minutes. The lake, the ropeway, and the red sightseeing bus all start from Kawaguchiko Station.",
+      },
+      {
+        time: "Late morning",
+        title: "Mt. Fuji Panoramic Ropeway",
+        kind: "sight",
+        detail:
+          "Kawaguchi lakeside station, a short walk from Kawaguchiko Station. The ride is about 3 minutes to the 1,075 m deck on Mt. Tenjo, with Fuji and the lake below. Adult round trip ¥1,200. From December 1 through February 28 the last ride up is 16:20 and the last ride down is 16:40. Snow, ice, or strong wind can delay the start or stop the ropeway, so check that morning.",
+      },
+      {
+        time: "Afternoon",
+        title: "Oishi Park",
+        kind: "sight",
+        detail:
+          "North shore of Lake Kawaguchi, looking across the water to Fuji. Red Line sightseeing bus from Kawaguchiko Station to the Natural Living Center stop, about 27 minutes. The park is always open and free. From November through February the Natural Living Center shop is 09:00–17:15.",
+      },
+      {
+        time: "If the road is open",
+        title: "Fuji Subaru Line 5th Station",
+        kind: "note",
+        detail:
+          "Fujikyu bus from Kawaguchiko Station, about 55 minutes, only on days the Subaru Line is open to the 5th Station. Snow can close the road or stop it short. The summit trails are closed in February, so this is a viewpoint only. Check the road status that morning before you count on it.",
+      },
+      {
+        time: "16:48–18:48",
+        title: "Fuji Excursion back to Shinjuku",
+        kind: "train",
+        detail:
+          "Fuji Excursion 44 leaves Kawaguchiko at 16:48 and reaches Shinjuku at 18:48. This Tuesday also has the extra 15:39 train, Fuji Excursion 94, into Shinjuku at 17:45. The last Fuji Excursion leaves Kawaguchiko at 17:41 and reaches Shinjuku at 19:48.",
       },
     ],
   },
