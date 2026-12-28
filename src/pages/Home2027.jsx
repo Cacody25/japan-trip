@@ -15,8 +15,8 @@ import { cn } from "@/lib/utils";
 
 const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
 const MONTHS = [
+  { label: "January", monthIndex: 0 },
   { label: "February", monthIndex: 1 },
-  { label: "March", monthIndex: 2 },
 ];
 const CLOCKS = [
   { id: "local", label: "California", zone: "America/Los_Angeles" },
@@ -112,7 +112,7 @@ function Month({ label, monthIndex, selected, onSelect }) {
 }
 
 export default function Home2027() {
-  const [selected, setSelected] = useState("2027-02-25");
+  const [selected, setSelected] = useState("2027-01-28");
   const [now, setNow] = useState(() => new Date());
   const day = daysByDate[selected];
   const tone = day ? cityTone[day.city] : null;

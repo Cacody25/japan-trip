@@ -1,6 +1,6 @@
 export const trip2027 = {
   name: "Japan 2.0",
-  range: "Feb 24 — Mar 10",
+  range: "Jan 27 — Feb 14",
   year: 2027,
 };
 
@@ -10,10 +10,10 @@ export const cityTone = {
 };
 
 // One keyword per day. Empty means the day is still open.
-// Feb 24–25 Tokyo, Feb 26–Mar 2 Osaka, Mar 3–10 Tokyo.
+// Jan 27–28 Tokyo, Jan 29–Feb 5 Osaka, Feb 5–14 Tokyo. Feb 3 is the Kyoto day trip. Feb 5 is the train back.
 export const days2027 = [
   {
-    date: "2027-02-24",
+    date: "2027-01-27",
     city: "Tokyo",
     keyword: "Fly",
     title: "Fly out",
@@ -21,7 +21,7 @@ export const days2027 = [
     stops: [],
   },
   {
-    date: "2027-02-25",
+    date: "2027-01-28",
     city: "Tokyo",
     keyword: "Shinjuku",
     title: "Shinjuku",
@@ -50,7 +50,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-06",
+    date: "2027-02-06",
     city: "Tokyo",
     keyword: "Shibuya",
     chef: "Kobe",
@@ -160,7 +160,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-04",
+    date: "2027-02-11",
     city: "Tokyo",
     keyword: "Akiba",
     chef: "Michiba",
@@ -211,7 +211,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-07",
+    date: "2027-02-07",
     city: "Tokyo",
     keyword: "Akasaka",
     chef: "Sakai",
@@ -246,7 +246,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-05",
+    date: "2027-02-12",
     city: "Tokyo",
     keyword: "Akasaka",
     chef: "Chen",
@@ -263,7 +263,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-02-26",
+    date: "2027-01-29",
     city: "Osaka",
     keyword: "Train",
     title: "Train to Osaka",
@@ -281,7 +281,7 @@ export const days2027 = [
         title: "Pokémon Center OSAKA DX",
         kind: "shop",
         detail:
-          "Daimaru Shinsaibashi main building 9F, 1-7-1 Shinsaibashisuji. About 3–5 minutes from the hotel. Official hours 10:00–20:00, so take it before close. The café and MINT are on this floor. The same floor is on the March 1 afternoon if tonight runs short.",
+          "Daimaru Shinsaibashi main building 9F, 1-7-1 Shinsaibashisuji. About 3–5 minutes from the hotel. Official hours 10:00–20:00, so take it before close. The café and MINT are on this floor. The same floor is on the Feb 1 afternoon if tonight runs short.",
       },
       {
         time: "Same neighborhood",
@@ -307,7 +307,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-01",
+    date: "2027-02-01",
     city: "Osaka",
     keyword: "Pokemon",
     title: "Pokémon Centers",
@@ -360,7 +360,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-02",
+    date: "2027-02-02",
     city: "Osaka",
     keyword: "USJ",
     title: "Universal Studios",
@@ -423,7 +423,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-02-27",
+    date: "2027-01-30",
     city: "Osaka",
     keyword: "Fuku",
     title: "Fuku no Ne",
@@ -479,7 +479,7 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-02-28",
+    date: "2027-01-31",
     city: "Osaka",
     keyword: "Nipponbashi",
     title: "Den Den Town",
@@ -525,15 +525,155 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-03",
-    city: "Tokyo",
-    keyword: "Tokyo",
-    title: "Back to Tokyo",
-    note: "Train back from Osaka.",
+    date: "2027-02-03",
+    city: "Osaka",
+    keyword: "Kyoto",
+    title: "Kyoto",
+    note: "Early train from Osaka. Fushimi Inari, the Kawaramachi shops, then Heian-jingu, Kiyomizu-dera, and Gion.",
+    stops: [
+      {
+        time: "06:15–07:30",
+        title: "Train to Fushimi Inari",
+        kind: "train",
+        detail:
+          "Leave Osaka Teikoku Hotel, 2-8-17 Nishishinsaibashi, Chuo-ku, and ride to Fushimi Inari. Arrive by 07:30.",
+      },
+      {
+        time: "07:30–09:30",
+        title: "Fushimi Inari Taisha",
+        kind: "sight",
+        detail:
+          "68 Fukakusa Yabunouchicho, Fushimi-ku. The grounds and the torii path are open 24 hours, and entry is free. JR Inari Station is beside the shrine. Keihan Fushimi-Inari is about 5 minutes east.",
+      },
+      {
+        time: "09:30–10:00",
+        title: "Train north to Shijo / Karasuma",
+        kind: "train",
+        detail: "Ride north from Fushimi Inari to Shijo and Karasuma for the 10:00 opening.",
+      },
+      {
+        time: "10:00–10:45",
+        title: "Pokémon Center KYOTO",
+        kind: "shop",
+        detail:
+          "Kyoto Economy Center SUINA Muromachi 2F, 78 Higashi-iru Hakoyahokomachi, Muromachi, Shijo-dori. Hankyu Karasuma Exit 26 connects to the building. Subway Shijo Station is the other way in. Opens 10:00. The plan treats Friday as closed, and this Wednesday is an open day.",
+      },
+      {
+        time: "11:00–12:00",
+        title: "Nishiki Market",
+        kind: "food",
+        detail:
+          "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Lunch and grazing. Each shop sets its own hours, and many close on Wednesday, so eat at the shops that are open. The market asks visitors not to walk and eat.",
+      },
+      {
+        time: "12:00–12:40",
+        title: "Treca Capital EDION 6F",
+        kind: "tcg",
+        detail:
+          "EDION Kyoto Kawaramachi 6F, 68 Higashi-iru Shincho, Kawaramachi, Shijo-dori. Hankyu Kyoto-Kawaramachi Exit 2 connects to the store. Weekdays 10:30–21:00. About 80 duel seats, plus new packs, singles, and buyback.",
+      },
+      {
+        time: "12:45–13:25",
+        title: "TCG SHOP CARD MIXX KYOTO",
+        kind: "tcg",
+        detail:
+          "Shinkyogoku-dori, 520-1 Higashigawacho, Nakagyo-ku, just south of Takoyakushi. About 3–4 minutes from Hankyu Kyoto-Kawaramachi Exit 9. The plan uses a 12:00 open. Pokémon and One Piece boxes, singles, and PSA cards.",
+      },
+      {
+        time: "13:25–14:00",
+        title: "Coffee and arcade buffer",
+        kind: "rest",
+        detail: "Stay around Kawaramachi until magi opens at 14:00.",
+      },
+      {
+        time: "14:00–14:30",
+        title: "magi Kawaramachi 5F",
+        kind: "tcg",
+        detail:
+          "Kawaramachi New Tokyo Building 5F, 391 Yoneya-cho, Kawaramachi-dori, Shijo-agaru. About 1 minute from Hankyu Kyoto-Kawaramachi. Daily 14:00–19:30. Pokémon, Yu-Gi-Oh!, and One Piece. No duel space.",
+      },
+      {
+        time: "14:30–14:50",
+        title: "Taxi or transit to Okazaki",
+        kind: "train",
+        detail: "Head northeast to Okazaki for Heian-jingu.",
+      },
+      {
+        time: "14:50–15:40",
+        title: "Heian-jingu Shrine",
+        kind: "sight",
+        detail:
+          "97 Okazaki Nishitennocho, Sakyo-ku. From November through the end of February the shrine closes at 17:00. The garden reception ends at 16:30. This stop is the shrine grounds.",
+      },
+      {
+        time: "15:40–16:05",
+        title: "Taxi or transit to Higashiyama",
+        kind: "train",
+        detail: "Head south to Higashiyama for Kiyomizu-dera.",
+      },
+      {
+        time: "16:05–17:15",
+        title: "Kiyomizu-dera",
+        kind: "sight",
+        detail:
+          "1-294 Kiyomizu, Higashiyama-ku. Opens at 06:00 and closes at 18:00 outside the night-viewing dates. Adults ¥500 at the gate. The wooden stage looks over the city.",
+      },
+      {
+        time: "17:15–17:40",
+        title: "Higashiyama lanes",
+        kind: "sight",
+        detail: "Walk downhill from Kiyomizu-dera through Sannenzaka and Ninenzaka toward Yasaka.",
+      },
+      {
+        time: "17:40–18:10",
+        title: "Yasaka Shrine",
+        kind: "sight",
+        detail:
+          "625 Gionmachi Kitagawa, Higashiyama-ku, at the east end of Shijo. The grounds are open 24 hours, and entry is free. The lanterns are lit at dusk.",
+      },
+      {
+        time: "18:15–20:30",
+        title: "Gion, then Keihan back to Osaka",
+        kind: "food",
+        detail:
+          "Dinner and a walk in Gion. Then take the Keihan Line from Gion-Shijo back toward Osaka, and return to the hotel in Nishishinsaibashi.",
+      },
+    ],
+  },
+  {
+    date: "2027-02-04",
+    city: "Osaka",
+    keyword: "Open",
+    title: "Open",
+    note: "Open day in Osaka. The plan is still open.",
     stops: [],
   },
   {
-    date: "2027-03-08",
+    date: "2027-02-05",
+    city: "Tokyo",
+    keyword: "Tokyo",
+    title: "Back to Tokyo",
+    note: "Last Osaka morning, then the train back to Tokyo. Tokyo stay starts today.",
+    stops: [],
+  },
+  {
+    date: "2027-02-09",
+    city: "Tokyo",
+    keyword: "Open",
+    title: "Open",
+    note: "Open day in Tokyo.",
+    stops: [],
+  },
+  {
+    date: "2027-02-10",
+    city: "Tokyo",
+    keyword: "Open",
+    title: "Open",
+    note: "Open day in Tokyo.",
+    stops: [],
+  },
+  {
+    date: "2027-02-08",
     city: "Tokyo",
     keyword: "Yokohama",
     title: "Yokohama",
@@ -629,15 +769,15 @@ export const days2027 = [
     ],
   },
   {
-    date: "2027-03-09",
+    date: "2027-02-13",
     city: "Tokyo",
-    keyword: "Special",
-    title: "Special",
-    note: "Free day before the flight home.",
+    keyword: "Open",
+    title: "Open",
+    note: "Open day before the flight home.",
     stops: [],
   },
   {
-    date: "2027-03-10",
+    date: "2027-02-14",
     city: "Tokyo",
     keyword: "Home",
     title: "Fly home",
@@ -649,9 +789,9 @@ export const days2027 = [
 export const daysByDate = Object.fromEntries(days2027.map((day) => [day.date, day]));
 
 export const legs = [
-  { city: "Tokyo", start: "2027-02-24", end: "2027-02-25" },
-  { city: "Osaka", start: "2027-02-26", end: "2027-03-02" },
-  { city: "Tokyo", start: "2027-03-03", end: "2027-03-10" },
+  { city: "Tokyo", start: "2027-01-27", end: "2027-01-28" },
+  { city: "Osaka", start: "2027-01-29", end: "2027-02-05" },
+  { city: "Tokyo", start: "2027-02-05", end: "2027-02-14" },
 ];
 
 export function parseTripDate(iso) {

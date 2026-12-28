@@ -1,6 +1,7 @@
 import { GOAL_180, GOAL_DAYS, inGoalRange } from "@/data/goal180";
 
 const STORAGE_KEY = "goal-180-v1";
+export const BIKE_BONUS_BOXES = 6;
 
 export function emptyDay() {
   return {
@@ -8,8 +9,14 @@ export function emptyDay() {
     calories: null,
     circuit: false,
     bike30: false,
-    bike60: false,
+    bikeBonus: 0,
   };
+}
+
+function bonusCount(raw) {
+  const counted = Number(raw?.bikeBonus);
+  if (Number.isFinite(counted)) return Math.max(0, Math.min(BIKE_BONUS_BOXES, Math.round(counted)));
+  return raw?.bike60 ? 1 : 0;
 }
 
 function normalizeDay(raw) {
@@ -21,8 +28,9 @@ function normalizeDay(raw) {
   day.weight = Number.isFinite(weight) && weight > 0 ? Math.round(weight * 10) / 10 : null;
   day.calories = Number.isFinite(calories) && calories > 0 ? Math.round(calories) : null;
   day.circuit = Boolean(raw.circuit);
-  day.bike60 = Boolean(raw.bike60);
-  day.bike30 = Boolean(raw.bike30) || day.bike60;
+  day.bikeBonus = bonusCount(raw);
+  day.bike30 = Boolean(raw.bike30) || day.bikeBonus > 0;
+  if (!day.bike30) day.bikeBonus = 0;
   return day;
 }
 
@@ -51,7 +59,7 @@ export function getDay(log, iso) {
 }
 
 export function dayHasEntry(day) {
-  return day.weight != null || day.calories != null || day.circuit || day.bike30 || day.bike60;
+  return day.weight != null || day.calories != null || day.circuit || day.bike30 || day.bikeBonus > 0;
 }
 
 export function dayComplete(day) {
@@ -122,4 +130,8 @@ export function calorieAverage(log) {
 
 export function countChecked(log, key) {
   return GOAL_DAYS.filter((iso) => getDay(log, iso)[key]).length;
+}
+
+export function countBikeBonus(log) {
+  return GOAL_DAYS.reduce((sum, iso) => sum + getDay(log, iso).bikeBonus, 0);
 }
