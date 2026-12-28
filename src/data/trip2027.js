@@ -205,27 +205,64 @@ export const days2027 = [
   {
     date: "2027-02-07",
     city: "Tokyo",
-    keyword: "Akasaka",
-    title: "Akasaka",
-    note: "Harry Potter exit, then Hie Shrine.",
+    keyword: "Odaiba",
+    title: "Toyosu / Tsukiji & Odaiba",
+    note: "Market breakfast by the bay, then a waterfront day. Toyosu Market is closed this Sunday.",
     stops: [
       {
-        time: "Afternoon",
-        title: "Akasaka Station — Harry Potter Exit 3B",
-        kind: "sight",
+        time: "9:00 AM",
+        title: "Market breakfast",
+        kind: "food",
         detail:
-          "Tokyo Metro Chiyoda Line. Exit 3B has a wizarding-themed red staircase, Hogwarts-style portraits, magical creature shadows, a large Time-Turner sculpture, and Harry Potter theme music.",
+          "Toyosu Market is closed on Sunday, so start at Tsukiji Outer Market. Many shops close on Sunday, so eat at the counters that are open. Namiyoke Inari is in the stalls and Tsukiji Hongan-ji is the temple across the street.",
+      },
+      {
+        time: "Daytime",
+        title: "Toyosu Bay + Odaiba (keep the bay together)",
+        kind: "sight",
+        detail: "Yurikamome links Toyosu → Shin-Toyosu (teamLab Planets) → Odaiba — avoid criss-crossing the city. teamLab Planets is open this Sunday.",
         items: [
-          "TBS Akasaka ACT Theater — Harry Potter and the Cursed Child",
-          "Official Harry Potter Café — just outside the station",
-          "Harry Potter Mahou Dokoro — official merchandise shop",
+          "teamLab Planets TOKYO (Shin-Toyosu) — book timed tickets ahead",
+          "Odaiba Seaside Park (Odaiba Kaihin Koen)",
+          "DiverCity Tokyo Plaza — life-sized Unicorn Gundam Statue · THE GUNDAM BASE TOKYO on 7F (official EG & HG + exclusives, MSRP)",
+          "Panasonic Center Tokyo & Miraikan — National Museum of Emerging Science and Innovation",
+          "Fuji TV Building",
+          "Tokyo Joypolis — indoor arcade and amusement park",
         ],
       },
       {
-        time: "Nearby",
-        title: "Hie Shrine",
+        time: "Optional Poke!",
+        title: "Pokémon Center TOKYO-BAY",
+        kind: "shop",
+        detail:
+          "LaLaport TOKYO-BAY West Wing 2F (Funabashi) — full official Center across the bay if you want a detour from Toyosu / Odaiba (~30–40 min).",
+      },
+      {
+        time: "Lunch / if nearby",
+        title: "Tempura Kakiage Nomura (Shinbashi)",
+        kind: "food",
+        detail:
+          "6-13-13 Shinbashi 1F — ~4 min from Onarimon. Michelin Bib Gourmand kakiage don (shrimp, ¥1,600 / special ¥2,100). Closed Sunday, so this stop does not work today.",
+      },
+      {
+        time: "Dinner",
+        title: "Shinbashi Yakiniku New Myondon",
+        kind: "food",
+        detail:
+          "6-22-7 Shinbashi — Korean BBQ house near Onarimon (Exit A3b, ~3 min), right by Tokyo Tower. Miyazaki wagyu skirt steak + secret sauce · dinner course ¥5,000–7,000 · AYCE drinks +¥2,000. Closed Monday, Sunday, and holidays, so this Sunday dinner does not work.",
+      },
+      {
+        time: "Evening",
+        title: "Tokyo Tower",
         kind: "sight",
-        detail: "Striking red torii staircase up the hill. Short walk from Tameike-Sanno / Kokkai-gijomae.",
+        detail: "Nighttime views over the city — short hop from Onarimon. Zojo-ji is the temple at the foot of the tower.",
+      },
+      {
+        time: "If nearby",
+        title: "Skin — Roppongi & Motoazabu",
+        kind: "note",
+        detail:
+          "One stop from Kamiyacho. Azabu Beauty Clinic — AXALL ROPPONGI 6F, 7-8-6 Roppongi, closed Sunday. Motoazabu Skin Clinic — Cadre 2F, 3-10-5 Motoazabu, ~2 min from Roppongi Hills (reception 9:00–18:00).",
       },
     ],
   },
