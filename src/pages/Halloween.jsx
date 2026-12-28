@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Package, Volume2, Square } from "lucide-react";
-import { halloweenPitch } from "@/data/halloween";
+import { halloweenPitch, packChaseRanks } from "@/data/halloween";
 import SectionHeading from "@/components/SectionHeading";
 import { speakJapanese, stopSpeaking } from "@/lib/speakJapanese";
 
@@ -89,8 +89,54 @@ export default function Halloween() {
             </div>
           </div>
         </section>
+
+        <section className="mx-auto mt-8 max-w-[560px] space-y-6">
+          <ChaseTable
+            lang="ja"
+            eyebrow="日本語"
+            title="当たりカードランキング"
+            priceLabel="おおよその未鑑定価格"
+            nameKey="jp"
+            priceKey="jpy"
+          />
+          <ChaseTable
+            lang="en"
+            eyebrow="English"
+            title="Chase card ranking"
+            priceLabel="Approx. raw price"
+            nameKey="en"
+            priceKey="usd"
+          />
+        </section>
       </div>
 
     </>
+  );
+}
+
+function ChaseTable({ lang, eyebrow, title, priceLabel, nameKey, priceKey }) {
+  return (
+    <div className="rounded-[28px] border border-white/[0.07] bg-card/60 p-5" lang={lang}>
+      <p className="text-[10.5px] uppercase tracking-[0.22em] text-gold/85">{eyebrow}</p>
+      <h2 className="mt-1.5 font-display text-[22px] leading-snug text-foreground">{title}</h2>
+      <p className="mt-2 text-[11px] text-muted-foreground">{priceLabel}</p>
+      <ol className="mt-3">
+        {packChaseRanks.map((card) => (
+          <li
+            key={`${lang}-${card.rank}`}
+            className="flex items-start gap-3 border-b border-white/[0.05] py-3 last:border-b-0 last:pb-0"
+          >
+            <span className="w-5 shrink-0 pt-0.5 text-[13px] tabular-nums text-gold">{card.rank}</span>
+            <div className="min-w-0 flex-1">
+              <p className="text-[14px] leading-snug text-foreground">{card[nameKey]}</p>
+              <p className="mt-1 text-[11.5px] tabular-nums text-muted-foreground">
+                {card.number} · {card.rarity}
+              </p>
+            </div>
+            <span className="shrink-0 pt-0.5 text-[13.5px] tabular-nums text-foreground">{card[priceKey]}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }
