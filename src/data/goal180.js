@@ -8,6 +8,18 @@ export const GOAL_180 = {
   bike: "30 min on the bike, then optional +30 min blocks",
 };
 
+// Recovered from this machine's tracker storage for Dec 28, 2026.
+// Calories and the bike ride were not logged that day.
+export const GOAL_SEED = {
+  "2026-12-28": {
+    weight: 196,
+    calories: null,
+    circuit: true,
+    bike30: false,
+    bikeBonus: 0,
+  },
+};
+
 export const GOAL_MONTHS = [
   { label: "December", year: 2026, monthIndex: 11 },
   { label: "January", year: 2027, monthIndex: 0 },

@@ -1,4 +1,4 @@
-import { GOAL_180, GOAL_DAYS, inGoalRange } from "@/data/goal180";
+import { GOAL_180, GOAL_DAYS, GOAL_SEED, inGoalRange } from "@/data/goal180";
 
 const STORAGE_KEY = "goal-180-v1";
 export const BIKE_BONUS_BOXES = 6;
@@ -34,24 +34,37 @@ function normalizeDay(raw) {
   return day;
 }
 
-export function loadGoalLog() {
+function readStoredLog() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return {};
+    if (!raw) return null;
     const parsed = JSON.parse(raw);
-    if (!parsed || typeof parsed !== "object") return {};
-    const days = {};
-    for (const iso of GOAL_DAYS) {
-      if (parsed[iso]) days[iso] = normalizeDay(parsed[iso]);
-    }
-    return days;
+    if (!parsed || typeof parsed !== "object") return null;
+    return parsed;
   } catch {
-    return {};
+    return null;
   }
 }
 
+export function loadGoalLog() {
+  const stored = readStoredLog();
+  const days = {};
+  for (const iso of GOAL_DAYS) {
+    if (stored && Object.prototype.hasOwnProperty.call(stored, iso)) {
+      days[iso] = normalizeDay(stored[iso]);
+    } else if (GOAL_SEED[iso]) {
+      days[iso] = normalizeDay(GOAL_SEED[iso]);
+    }
+  }
+  return days;
+}
+
 export function saveGoalLog(days) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(days));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(days));
+  } catch {
+    // The seeded log still shows if this browser cannot write storage.
+  }
 }
 
 export function getDay(log, iso) {

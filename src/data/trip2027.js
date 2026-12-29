@@ -52,9 +52,9 @@ export const days2027 = [
   {
     date: "2027-02-06",
     city: "Tokyo",
-    keyword: "Shibuya",
+    keyword: "Todoroki",
     title: "Meiji & Shibuya",
-    note: "Meiji Shrine, then the Shibuya walk.",
+    note: "Meiji Shrine, then the Shibuya walk. Todoroki Valley is the forest hop from this Shibuya day.",
     stops: [
       {
         time: "Morning",
@@ -109,6 +109,13 @@ export const days2027 = [
       },
       {
         time: "If you hop",
+        title: "Todoroki Valley",
+        kind: "nature",
+        detail:
+          "Todoroki Valley (等々力渓谷), 1-1-22 Todoroki, Setagaya-ku. Tokyo's only valley: about a kilometer of forest, the Yazawa River, small waterfalls, shrines, and a temple. Tokyu Oimachi Line to Todoroki Station, then a short walk and steps down into the ravine. About a 20-minute ride from central Tokyo. This Saturday is the Shibuya day, so the hop leaves from here. The Japan National Tourism Organization page does not list hours. https://www.japan.travel/en/spot/1658/",
+      },
+      {
+        time: "If you hop",
         title: "Shimokitazawa & Sangenjaya records",
         kind: "shop",
         detail:
@@ -154,11 +161,19 @@ export const days2027 = [
   {
     date: "2027-02-11",
     city: "Tokyo",
-    keyword: "Akiba",
+    keyword: "Korakuen",
+    keyword2: "Myojin",
     chef: "Michiba",
     title: "Akihabara",
-    note: "Akihabara through the afternoon. Dinner is Michiba at Hibiya Rokusantei.",
+    note: "Koishikawa Korakuen in the morning, Akihabara through the afternoon, then Kanda Myojin. Dinner is Michiba at Hibiya Rokusantei.",
     stops: [
+      {
+        time: "Morning",
+        title: "Koishikawa Korakuen",
+        kind: "sight",
+        detail:
+          "Edo-period garden next to Tokyo Dome, in Iidabashi. Built at the Tokyo residence of the Mito branch of the Tokugawa family. Paths around the ponds, with Tokyo Dome and the nearby buildings in the distance. East entrance is a 3-minute walk from Suidobashi Station on the JR Chuo Line. West entrance is a 5–10 minute walk from Iidabashi. Hours 9:00–17:00, entry until 16:30. Closed December 29 to January 1, so this Thursday is open. Admission ¥300. https://www.japan-guide.com/e/e3034_003.html",
+      },
       {
         time: "Afternoon",
         title: "Akihabara: otaku, TCG & watch hunt",
@@ -170,8 +185,15 @@ export const days2027 = [
           "Model cars — Chaser / Mark II JZX100 on the hobby floors at Yodobashi, Bic, and Radio Kaikan",
           "TCG shops — Hareruya 2, Magi Akihabara, Fukufuku, Taro, Card Secret, Valuable Card Tokyo, Trading Card Shop YK",
           "Watch shop — Mizutani Camera (Akihabara). VIN Time is in Ginza if you hop.",
-          "Culture & solo spot — Hanabusa Inari Shrine, Kanda Myojin (the big shrine 5 min north), Dashiya (solo dashi / ochazuke)",
+          "Culture & solo spot — Hanabusa Inari Shrine, Dashiya (solo dashi / ochazuke)",
         ],
+      },
+      {
+        time: "After Akihabara",
+        title: "Kanda Myojin",
+        kind: "sight",
+        detail:
+          "Kanda Shrine (Kanda Myojin), 16-2 Sotokanda 2-chome, Chiyoda-ku. Next to Akihabara and Ochanomizu. About 15 minutes on foot from Akihabara Station, about 10 minutes from Ochanomizu Station. The shrine page does not list hours. https://japan-shrine.info/en/kanda-shrine-kanda-myojin-tokyo/",
       },
       {
         time: "Before they sell out",
@@ -352,7 +374,8 @@ export const days2027 = [
         time: "12",
         title: "Yanaka Ginza",
         kind: "shop",
-        detail: "The shopping street at the end of the walk. Tiny shops, snacks, and the old neighborhood streets.",
+        detail:
+          "The shopping street at the end of this walk. Yanaka Ginza, 3-13-1 Yanaka, Taito City. A traditional shotengai of small independent shops. About 3 minutes on foot from Sendagi Station, Chiyoda Line, Dokan Exit. No fixed opening hours; they vary by shop. https://www.gotokyo.org/en/spot/170/index.html",
       },
       {
         time: "Then west",
@@ -975,11 +998,60 @@ export const days2027 = [
   {
     date: "2027-02-10",
     city: "Tokyo",
-    keyword: "Ebisu",
+    keyword: "Setagaya",
     chef: "Kobe",
-    title: "Cantina degli Amici",
-    note: "Dinner is Kobe at Cantina degli Amici. Daytime is still open. Hours are not posted, so confirm before you go.",
+    title: "Setagaya walk",
+    note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici. Hours are not posted, so confirm before you go.",
     stops: [
+      {
+        time: "9:00 AM",
+        title: "Gotokuji Station",
+        kind: "train",
+        detail:
+          "1-chome-43 Gotokuji, Setagaya City, Tokyo 154-0021. Odakyu Line, about 15 minutes from Shinjuku. See the bronze maneki-neko outside the station, then walk 10–12 minutes south.",
+      },
+      {
+        time: "9:15–10:15 AM",
+        title: "Gōtoku-ji Temple",
+        kind: "sight",
+        detail:
+          "2 Chome-24-7 Gotokuji, Setagaya City, Tokyo 154-0021. Grounds are free, 6:00 AM–5:00 PM. The office opens at 8:00 AM for figurines or goshuin. Shofuku-den lucky cats and the pagoda cat carvings.",
+      },
+      {
+        time: "10:30–11:15 AM",
+        title: "Shiro-Hige's Cream Puff Factory",
+        kind: "food",
+        detail:
+          "5 Chome-3-1 Daita, Setagaya City, Tokyo 155-0033. Opens 10:30. Closed Tuesdays, so this Wednesday works. Cash or PayPay, no Suica. Totoro cream puffs.",
+      },
+      {
+        time: "11:30 AM–1:00 PM",
+        title: "Rojiura Curry SAMURAI Shimokitazawa",
+        kind: "food",
+        detail:
+          "3 Chome-31-14 Kitazawa, Setagaya City, Tokyo 155-0031. Walk-ins. Cash or PayPay. Chicken and 20 vegetables.",
+      },
+      {
+        time: "1:00–3:30 PM",
+        title: "Disk Union Shimokitazawa",
+        kind: "shop",
+        detail:
+          "1 Chome-40-6 Kitazawa, Setagaya City, Tokyo 155-0031. Then Shimokita Senrogai.",
+      },
+      {
+        time: "4:00–4:45 PM",
+        title: "Sky Carrot",
+        kind: "sight",
+        detail:
+          "Carrot Tower 26F, 4 Chome-1-1 Taishido, Setagaya City, Tokyo 154-0004. Free. Open 9:30 AM–9:00 PM.",
+      },
+      {
+        time: "4:45–6:00 PM",
+        title: "Sangenjaya Sankaku Chitai",
+        kind: "sight",
+        detail:
+          "2 Chome-13-9 Sangenjaya, Setagaya City, Tokyo 154-0024. Then dinner at Cantina degli Amici.",
+      },
       {
         time: "Dinner",
         title: "Cantina degli Amici Ebisu",
