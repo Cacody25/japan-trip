@@ -1,6 +1,6 @@
 // Japan 2.0 food list. Nearby branches are for orientation — hours can change.
 
-const OSAKA_DAYS = ["2027-01-29", "2027-01-30", "2027-01-31", "2027-02-01", "2027-02-02", "2027-02-04", "2027-02-05"];
+const OSAKA_DAYS = ["2027-01-29", "2027-01-30", "2027-01-31", "2027-02-01", "2027-02-02"];
 
 export const food2027Categories = [
   {
