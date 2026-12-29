@@ -1178,11 +1178,31 @@ export const days2027 = [
     date: "2027-02-13",
     city: "Tokyo",
     keyword: "Akasaka",
+    keyword2: "Hie",
     chef: "Sakai",
-    title: "La Rochelle",
-    note: "Dinner is Sakai at La Rochelle. Daytime is still open.",
-    summary: "Daytime is still open. Dinner is Sakai at La Rochelle Sanno.",
+    title: "Akasaka",
+    note: "Akasaka Station Exit 3B and Hie Shrine, then dinner at Sakai at La Rochelle.",
+    summary: "Akasaka Station Exit 3B is the Harry Potter stop, with the Cursed Child theater, the café, and Mahou Dokoro nearby. Hie Shrine is the red torii staircase before dinner. Dinner is Sakai at La Rochelle Sanno.",
     stops: [
+      {
+        time: "Before dinner",
+        title: "Akasaka Station — Harry Potter Exit 3B",
+        kind: "sight",
+        detail:
+          "Tokyo Metro Chiyoda Line. Exit 3B has a wizarding-themed red staircase, Hogwarts-style portraits, magical creature shadows, a large Time-Turner sculpture, and Harry Potter theme music.",
+        items: [
+          "TBS Akasaka ACT Theater — Harry Potter and the Cursed Child",
+          "Official Harry Potter Café — just outside the station",
+          "Harry Potter Mahou Dokoro — official merchandise shop",
+        ],
+      },
+      {
+        time: "Nearby",
+        title: "Hie Shrine",
+        kind: "sight",
+        detail:
+          "Akasaka — striking red torii staircase up the hill. Short walk from Tameike-Sanno / Kokkai-gijomae before dinner at Sakai.",
+      },
       {
         time: "Dinner",
         title: "La Rochelle Sanno",
