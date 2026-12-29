@@ -18,6 +18,7 @@ export const days2027 = [
     keyword: "Fly",
     title: "Fly out",
     note: "Fly out Wednesday. You land Thursday night.",
+    summary: "Fly out Wednesday. You land Thursday night.",
     stops: [],
   },
   {
@@ -26,6 +27,7 @@ export const days2027 = [
     keyword: "Shinjuku",
     title: "Shinjuku",
     note: "Landing night. Sushiro, then the shrine walk.",
+    summary: "Landing night in Shinjuku. Dinner is Sushiro Shinjuku Higashiguchi, then the Hanazono Shrine walk.",
     stops: [
       {
         time: "Night",
@@ -55,6 +57,7 @@ export const days2027 = [
     keyword: "Todoroki",
     title: "Meiji & Shibuya",
     note: "Meiji Shrine, then the Shibuya walk. Todoroki Valley is the forest hop from this Shibuya day.",
+    summary: "Meiji Shrine and Yoyogi Park, then Harajuku, Cat Street, and the Omotesando walk toward Shibuya. The afternoon is the Shibuya highlights and the record walk. Todoroki Valley is the forest hop from this Shibuya day.",
     stops: [
       {
         time: "Morning",
@@ -166,6 +169,7 @@ export const days2027 = [
     chef: "Michiba",
     title: "Akihabara",
     note: "Koishikawa Korakuen in the morning, Akihabara through the afternoon, then Kanda Myojin. Dinner is Michiba at Hibiya Rokusantei.",
+    summary: "Koishikawa Korakuen in the morning, then Akihabara through the afternoon. Kanda Myojin comes after Akihabara. Dinner is Michiba at Hibiya Rokusantei.",
     stops: [
       {
         time: "Morning",
@@ -230,6 +234,7 @@ export const days2027 = [
     keyword: "Odaiba",
     title: "Toyosu / Tsukiji & Odaiba",
     note: "Market breakfast by the bay, then a waterfront day. Toyosu Market is closed this Sunday.",
+    summary: "Toyosu Market is closed this Sunday, so breakfast starts at Tsukiji Outer Market. The daytime plan stays on the bay, from Toyosu to Odaiba. Tokyo Tower is the evening stop.",
     stops: [
       {
         time: "9:00 AM",
@@ -295,6 +300,7 @@ export const days2027 = [
     chef: "Chen",
     title: "Tokyo on foot",
     note: "Cody's 12-stop walk, about 7.6 km, from Kaminarimon to Yanaka Ginza. Dinner is Chen at Shisen Hanten.",
+    summary: "Cody's walk starts at Kaminarimon and runs through Asakusa, Ueno, and Yanaka. Yanaka Ginza is the end of the walk. Dinner is Chen at Shisen Hanten.",
     image: "tokyo-on-foot.jpg",
     imageAlt: "Illustrated Tokyo on foot map of the 12 stops from Kaminarimon Gate to Yanaka Ginza",
     stops: [
@@ -398,6 +404,7 @@ export const days2027 = [
     keyword: "Train",
     title: "Train to Osaka",
     note: "Travel day. After check-in, the short card walk from the hotel. These shops close around 20:00.",
+    summary: "Shinkansen to Shin-Osaka, then check in at the hotel. After check-in, the short card walk starts at Pokémon Center OSAKA DX. The shops on that walk close around 20:00.",
     stops: [
       {
         time: "Day",
@@ -442,6 +449,7 @@ export const days2027 = [
     keyword: "Pokemon",
     title: "Pokémon Centers",
     note: "Umeda in the morning, including the RX-78F00/E Gundam Head on LUCUA South 10F, then Shinsaibashi in the afternoon, jazz in that neighborhood after.",
+    summary: "Umeda in the morning, with Pokémon Center OSAKA and the RX-78F00/E Gundam Head in the same building. The afternoon is Pokémon Center OSAKA DX and the Shinsaibashi shrines. Jazz in that neighborhood comes after.",
     stops: [
       {
         time: "Late morning",
@@ -502,6 +510,7 @@ export const days2027 = [
     keyword: "USJ",
     title: "Universal Studios",
     note: "Park day. Harry Potter first, then the coasters and Super Nintendo World.",
+    summary: "Universal Studios Japan is the park day. Harry Potter comes first, including the Forbidden Journey, Hogsmeade, and Hogwarts Castle. Then the coasters, Super Nintendo World, and the shows.",
     stops: [
       {
         time: "All day",
@@ -565,6 +574,7 @@ export const days2027 = [
     keyword: "Dotonbori",
     title: "Dotonbori walk",
     note: "Cody's 15-stop Minami walk. Stops are 1–5 minutes apart. Optional early start: Hinomaru Market at Osaka Gokoku Shrine, 7:00–15:00. Start at Doguyasuji in the late morning, finish in American Village in the afternoon, then ride north for Fuku no Ne. Ebisu Bridge and the canal are best after dark; dinner is in Kitashinchi, so the walk stays in daylight.",
+    summary: "Hinomaru Market is an optional early start. The Dotonbori walk starts at Doguyasuji and finishes in American Village. Dinner is Fuku no Ne in Kitashinchi, with Kafka after.",
     image: "dotonbori-route.jpg",
     imageAlt: "Dotonbori walking route photos and numbered map of the 15 stops",
     stops: [
@@ -701,6 +711,7 @@ export const days2027 = [
     keyword: "Nipponbashi",
     title: "Den Den Town",
     note: "Optional early start: Koshin-do Early Morning Fair at Shitenno-ji, 7:00–9:00. Then Otaroad card shops, the shrines around Namba, jazz toward Tanimachi, and dinner east at Imazato.",
+    summary: "Koshin-do Early Morning Fair is an optional start before the shops open. Then Otaroad card shops, the Namba and Nipponbashi shrines, and SUB Jazz Cafe toward Tanimachi. Dinner is Ittouya Oimazato.",
     stops: [
       {
         time: "Optional",
@@ -761,6 +772,7 @@ export const days2027 = [
     keyword: "Kyoto",
     title: "Kyoto",
     note: "Early train from Osaka. Fushimi Inari, the Kawaramachi shops, then Heian-jingu, Kiyomizu-dera, and Gion.",
+    summary: "Early train from Osaka to Fushimi Inari. Then the Kawaramachi shops, including Pokémon Center KYOTO and Nishiki Market. The afternoon is Heian-jingu, Kiyomizu-dera, and Gion, then the Keihan ride back to Osaka.",
     stops: [
       {
         time: "06:15–07:30",
@@ -877,6 +889,7 @@ export const days2027 = [
     keyword: "Castle",
     title: "Osaka Castle",
     note: "Osaka Castle is the plan: the park, the keep, and Nishinomaru Garden.",
+    summary: "Ride to Tanimachi 4-chome, then walk into Osaka Castle Park. The keep is the midday stop. Nishinomaru Garden is the afternoon.",
     stops: [
       {
         time: "Morning",
@@ -914,6 +927,7 @@ export const days2027 = [
     keyword: "Tokyo",
     title: "Back to Tokyo",
     note: "Last Osaka morning, then the train back to Tokyo. Tokyo stay starts today.",
+    summary: "Last Osaka morning, then the train back to Tokyo. The Tokyo stay starts today.",
     stops: [],
   },
   {
@@ -922,6 +936,7 @@ export const days2027 = [
     keyword: "Fuji",
     title: "Mount Fuji",
     note: "Winter day trip from Shinjuku. Chureito Pagoda, the Fujiyoshida streets, then Kawaguchiko, Tenku no Torii, Oishi Park, and the Lawson.",
+    summary: "Limited express from Shinjuku, then Chureito Pagoda and the Fujiyoshida streets. Kawaguchiko Station is lunch, then Tenku no Torii, Oishi Park, and Lawson Kawaguchiko Ekimae. The Fuji Excursion returns to Shinjuku.",
     stops: [
       {
         time: "07:30–09:13",
@@ -1002,6 +1017,7 @@ export const days2027 = [
     chef: "Kobe",
     title: "Setagaya walk",
     note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici. Hours are not posted, so confirm before you go.",
+    summary: "The Setagaya walk starts at Gotokuji Station and Gōtoku-ji, then Shiro-Hige's cream puffs and Shimokitazawa. Sky Carrot and Sangenjaya Sankaku Chitai come in the late afternoon. Dinner is Cantina degli Amici.",
     stops: [
       {
         time: "9:00 AM",
@@ -1067,6 +1083,7 @@ export const days2027 = [
     keyword: "Yokohama",
     title: "Yokohama",
     note: "Pokémon Center, then the card shops. East side first, then west through Okano to the shrines at Hiranumabashi, and back through 2-chome after 1:00. Toreca Top is closed this Monday.",
+    summary: "Pokémon Center YOKOHAMA is first, on the east side of the station. Then the West Exit card shops, the Okano cluster, and the shrines at Hiranumabashi. Toreca Top is closed this Monday.",
     stops: [
       {
         time: "Morning",
@@ -1164,6 +1181,7 @@ export const days2027 = [
     chef: "Sakai",
     title: "La Rochelle",
     note: "Dinner is Sakai at La Rochelle. Daytime is still open.",
+    summary: "Daytime is still open. Dinner is Sakai at La Rochelle Sanno.",
     stops: [
       {
         time: "Dinner",
@@ -1180,6 +1198,7 @@ export const days2027 = [
     keyword: "Home",
     title: "Fly home",
     note: "Fly home.",
+    summary: "Fly home.",
     stops: [],
   },
 ];

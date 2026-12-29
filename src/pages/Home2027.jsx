@@ -220,6 +220,9 @@ export default function Home2027() {
             <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground">
               {day.note || "One word for this day goes here. Shibuya, Disney, whatever the idea is."}
             </p>
+            {day.summary ? (
+              <p className="mt-4 text-[14px] leading-relaxed text-foreground/90">{day.summary}</p>
+            ) : null}
             {day.stops?.length ? (
               <div className="mt-6">
                 {day.stops.map((stop) => (
