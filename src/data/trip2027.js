@@ -1178,14 +1178,35 @@ export const days2027 = [
     date: "2027-02-13",
     city: "Tokyo",
     keyword: "Akasaka",
-    keyword2: "Inari",
+    keyword2: "Nogi",
     chef: "Sakai",
     title: "Akasaka",
-    note: "Akasaka Station Exit 3B, Toyokawa Inari Betsuin, and Hie Shrine, then dinner at Sakai at La Rochelle.",
-    summary: "Akasaka Station Exit 3B is the Harry Potter stop, with the Cursed Child theater, the café, and Mahou Dokoro nearby. Toyokawa Inari Betsuin in Motoakasaka is the lantern-lined fox temple, and Hie Shrine is the red torii staircase. Dinner is Sakai at La Rochelle Sanno.",
+    note: "Walk from Nogi Shrine and Akasaka Ōji Inari to Hikawa, Harry Potter Exit 3B, Toyokawa Inari, and Hie Shrine, then dinner at Sakai at La Rochelle.",
+    summary: "The walk starts at Nogi Shrine and Akasaka Ōji Inari, then Akasaka Hikawa Shrine and Harry Potter Exit 3B. Toyokawa Inari Betsuin and Hie Shrine come after that. Dinner is Sakai at La Rochelle Sanno.",
     stops: [
       {
-        time: "Before dinner",
+        time: "1",
+        title: "Nogi Shrine",
+        kind: "sight",
+        detail:
+          "Quieter residential precinct, founded 1923 and restored after WWII. 8-11-27 Akasaka, about 1 minute from Nogizaka Station Exit 1. Open Monday–Sunday, 6:00–17:00. Phone 03-3478-3001.",
+      },
+      {
+        time: "2",
+        title: "Akasaka Ōji Inari Shrine",
+        kind: "sight",
+        detail:
+          "Same precinct block as Nogi Shrine, 8 Chome-11-27 Akasaka. Hours are not confirmed — check the on-site signage.",
+      },
+      {
+        time: "3",
+        title: "Akasaka Hikawa Shrine",
+        kind: "sight",
+        detail:
+          "Historic site from 1730, with red-brown architecture and an ancient ginkgo. 6-10-12 Akasaka, on the walk between central Akasaka and Midtown. Gates 6:00–17:30. Office 9:00–17:00. Phone 03-3583-1935.",
+      },
+      {
+        time: "4",
         title: "Akasaka Station — Harry Potter Exit 3B",
         kind: "sight",
         detail:
@@ -1197,14 +1218,14 @@ export const days2027 = [
         ],
       },
       {
-        time: "Nearby",
+        time: "5",
         title: "Toyokawa Inari Betsuin",
         kind: "sight",
         detail:
           "Lantern-lined temple complex in Motoakasaka with hundreds of fox statues, a different feel from Hie Shrine. 1-4-7 Motoakasaka, Minato-ku. About 5 minutes from Akasaka-mitsuke Exit B (Ginza or Marunouchi) or Nagatacho Exit 7. Phone 03-3408-3414.",
       },
       {
-        time: "Nearby",
+        time: "6",
         title: "Hie Shrine",
         kind: "sight",
         detail:
