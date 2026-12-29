@@ -24,6 +24,8 @@ import Table from "@/pages/Table";
 import Watches from "@/pages/Watches";
 import MapPage from "@/pages/MapPage";
 import OsakaMapPage from "@/pages/OsakaMapPage";
+import KyotoMapPage from "@/pages/KyotoMapPage";
+import TokyoMap2027Page from "@/pages/TokyoMap2027Page";
 
 const baseUrl = import.meta.env.BASE_URL ?? "/";
 const basename = baseUrl === "/" ? undefined : baseUrl.replace(/\/$/, "");
@@ -52,6 +54,8 @@ function App() {
           <Route path="/check-in" element={<CheckIn />} />
           <Route path="/map" element={<MapPage />} />
           <Route path="/map-osaka" element={<OsakaMapPage />} />
+          <Route path="/map-kyoto" element={<KyotoMapPage />} />
+          <Route path="/map-tokyo" element={<TokyoMap2027Page />} />
           <Route path="/notes" element={<Notes />} />
           <Route path="/translate" element={<Translate />} />
           <Route path="/table" element={<Table />} />

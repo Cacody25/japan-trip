@@ -1,10 +1,28 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Home as HomeIcon } from "lucide-react";
+import { Home as HomeIcon, Map as MapIcon } from "lucide-react";
 import { appIcons } from "@/data/apps";
 import GyozaIcon from "@/components/GyozaIcon";
 
 const apps2027 = [
+  {
+    to: "/map-tokyo",
+    label: "Tokyo",
+    Icon: MapIcon,
+    color: "#E4573D",
+  },
+  {
+    to: "/map-osaka",
+    label: "Osaka",
+    Icon: MapIcon,
+    color: "#8FB0EA",
+  },
+  {
+    to: "/map-kyoto",
+    label: "Kyoto",
+    Icon: MapIcon,
+    color: "#7DCEA0",
+  },
   {
     to: "/food-2027",
     label: "Food!",

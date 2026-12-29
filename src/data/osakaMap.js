@@ -205,6 +205,16 @@ export const osakaPlaces = [
     note: "Sunday morning, before Den Den Town. About 18 minutes on foot from Tanimachi 4-chome. Keep 9:00–18:00. Nishinomaru Garden 9:00–16:30 in February, closed Mondays.",
   }),
   place({
+    id: "nishinomaru",
+    name: "Nishinomaru Garden",
+    area: "Osaka Castle",
+    kind: "sight",
+    days: [JAN31],
+    lat: 34.6857368,
+    lng: 135.5241532,
+    note: "West side of Osaka Castle Park. February hours 9:00–16:30, last entry 16:00. Closed Mondays, so this Sunday is open. Adult ¥300.",
+  }),
+  place({
     id: "usj",
     name: "Universal Studios Japan",
     area: "Sakurajima",
