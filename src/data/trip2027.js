@@ -998,11 +998,60 @@ export const days2027 = [
   {
     date: "2027-02-10",
     city: "Tokyo",
-    keyword: "Ebisu",
+    keyword: "Setagaya",
     chef: "Kobe",
-    title: "Cantina degli Amici",
-    note: "Dinner is Kobe at Cantina degli Amici. Daytime is still open. Hours are not posted, so confirm before you go.",
+    title: "Setagaya walk",
+    note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici. Hours are not posted, so confirm before you go.",
     stops: [
+      {
+        time: "9:00 AM",
+        title: "Gotokuji Station",
+        kind: "train",
+        detail:
+          "1-chome-43 Gotokuji, Setagaya City, Tokyo 154-0021. Odakyu Line, about 15 minutes from Shinjuku. See the bronze maneki-neko outside the station, then walk 10–12 minutes south.",
+      },
+      {
+        time: "9:15–10:15 AM",
+        title: "Gōtoku-ji Temple",
+        kind: "sight",
+        detail:
+          "2 Chome-24-7 Gotokuji, Setagaya City, Tokyo 154-0021. Grounds are free, 6:00 AM–5:00 PM. The office opens at 8:00 AM for figurines or goshuin. Shofuku-den lucky cats and the pagoda cat carvings.",
+      },
+      {
+        time: "10:30–11:15 AM",
+        title: "Shiro-Hige's Cream Puff Factory",
+        kind: "food",
+        detail:
+          "5 Chome-3-1 Daita, Setagaya City, Tokyo 155-0033. Opens 10:30. Closed Tuesdays, so this Wednesday works. Cash or PayPay, no Suica. Totoro cream puffs.",
+      },
+      {
+        time: "11:30 AM–1:00 PM",
+        title: "Rojiura Curry SAMURAI Shimokitazawa",
+        kind: "food",
+        detail:
+          "3 Chome-31-14 Kitazawa, Setagaya City, Tokyo 155-0031. Walk-ins. Cash or PayPay. Chicken and 20 vegetables.",
+      },
+      {
+        time: "1:00–3:30 PM",
+        title: "Disk Union Shimokitazawa",
+        kind: "shop",
+        detail:
+          "1 Chome-40-6 Kitazawa, Setagaya City, Tokyo 155-0031. Then Shimokita Senrogai.",
+      },
+      {
+        time: "4:00–4:45 PM",
+        title: "Sky Carrot",
+        kind: "sight",
+        detail:
+          "Carrot Tower 26F, 4 Chome-1-1 Taishido, Setagaya City, Tokyo 154-0004. Free. Open 9:30 AM–9:00 PM.",
+      },
+      {
+        time: "4:45–6:00 PM",
+        title: "Sangenjaya Sankaku Chitai",
+        kind: "sight",
+        detail:
+          "2 Chome-13-9 Sangenjaya, Setagaya City, Tokyo 154-0024. Then dinner at Cantina degli Amici.",
+      },
       {
         time: "Dinner",
         title: "Cantina degli Amici Ebisu",
