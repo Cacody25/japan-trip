@@ -19,7 +19,9 @@ export default function MapLegend({ count, kinds }) {
           {PLACE_KINDS[key].label}
         </span>
       ))}
-      <span className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground/70">{count} places</span>
+      <span className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground/70">
+        {count} {count === 1 ? "place" : "places"}
+      </span>
     </div>
   );
 }

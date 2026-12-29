@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { Map as MapIcon } from "lucide-react";
 import {
   cityTone,
   daysByDate,
@@ -8,10 +9,18 @@ import {
   trip2027,
   tripMonthCells,
 } from "@/data/trip2027";
+import { dayMapForDate } from "@/data/dayMaps";
 import TripSwitch from "@/components/TripSwitch";
 import StopRow from "@/components/StopRow";
 import GyozaIcon from "@/components/GyozaIcon";
+import PlaceMap from "@/components/map/PlaceMap";
 import { cn } from "@/lib/utils";
+
+const MAP_APPS = [
+  { to: "/map-tokyo", label: "Tokyo", color: "#E4573D" },
+  { to: "/map-osaka", label: "Osaka", color: "#8FB0EA" },
+  { to: "/map-kyoto", label: "Kyoto", color: "#7DCEA0" },
+];
 
 const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
 const MONTHS = [
@@ -124,6 +133,7 @@ export default function Home2027() {
   const [now, setNow] = useState(() => new Date());
   const day = daysByDate[selected];
   const tone = day ? cityTone[day.city] : null;
+  const dayMap = useMemo(() => (day ? dayMapForDate(day.date) : null), [day]);
 
   useEffect(() => {
     const tick = () => setNow(new Date());
@@ -182,6 +192,20 @@ export default function Home2027() {
             </div>
             <span aria-hidden="true" />
           </div>
+          <div className="mt-5 grid grid-cols-3 gap-3 px-6">
+            {MAP_APPS.map((app) => (
+              <Link key={app.to} to={app.to} className="group flex flex-col items-center gap-1.5">
+                <span
+                  className="relative flex h-[52px] w-[52px] items-center justify-center overflow-hidden rounded-[16px] shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition-transform duration-200 group-active:scale-90"
+                  style={{ backgroundColor: app.color }}
+                >
+                  <span className="absolute inset-0 bg-gradient-to-b from-white/25 to-black/35" />
+                  <MapIcon className="relative h-6 w-6 text-white drop-shadow" strokeWidth={1.7} />
+                </span>
+                <span className="text-center text-[11px] font-medium leading-tight text-foreground/95">{app.label}</span>
+              </Link>
+            ))}
+          </div>
         </header>
 
         <div className="mt-6 space-y-8">
@@ -230,6 +254,17 @@ export default function Home2027() {
             </p>
             {day.summary ? (
               <p className="mt-4 text-[14px] leading-relaxed text-foreground/90">{day.summary}</p>
+            ) : null}
+            {dayMap?.places?.length ? (
+              <div className="mt-5">
+                <div className="mb-3 flex items-center justify-between gap-3">
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Where you are heading</p>
+                  <Link to={dayMap.mapTo} className="text-[11px] uppercase tracking-[0.16em] text-gold">
+                    {dayMap.mapLabel}
+                  </Link>
+                </div>
+                <PlaceMap places={dayMap.places} center={dayMap.center} compact />
+              </div>
             ) : null}
             {day.stops?.length ? (
               <div className="mt-6">

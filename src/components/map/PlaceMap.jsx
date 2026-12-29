@@ -71,7 +71,7 @@ function buildContent(place) {
   </div>`;
 }
 
-export default function PlaceMap({ places, center = TOKYO }) {
+export default function PlaceMap({ places, center = TOKYO, compact = false }) {
   const containerRef = useRef(null);
   const mapRef = useRef(null);
   const infoRef = useRef(null);
@@ -212,7 +212,10 @@ export default function PlaceMap({ places, center = TOKYO }) {
         </button>
       </div>
       <div className="relative z-0 overflow-hidden rounded-3xl border border-white/[0.07] bg-card/60">
-        <div ref={containerRef} className="h-[56vh] min-h-[360px] w-full md:h-[64vh]" />
+        <div
+          ref={containerRef}
+          className={compact ? "h-[240px] min-h-[220px] w-full" : "h-[56vh] min-h-[360px] w-full md:h-[64vh]"}
+        />
         {(loading || error) && (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-card/80 text-center backdrop-blur-sm">
             {loading ? (
