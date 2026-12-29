@@ -14,12 +14,18 @@ import TripSwitch from "@/components/TripSwitch";
 import StopRow from "@/components/StopRow";
 import GyozaIcon from "@/components/GyozaIcon";
 import PlaceMap from "@/components/map/PlaceMap";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
 
 const MAP_APPS = [
-  { to: "/map-tokyo", label: "Tokyo", color: "#E4573D" },
   { to: "/map-osaka", label: "Osaka", color: "#8FB0EA" },
   { to: "/map-kyoto", label: "Kyoto", color: "#7DCEA0" },
+  { to: "/map-tokyo", label: "Tokyo", color: "#E4573D" },
 ];
 
 const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
@@ -190,21 +196,46 @@ export default function Home2027() {
               <h1 className="font-display text-[40px] leading-none text-foreground">{trip2027.name}</h1>
               <p className="mt-2 text-[13px] text-muted-foreground">{trip2027.range}</p>
             </div>
-            <span aria-hidden="true" />
-          </div>
-          <div className="mt-5 grid grid-cols-3 gap-3 px-6">
-            {MAP_APPS.map((app) => (
-              <Link key={app.to} to={app.to} className="group flex flex-col items-center gap-1.5">
-                <span
-                  className="relative flex h-[52px] w-[52px] items-center justify-center overflow-hidden rounded-[16px] shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition-transform duration-200 group-active:scale-90"
-                  style={{ backgroundColor: app.color }}
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button
+                  type="button"
+                  aria-label="Maps"
+                  className="group flex flex-col items-center gap-1.5"
                 >
-                  <span className="absolute inset-0 bg-gradient-to-b from-white/25 to-black/35" />
-                  <MapIcon className="relative h-6 w-6 text-white drop-shadow" strokeWidth={1.7} />
-                </span>
-                <span className="text-center text-[11px] font-medium leading-tight text-foreground/95">{app.label}</span>
-              </Link>
-            ))}
+                  <span
+                    className="relative flex h-[62px] w-[62px] items-center justify-center overflow-hidden rounded-[16px] shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition-transform duration-200 group-active:scale-90"
+                    style={{ backgroundColor: "#4C7FD1" }}
+                  >
+                    <span className="absolute inset-0 bg-gradient-to-b from-white/25 to-black/35" />
+                    <MapIcon className="relative h-7 w-7 text-white drop-shadow" strokeWidth={1.7} />
+                  </span>
+                  <span className="max-w-[72px] truncate text-center text-[11px] font-medium leading-tight text-foreground/95">
+                    Maps
+                  </span>
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent
+                align="end"
+                sideOffset={8}
+                className="min-w-[148px] rounded-[16px] border-white/10 bg-[#141821] p-1.5 shadow-[0_16px_40px_rgba(0,0,0,0.45)]"
+              >
+                {MAP_APPS.map((app) => (
+                  <DropdownMenuItem key={app.to} asChild className="cursor-pointer rounded-[12px] px-2 py-2 focus:bg-white/10">
+                    <Link to={app.to} className="flex items-center gap-2.5">
+                      <span
+                        className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-[10px]"
+                        style={{ backgroundColor: app.color }}
+                      >
+                        <span className="absolute inset-0 bg-gradient-to-b from-white/25 to-black/35" />
+                        <MapIcon className="relative h-4 w-4 text-white" strokeWidth={1.7} />
+                      </span>
+                      <span className="text-[13px] font-medium text-foreground">{app.label}</span>
+                    </Link>
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
           </div>
         </header>
 
