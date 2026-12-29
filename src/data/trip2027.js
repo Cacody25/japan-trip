@@ -1178,11 +1178,11 @@ export const days2027 = [
     date: "2027-02-13",
     city: "Tokyo",
     keyword: "Akasaka",
-    keyword2: "Hie",
+    keyword2: "Inari",
     chef: "Sakai",
     title: "Akasaka",
-    note: "Akasaka Station Exit 3B and Hie Shrine, then dinner at Sakai at La Rochelle.",
-    summary: "Akasaka Station Exit 3B is the Harry Potter stop, with the Cursed Child theater, the café, and Mahou Dokoro nearby. Hie Shrine is the red torii staircase before dinner. Dinner is Sakai at La Rochelle Sanno.",
+    note: "Akasaka Station Exit 3B, Toyokawa Inari Betsuin, and Hie Shrine, then dinner at Sakai at La Rochelle.",
+    summary: "Akasaka Station Exit 3B is the Harry Potter stop, with the Cursed Child theater, the café, and Mahou Dokoro nearby. Toyokawa Inari Betsuin in Motoakasaka is the lantern-lined fox temple, and Hie Shrine is the red torii staircase. Dinner is Sakai at La Rochelle Sanno.",
     stops: [
       {
         time: "Before dinner",
@@ -1195,6 +1195,13 @@ export const days2027 = [
           "Official Harry Potter Café — just outside the station",
           "Harry Potter Mahou Dokoro — official merchandise shop",
         ],
+      },
+      {
+        time: "Nearby",
+        title: "Toyokawa Inari Betsuin",
+        kind: "sight",
+        detail:
+          "Lantern-lined temple complex in Motoakasaka with hundreds of fox statues, a different feel from Hie Shrine. 1-4-7 Motoakasaka, Minato-ku. About 5 minutes from Akasaka-mitsuke Exit B (Ginza or Marunouchi) or Nagatacho Exit 7. Phone 03-3408-3414.",
       },
       {
         time: "Nearby",
