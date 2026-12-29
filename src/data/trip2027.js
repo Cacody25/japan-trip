@@ -7,7 +7,7 @@ export const trip2027 = {
 export const cityTone = {
   Tokyo: { wash: "rgba(228, 87, 61, 0.24)", ink: "#E4573D" },
   Osaka: { wash: "rgba(76, 127, 209, 0.3)", ink: "#8FB0EA" },
-  Kyoto: { wash: "rgba(196, 154, 74, 0.28)", ink: "#E4C27A" },
+  Kyoto: { wash: "rgba(72, 168, 112, 0.32)", ink: "#7DCEA0" },
 };
 
 // One keyword per day. Empty means the day is still open.
