@@ -43,10 +43,10 @@ export const kyotoPlaces = [
     name: "Heian-jingu",
     area: "Okazaki",
     kind: "shrine",
-    days: [FEB3],
+    days: [FEB3, FEB5],
     lat: 35.01667,
     lng: 135.78222,
-    note: "97 Okazaki Nishitennocho. From November through February the shrine closes at 17:00.",
+    note: "97 Okazaki Nishitennocho. Optional on Feb 3 if energy permits; better as a Friday morning detour before the Nozomi. From November through February the shrine closes at 17:00.",
   }),
   place({
     id: "kiyomizu-dera",
@@ -176,6 +176,6 @@ export const kyotoPlaces = [
     days: [FEB5],
     lat: 34.985444,
     lng: 135.757778,
-    note: "Nozomi from Kyoto Station to Tokyo. Breakfast and a short wander first. No breakfast shop is named.",
+    note: "Breakfast and a short wander, optional Heian-jingu, then the Nozomi from Kyoto Station to Tokyo. No breakfast shop is named.",
   }),
 ];
