@@ -206,6 +206,14 @@ export default function Home2027() {
                 decoding="async"
               />
             ) : null}
+            {day.image2 ? (
+              <img
+                src={`${import.meta.env.BASE_URL}${String(day.image2).replace(/^\//, "")}`}
+                alt={day.imageAlt2 || day.title || "Day map"}
+                className="mb-4 h-auto w-full rounded-[18px]"
+                decoding="async"
+              />
+            ) : null}
             <div className="flex items-center justify-between gap-3">
               <p className="text-[10px] uppercase tracking-[0.26em] text-gold">
                 {formatTripDate(day.date, { weekday: "long" })} · {formatTripDate(day.date, { month: "short", day: "numeric" })}

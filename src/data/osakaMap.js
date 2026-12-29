@@ -231,7 +231,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.66398,
     lng: 135.50349,
-    note: "Covered kitchenware arcade. Stop 1 on the Jan 30 Dotonbori walk.",
+    note: "Covered kitchenware arcade. Stop 2 on the Jan 30 Osaka walk.",
   }),
   place({
     id: "kuromon",
@@ -241,7 +241,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.6661,
     lng: 135.50703,
-    note: "Osaka's Kitchen. Eat at the stalls. Stop 2.",
+    note: "Osaka's Kitchen. Eat at the stalls. Stop 3.",
   }),
   place({
     id: "naruto-taiyaki",
@@ -251,7 +251,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.66729,
     lng: 135.50432,
-    note: "Sennichimae / Aiaibashi. Azuki, Naruto Kintoki, egg-yolk custard. Stop 3.",
+    note: "Sennichimae / Aiaibashi. Azuki, Naruto Kintoki, egg-yolk custard. Stop 4.",
   }),
   place({
     id: "sennichimae",
@@ -261,7 +261,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.66697,
     lng: 135.50612,
-    note: "Nipponbashi street between Den Den Town and Namba. Stop 4.",
+    note: "Nipponbashi street between Den Den Town and Namba. Stop 5.",
   }),
   place({
     id: "hozenji",
@@ -271,7 +271,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.66787,
     lng: 135.50261,
-    note: "Mizukake Fudo. Pour water, bow, no flash. Stop 5.",
+    note: "Mizukake Fudo. Pour water, bow, no flash. Stop 6.",
   }),
   place({
     id: "hozenji-yokocho",
@@ -281,7 +281,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.66796,
     lng: 135.50241,
-    note: "Stone alleys. Meoto Zenzai, kappo, yakitori. Stop 6.",
+    note: "Stone alleys. Meoto Zenzai, kappo, yakitori. Stop 7.",
   }),
   place({
     id: "ukiyo-koji",
@@ -291,7 +291,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.66865,
     lng: 135.50276,
-    note: "Lantern alley next to Dotonbori Imai. Issun-boshi shrine. Stop 7.",
+    note: "Lantern alley next to Dotonbori Imai. Issun-boshi shrine. Stop 8.",
   }),
   place({
     id: "dotonbori",
@@ -301,7 +301,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.66872,
     lng: 135.5013,
-    note: "Canal, Glico, Kani Doraku, Kuidaore Taro. Stop 8.",
+    note: "Canal, Glico, Kani Doraku, Kuidaore Taro. Stop 9.",
   }),
   place({
     id: "ebisu-bashi-suji",
@@ -311,7 +311,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.6704,
     lng: 135.5011,
-    note: "Otora Kamaboko and 551 Horai. Stop 9.",
+    note: "Otora Kamaboko and 551 Horai. Stop 10.",
   }),
   place({
     id: "ebisu-bridge",
@@ -321,7 +321,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.66905,
     lng: 135.5013,
-    note: "Best Glico view, from the eastern railing facing northwest after dark. Stop 10.",
+    note: "Best Glico view, from the eastern railing facing northwest after dark. Stop 11.",
   }),
   place({
     id: "tombori",
@@ -331,7 +331,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.6688,
     lng: 135.5036,
-    note: "Canal boardwalk. Best in the evening. Stop 11.",
+    note: "Canal boardwalk. Best in the evening. Stop 12.",
   }),
   place({
     id: "soemoncho",
@@ -341,7 +341,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.6702,
     lng: 135.5024,
-    note: "North of the canal. Skip street touts. Stop 12.",
+    note: "North of the canal. Skip street touts. Stop 13.",
   }),
   place({
     id: "shinsaibashi-suji",
@@ -351,7 +351,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.6707,
     lng: 135.50133,
-    note: "Daimaru, fashion, tea, lacquer. Passport for tax-free. Stop 13.",
+    note: "Daimaru, fashion, tea, lacquer. Passport for tax-free. Stop 14.",
   }),
   place({
     id: "midosuji",
@@ -361,7 +361,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.6738,
     lng: 135.5006,
-    note: "Boulevard, ginkgo trees, and sculptures. Stop 14.",
+    note: "Boulevard, ginkgo trees, and sculptures. Stop 15.",
   }),
   place({
     id: "amerikamura",
@@ -371,7 +371,7 @@ export const osakaPlaces = [
     days: [JAN30],
     lat: 34.6721,
     lng: 135.4979,
-    note: "Triangle Park, Peace on Earth mural, Big Step, Kogaryu takoyaki. Stop 15.",
+    note: "Triangle Park, Peace on Earth mural, Big Step, Kogaryu takoyaki. Stop 16.",
   }),
   place({
     id: "fuku",
@@ -508,10 +508,10 @@ export const osakaPlaces = [
     name: "Namba Yasaka Shrine",
     area: "Namba",
     kind: "shrine",
-    days: [JAN31],
+    days: [JAN30, JAN31],
     lat: 34.6629,
     lng: 135.4946,
-    note: "2-9-19 Motomachi. The giant lion-head stage. About 6 minutes from Namba.",
+    note: "2-9-19 Motomachi. The giant lion-head stage. About 6 minutes from Namba. Start of the Jan 30 Osaka walk, and on the Jan 31 shrine walk.",
   }),
   place({
     id: "imamiya",
