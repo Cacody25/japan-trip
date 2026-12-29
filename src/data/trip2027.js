@@ -52,9 +52,9 @@ export const days2027 = [
   {
     date: "2027-02-06",
     city: "Tokyo",
-    keyword: "Shibuya",
+    keyword: "Todoroki",
     title: "Meiji & Shibuya",
-    note: "Meiji Shrine, then the Shibuya walk.",
+    note: "Meiji Shrine, then the Shibuya walk. Todoroki Valley is the forest hop from this Shibuya day.",
     stops: [
       {
         time: "Morning",
@@ -109,6 +109,13 @@ export const days2027 = [
       },
       {
         time: "If you hop",
+        title: "Todoroki Valley",
+        kind: "nature",
+        detail:
+          "Todoroki Valley (等々力渓谷), 1-1-22 Todoroki, Setagaya-ku. Tokyo's only valley: about a kilometer of forest, the Yazawa River, small waterfalls, shrines, and a temple. Tokyu Oimachi Line to Todoroki Station, then a short walk and steps down into the ravine. About a 20-minute ride from central Tokyo. This Saturday is the Shibuya day, so the hop leaves from here. The Japan National Tourism Organization page does not list hours. https://www.japan.travel/en/spot/1658/",
+      },
+      {
+        time: "If you hop",
         title: "Shimokitazawa & Sangenjaya records",
         kind: "shop",
         detail:
@@ -154,11 +161,19 @@ export const days2027 = [
   {
     date: "2027-02-11",
     city: "Tokyo",
-    keyword: "Akiba",
+    keyword: "Korakuen",
+    keyword2: "Myojin",
     chef: "Michiba",
     title: "Akihabara",
-    note: "Akihabara through the afternoon. Dinner is Michiba at Hibiya Rokusantei.",
+    note: "Koishikawa Korakuen in the morning, Akihabara through the afternoon, then Kanda Myojin. Dinner is Michiba at Hibiya Rokusantei.",
     stops: [
+      {
+        time: "Morning",
+        title: "Koishikawa Korakuen",
+        kind: "sight",
+        detail:
+          "Edo-period garden next to Tokyo Dome, in Iidabashi. Built at the Tokyo residence of the Mito branch of the Tokugawa family. Paths around the ponds, with Tokyo Dome and the nearby buildings in the distance. East entrance is a 3-minute walk from Suidobashi Station on the JR Chuo Line. West entrance is a 5–10 minute walk from Iidabashi. Hours 9:00–17:00, entry until 16:30. Closed December 29 to January 1, so this Thursday is open. Admission ¥300. https://www.japan-guide.com/e/e3034_003.html",
+      },
       {
         time: "Afternoon",
         title: "Akihabara: otaku, TCG & watch hunt",
@@ -170,8 +185,15 @@ export const days2027 = [
           "Model cars — Chaser / Mark II JZX100 on the hobby floors at Yodobashi, Bic, and Radio Kaikan",
           "TCG shops — Hareruya 2, Magi Akihabara, Fukufuku, Taro, Card Secret, Valuable Card Tokyo, Trading Card Shop YK",
           "Watch shop — Mizutani Camera (Akihabara). VIN Time is in Ginza if you hop.",
-          "Culture & solo spot — Hanabusa Inari Shrine, Kanda Myojin (the big shrine 5 min north), Dashiya (solo dashi / ochazuke)",
+          "Culture & solo spot — Hanabusa Inari Shrine, Dashiya (solo dashi / ochazuke)",
         ],
+      },
+      {
+        time: "After Akihabara",
+        title: "Kanda Myojin",
+        kind: "sight",
+        detail:
+          "Kanda Shrine (Kanda Myojin), 16-2 Sotokanda 2-chome, Chiyoda-ku. Next to Akihabara and Ochanomizu. About 15 minutes on foot from Akihabara Station, about 10 minutes from Ochanomizu Station. The shrine page does not list hours. https://japan-shrine.info/en/kanda-shrine-kanda-myojin-tokyo/",
       },
       {
         time: "Before they sell out",
@@ -352,7 +374,8 @@ export const days2027 = [
         time: "12",
         title: "Yanaka Ginza",
         kind: "shop",
-        detail: "The shopping street at the end of the walk. Tiny shops, snacks, and the old neighborhood streets.",
+        detail:
+          "The shopping street at the end of this walk. Yanaka Ginza, 3-13-1 Yanaka, Taito City. A traditional shotengai of small independent shops. About 3 minutes on foot from Sendagi Station, Chiyoda Line, Dokan Exit. No fixed opening hours; they vary by shop. https://www.gotokyo.org/en/spot/170/index.html",
       },
       {
         time: "Then west",

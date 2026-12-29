@@ -60,9 +60,9 @@ function DayCell({ iso, day, selected, onSelect }) {
       type="button"
       onClick={() => onSelect(iso)}
       aria-pressed={isSelected}
-      aria-label={`${formatTripDate(iso, { weekday: "long", month: "long", day: "numeric" })}${tripDay.chef ? `, ${tripDay.chef}` : ""}${tripDay.keyword ? `, ${tripDay.keyword}` : ""}`}
+      aria-label={`${formatTripDate(iso, { weekday: "long", month: "long", day: "numeric" })}${tripDay.chef ? `, ${tripDay.chef}` : ""}${tripDay.keyword ? `, ${tripDay.keyword}` : ""}${tripDay.keyword2 ? `, ${tripDay.keyword2}` : ""}`}
       className={cn(
-        "flex min-h-[68px] flex-col items-start rounded-[12px] px-1 pb-1.5 pt-1.5 text-left transition-transform active:scale-95",
+        "flex min-h-[76px] flex-col items-start rounded-[12px] px-1 pb-1.5 pt-1.5 text-left transition-transform active:scale-95",
         isSelected ? "ring-1 ring-gold" : "ring-1 ring-transparent",
       )}
       style={{ backgroundColor: tone.wash }}
@@ -81,6 +81,14 @@ function DayCell({ iso, day, selected, onSelect }) {
         >
           {tripDay.keyword || "Open"}
         </span>
+        {tripDay.keyword2 ? (
+          <span
+            className="mt-0.5 line-clamp-1 text-[9px] font-medium uppercase leading-[1.15] tracking-[0.04em]"
+            style={{ color: tone.ink }}
+          >
+            {tripDay.keyword2}
+          </span>
+        ) : null}
       </span>
     </button>
   );
