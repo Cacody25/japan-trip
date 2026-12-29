@@ -7,10 +7,12 @@ export const trip2027 = {
 export const cityTone = {
   Tokyo: { wash: "rgba(228, 87, 61, 0.24)", ink: "#E4573D" },
   Osaka: { wash: "rgba(76, 127, 209, 0.3)", ink: "#8FB0EA" },
+  Kyoto: { wash: "rgba(196, 154, 74, 0.28)", ink: "#E4C27A" },
 };
 
 // One keyword per day. Empty means the day is still open.
-// Jan 27–28 Tokyo, Jan 29–Feb 5 Osaka, Feb 5–14 Tokyo. Feb 3 is the Kyoto day trip. Feb 5 is the train back. Feb 9 is the Mount Fuji day trip.
+// Jan 27–28 Tokyo, Jan 29–Feb 2 Osaka, Feb 3–4 Kyoto, Feb 5–14 Tokyo.
+// Feb 3–4 are the Kyoto stay. Feb 5 is the train from Kyoto back to Tokyo. Feb 9 is the Mount Fuji day trip.
 export const days2027 = [
   {
     date: "2027-01-27",
@@ -411,7 +413,7 @@ export const days2027 = [
         title: "Shinkansen to Shin-Osaka",
         kind: "train",
         detail:
-          "Leave Tokyo and ride to Shin-Osaka, then check in at Osaka Teikoku Hotel, 2-8-17 Nishishinsaibashi. Check-in is 15:00. The walk below starts from the hotel.",
+          "Leave Tokyo and ride to Shin-Osaka, then check in at Osaka Teikoku Hotel, 2-8-17 Nishishinsaibashi. Check-in is 15:00. The Osaka stay runs through the night of Feb 2. Checkout is the morning of Feb 3, for the train to Kyoto. The walk below starts from the hotel.",
       },
       {
         time: "After check-in",
@@ -718,19 +720,48 @@ export const days2027 = [
     date: "2027-01-31",
     city: "Osaka",
     keyword: "Nipponbashi",
+    keyword2: "Castle",
     title: "Den Den Town",
-    note: "Optional early start: Koshin-do Early Morning Fair at Shitenno-ji, 7:00–9:00. Then Otaroad card shops, the shrines around Namba, jazz toward Tanimachi, and dinner east at Imazato.",
-    summary: "Koshin-do Early Morning Fair is an optional start before the shops open. Then Otaroad card shops, the Namba and Nipponbashi shrines, and SUB Jazz Cafe toward Tanimachi. Dinner is Ittouya Oimazato.",
+    note: "Optional early start: Koshin-do Early Morning Fair at Shitenno-ji, 7:00–9:00. Osaka Castle is the morning, then Otaroad card shops, the shrines around Namba, jazz toward Tanimachi, and dinner east at Imazato.",
+    summary: "Koshin-do Early Morning Fair is an optional start. Osaka Castle is the morning: the park, the keep, and Nishinomaru Garden. Then Otaroad card shops, the Namba and Nipponbashi shrines, SUB Jazz Cafe, and dinner at Ittouya Oimazato.",
     stops: [
       {
         time: "Optional",
         title: "Koshin-do Early Morning Fair",
         kind: "shop",
         detail:
-          "Optional, not a required stop. Shitenno-ji Koshin-do, 2-15 Horikoshicho, Tennoji-ku, just south of the temple. Every Sunday 7:00–9:00, about 30 antique and pottery dealers. Just south of Nipponbashi and Den Den Town. Easy before the card shops open around 10:00–11:00. About 5 minutes from Shitennoji-mae Yuhigaoka on the Tanimachi Line.",
+          "Optional, not a required stop. Shitenno-ji Koshin-do, 2-15 Horikoshicho, Tennoji-ku, just south of the temple. Every Sunday 7:00–9:00, about 30 antique and pottery dealers. Just south of Nipponbashi and Den Den Town. About 5 minutes from Shitennoji-mae Yuhigaoka on the Tanimachi Line. If you go, ride north to Osaka Castle after 9:00.",
+      },
+      {
+        time: "Morning",
+        title: "Ride to Tanimachi 4-chome",
+        kind: "train",
+        detail:
+          "From the hotel in Nishishinsaibashi, or from Shitennoji-mae Yuhigaoka if you did the fair. Ride to Tanimachi 4-chome. The park entrance is about 18 minutes on foot from the station. Enter by Otemon Gate. The card shops come after the castle.",
       },
       {
         time: "Late morning",
+        title: "Osaka Castle Park",
+        kind: "sight",
+        detail:
+          "Osaka Castle, Chuo-ku. The park is open all day and free. Walk the moat and stone walls toward the keep.",
+      },
+      {
+        time: "Midday",
+        title: "Osaka Castle keep",
+        kind: "sight",
+        detail:
+          "The main tower. Open 9:00–18:00, last entry 17:30. Closed Dec 28–Jan 1, so this Sunday is open. Adult ticket ¥1,200, including the Toyotomi stone wall exhibit.",
+      },
+      {
+        time: "Before the shops",
+        title: "Nishinomaru Garden",
+        kind: "sight",
+        detail:
+          "Garden on the west side of the park, with the keep view across the lawn. February hours 9:00–16:30, last entry 16:00. Closed Mondays, so this Sunday is open. Adult ¥300. Then ride south to Namba for the card shops.",
+      },
+      {
+        time: "Afternoon",
         title: "Otaroad card shops",
         kind: "tcg",
         detail:
@@ -777,45 +808,86 @@ export const days2027 = [
   },
   {
     date: "2027-02-03",
-    city: "Osaka",
-    keyword: "Kyoto",
+    city: "Kyoto",
+    keyword: "Fushimi",
+    keyword2: "Kiyomizu",
     title: "Kyoto",
-    note: "Early train from Osaka. Fushimi Inari, the Kawaramachi shops, then Heian-jingu, Kiyomizu-dera, and Gion.",
-    summary: "Early train from Osaka to Fushimi Inari. Then the Kawaramachi shops, including Pokémon Center KYOTO and Nishiki Market. The afternoon is Heian-jingu, Kiyomizu-dera, and Gion, then the Keihan ride back to Osaka.",
+    note: "Wednesday. Train from Osaka, drop bags, then Fushimi Inari, Heian-jingu, Kiyomizu-dera, Higashiyama, and Gion.",
+    summary: "Train from Osaka to Kyoto, then drop bags and have lunch. Fushimi Inari is 12:30–14:00, then Heian-jingu and Kiyomizu-dera. Sannenzaka, Ninenzaka, Yasaka, and Gion close the day, with a night in Kyoto.",
     stops: [
       {
-        time: "06:15–07:30",
-        title: "Train to Fushimi Inari",
+        time: "Morning",
+        title: "Train from Osaka to Kyoto",
         kind: "train",
         detail:
-          "Leave Osaka Teikoku Hotel, 2-8-17 Nishishinsaibashi, Chuo-ku, and ride to Fushimi Inari. Arrive by 07:30.",
+          "Check out of Osaka Teikoku Hotel, 2-8-17 Nishishinsaibashi, Chuo-ku. The Osaka stay ends this morning. Take the train from Osaka to Kyoto. A departure clock time is not set in this plan.",
       },
       {
-        time: "07:30–09:30",
+        time: "Morning / midday",
+        title: "Drop bags and lunch",
+        kind: "rest",
+        detail:
+          "Drop bags at the Kyoto hotel or in coin lockers, then have lunch. No Kyoto hotel is named in this plan.",
+      },
+      {
+        time: "12:30–14:00",
         title: "Fushimi Inari Taisha",
         kind: "sight",
         detail:
-          "68 Fukakusa Yabunouchicho, Fushimi-ku. The grounds and the torii path are open 24 hours, and entry is free. JR Inari Station is beside the shrine. Keihan Fushimi-Inari is about 5 minutes east.",
+          "68 Fukakusa Yabunouchicho, Fushimi-ku. The grounds and the torii path are open 24 hours, and entry is free. JR Inari Station is beside the shrine. Keihan Fushimi-Inari is about 5 minutes east. If arrival is after 13:00, skip the upper climb and do Heian-jingu and Kiyomizu-dera first.",
       },
       {
-        time: "09:30–10:00",
-        title: "Train north to Shijo / Karasuma",
-        kind: "train",
-        detail: "Ride north from Fushimi Inari to Shijo and Karasuma for the 10:00 opening.",
+        time: "14:15–15:15",
+        title: "Heian-jingu Shrine",
+        kind: "sight",
+        detail:
+          "97 Okazaki Nishitennocho, Sakyo-ku. From November through the end of February the shrine closes at 17:00. The garden reception ends at 16:30. This stop is the shrine grounds.",
       },
+      {
+        time: "15:30–16:45",
+        title: "Kiyomizu-dera",
+        kind: "sight",
+        detail:
+          "1-294 Kiyomizu, Higashiyama-ku. Opens at 06:00 and closes at 18:00 outside the night-viewing dates. Adults ¥500 at the gate. The wooden stage looks over the city.",
+      },
+      {
+        time: "16:45–17:45",
+        title: "Sannenzaka, Ninenzaka, and Yasaka Shrine",
+        kind: "sight",
+        detail:
+          "Walk downhill from Kiyomizu-dera through Sannenzaka and Ninenzaka toward Yasaka Shrine, 625 Gionmachi Kitagawa, Higashiyama-ku, at the east end of Shijo. The shrine grounds are open 24 hours, and entry is free. The lanterns are lit at dusk.",
+      },
+      {
+        time: "18:00+",
+        title: "Gion dinner and evening walk",
+        kind: "food",
+        detail:
+          "Dinner and a walk in Gion. Stay in Kyoto tonight. No hotel is named in this plan.",
+      },
+    ],
+  },
+  {
+    date: "2027-02-04",
+    city: "Kyoto",
+    keyword: "Kinkaku",
+    keyword2: "Bamboo",
+    title: "Kawaramachi",
+    note: "Thursday. Kawaramachi TCG circuit, then taxi to Kinkaku-ji and Arashiyama Bamboo Grove. Stay in Kyoto.",
+    summary: "Kawaramachi starts with Pokémon Center KYOTO and Nishiki Market, then the card shops. Taxi north to Kinkaku-ji, then taxi west to Arashiyama Bamboo Grove. Stay in Kyoto tonight.",
+    stops: [
       {
         time: "10:00–10:45",
         title: "Pokémon Center KYOTO",
         kind: "shop",
         detail:
-          "Kyoto Economy Center SUINA Muromachi 2F, 78 Higashi-iru Hakoyahokomachi, Muromachi, Shijo-dori. Hankyu Karasuma Exit 26 connects to the building. Subway Shijo Station is the other way in. Opens 10:00. The plan treats Friday as closed, and this Wednesday is an open day.",
+          "Kyoto Economy Center SUINA Muromachi 2F, 78 Higashi-iru Hakoyahokomachi, Muromachi, Shijo-dori. Hankyu Karasuma Exit 26 connects to the building. Subway Shijo Station is the other way in. Official hours Monday–Sunday 10:00–20:00. This Thursday is an open day. https://shop.pokemon.co.jp/en/shop/pokemoncenter-kyoto/",
       },
       {
         time: "11:00–12:00",
         title: "Nishiki Market",
         kind: "food",
         detail:
-          "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Lunch and grazing. Each shop sets its own hours, and many close on Wednesday, so eat at the shops that are open. The market asks visitors not to walk and eat.",
+          "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Lunch and grazing. The market has no closing day as a whole; each shop sets its own hours. The official FAQ notes that many shops close on Wednesday. This day is Thursday. The market asks visitors not to walk and eat. https://www.kyoto-nishiki.or.jp/en/contact/",
       },
       {
         time: "12:00–12:40",
@@ -838,95 +910,44 @@ export const days2027 = [
         detail: "Stay around Kawaramachi until magi opens at 14:00.",
       },
       {
-        time: "14:00–14:30",
+        time: "14:00–14:15",
         title: "magi Kawaramachi 5F",
         kind: "tcg",
         detail:
-          "Kawaramachi New Tokyo Building 5F, 391 Yoneya-cho, Kawaramachi-dori, Shijo-agaru. About 1 minute from Hankyu Kyoto-Kawaramachi. Daily 14:00–19:30. Pokémon, Yu-Gi-Oh!, and One Piece. No duel space.",
+          "Kawaramachi New Tokyo Building 5F, 391 Yoneya-cho, Kawaramachi-dori, Shijo-agaru. About 1 minute from Hankyu Kyoto-Kawaramachi. Daily 14:00–19:30. Pokémon, Yu-Gi-Oh!, and One Piece. No duel space. If magi runs late, Kinkaku-ji is the first stop to drop.",
       },
       {
-        time: "14:30–14:50",
-        title: "Taxi or transit to Okazaki",
+        time: "14:15–14:45",
+        title: "Taxi north to Kinkaku-ji",
         kind: "train",
-        detail: "Head northeast to Okazaki for Heian-jingu.",
+        detail: "Take a taxi north from Kawaramachi to Kinkaku-ji.",
       },
       {
-        time: "14:50–15:40",
-        title: "Heian-jingu Shrine",
+        time: "14:45–15:45",
+        title: "Kinkaku-ji",
         kind: "sight",
         detail:
-          "97 Okazaki Nishitennocho, Sakyo-ku. From November through the end of February the shrine closes at 17:00. The garden reception ends at 16:30. This stop is the shrine grounds.",
+          "Rokuon-ji, 1 Kinkakuji-cho, Kita-ku. Hours 9:00–17:00, open all year. Hours may change for special exhibitions. General admission ¥500. City buses stop at Kinkakuji-michi. If magi runs late, drop this stop first. https://www.shokoku-ji.jp/en/kinkakuji/access/",
       },
       {
-        time: "15:40–16:05",
-        title: "Taxi or transit to Higashiyama",
+        time: "15:45",
+        title: "Taxi west to Arashiyama Bamboo Grove",
         kind: "train",
-        detail: "Head south to Higashiyama for Kiyomizu-dera.",
+        detail: "Take a taxi west from Kinkaku-ji to Arashiyama Bamboo Grove. If Kinkaku-ji was dropped, leave from Kawaramachi instead.",
       },
       {
-        time: "16:05–17:15",
-        title: "Kiyomizu-dera",
-        kind: "sight",
+        time: "Until 17:15",
+        title: "Arashiyama Bamboo Grove",
+        kind: "nature",
         detail:
-          "1-294 Kiyomizu, Higashiyama-ku. Opens at 06:00 and closes at 18:00 outside the night-viewing dates. Adults ¥500 at the gate. The wooden stage looks over the city.",
+          "竹林の小径, Sagatenryuji Susukinobabacho, Ukyo-ku. The path runs about 400 meters from Nonomiya Shrine past the north gate of Tenryu-ji toward Okochi Sanso. JR Saga-Arashiyama is about a 13-minute walk, Randen Arashiyama about 10 minutes, and Hankyu Arashiyama about 21 minutes. The Kyoto City tourism page does not list hours. https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=2683",
       },
       {
-        time: "17:15–17:40",
-        title: "Higashiyama lanes",
-        kind: "sight",
-        detail: "Walk downhill from Kiyomizu-dera through Sannenzaka and Ninenzaka toward Yasaka.",
-      },
-      {
-        time: "17:40–18:10",
-        title: "Yasaka Shrine",
-        kind: "sight",
+        time: "Evening",
+        title: "Night in Kyoto",
+        kind: "rest",
         detail:
-          "625 Gionmachi Kitagawa, Higashiyama-ku, at the east end of Shijo. The grounds are open 24 hours, and entry is free. The lanterns are lit at dusk.",
-      },
-      {
-        time: "18:15–20:30",
-        title: "Gion, then Keihan back to Osaka",
-        kind: "food",
-        detail:
-          "Dinner and a walk in Gion. Then take the Keihan Line from Gion-Shijo back toward Osaka, and return to the hotel in Nishishinsaibashi.",
-      },
-    ],
-  },
-  {
-    date: "2027-02-04",
-    city: "Osaka",
-    keyword: "Castle",
-    title: "Osaka Castle",
-    note: "Osaka Castle is the plan: the park, the keep, and Nishinomaru Garden.",
-    summary: "Ride to Tanimachi 4-chome, then walk into Osaka Castle Park. The keep is the midday stop. Nishinomaru Garden is the afternoon.",
-    stops: [
-      {
-        time: "Morning",
-        title: "Ride to Tanimachi 4-chome",
-        kind: "train",
-        detail:
-          "From the hotel in Nishishinsaibashi, ride to Tanimachi 4-chome. The park entrance is about 18 minutes on foot from the station. Enter by Otemon Gate.",
-      },
-      {
-        time: "Late morning",
-        title: "Osaka Castle Park",
-        kind: "sight",
-        detail:
-          "Osaka Castle, Chuo-ku. The park is open all day and free. Walk the moat and stone walls toward the keep.",
-      },
-      {
-        time: "Midday",
-        title: "Osaka Castle keep",
-        kind: "sight",
-        detail:
-          "The main tower. Open 9:00–18:00, last entry 17:30. Closed Dec 28–Jan 1, so this Thursday is open. Adult ticket ¥1,200, including the Toyotomi stone wall exhibit.",
-      },
-      {
-        time: "Afternoon",
-        title: "Nishinomaru Garden",
-        kind: "sight",
-        detail:
-          "Garden on the west side of the park, with the keep view across the lawn. February hours 9:00–16:30, last entry 16:00. Closed Mondays, so Thursday works. Adult ¥300.",
+          "Stay in Kyoto. No hotel is named in this plan. Tomorrow's train to Tokyo leaves from Kyoto Station.",
       },
     ],
   },
@@ -935,9 +956,23 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Tokyo",
     title: "Back to Tokyo",
-    note: "Last Osaka morning, then the train back to Tokyo. Tokyo stay starts today.",
-    summary: "Last Osaka morning, then the train back to Tokyo. The Tokyo stay starts today.",
-    stops: [],
+    note: "Friday. Breakfast and a wander in Kyoto, then the Nozomi from Kyoto Station to Tokyo. Tokyo stay starts today.",
+    summary: "Breakfast and a wander in Kyoto. Then the Nozomi from Kyoto Station to Tokyo, about 2 hours 15 minutes. The Tokyo stay starts today.",
+    stops: [
+      {
+        time: "Morning",
+        title: "Breakfast and a wander",
+        kind: "food",
+        detail: "Breakfast in Kyoto, then a short wander before the train. No breakfast shop is named in this plan.",
+      },
+      {
+        time: "Day",
+        title: "Nozomi from Kyoto Station",
+        kind: "train",
+        detail:
+          "Leave Kyoto Station for Tokyo on the Nozomi. JR Central describes the Tokyo–Kyoto Shinkansen as about 130 minutes, and a JR Central travel note gives about 2 hours 15 minutes on the Nozomi. A departure clock time is not set in this plan. The Tokyo stay starts on arrival. https://global.jr-central.co.jp/en/onlinebooking/contents/kyoto/",
+      },
+    ],
   },
   {
     date: "2027-02-09",
@@ -1264,7 +1299,8 @@ export const daysByDate = Object.fromEntries(days2027.map((day) => [day.date, da
 
 export const legs = [
   { city: "Tokyo", start: "2027-01-27", end: "2027-01-28" },
-  { city: "Osaka", start: "2027-01-29", end: "2027-02-05" },
+  { city: "Osaka", start: "2027-01-29", end: "2027-02-03" },
+  { city: "Kyoto", start: "2027-02-03", end: "2027-02-05" },
   { city: "Tokyo", start: "2027-02-05", end: "2027-02-14" },
 ];
 

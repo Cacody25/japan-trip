@@ -6,9 +6,6 @@ const JAN30 = "2027-01-30";
 const JAN31 = "2027-01-31";
 const FEB1 = "2027-02-01";
 const FEB2 = "2027-02-02";
-const FEB3 = "2027-02-03";
-const FEB4 = "2027-02-04";
-const FEB5 = "2027-02-05";
 
 const whenFor = {
   [JAN29]: "Jan 29",
@@ -16,9 +13,6 @@ const whenFor = {
   [JAN31]: "Jan 31",
   [FEB1]: "Feb 1",
   [FEB2]: "Feb 2",
-  [FEB3]: "Feb 3",
-  [FEB4]: "Feb 4",
-  [FEB5]: "Feb 5",
 };
 
 function place(entry) {
@@ -37,9 +31,6 @@ export const osakaDayOptions = [
   { value: JAN31, label: "Jan 31" },
   { value: FEB1, label: "Feb 1" },
   { value: FEB2, label: "Feb 2" },
-  { value: FEB3, label: "Feb 3" },
-  { value: FEB4, label: "Feb 4" },
-  { value: FEB5, label: "Feb 5" },
 ];
 
 export const osakaPlaces = [
@@ -208,10 +199,10 @@ export const osakaPlaces = [
     name: "Osaka Castle",
     area: "Osaka Castle",
     kind: "sight",
-    days: [FEB4],
+    days: [JAN31],
     lat: 34.6873,
     lng: 135.5262,
-    note: "Park and keep. About 18 minutes on foot from Tanimachi 4-chome. Keep 9:00–18:00. Nishinomaru Garden 9:00–16:30 in February.",
+    note: "Sunday morning, before Den Den Town. About 18 minutes on foot from Tanimachi 4-chome. Keep 9:00–18:00. Nishinomaru Garden 9:00–16:30 in February, closed Mondays.",
   }),
   place({
     id: "usj",
