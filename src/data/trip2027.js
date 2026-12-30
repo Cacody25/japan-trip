@@ -20,7 +20,7 @@ export const days2027 = [
     keyword: "Fly",
     title: "Fly out",
     note: "Fly out Wednesday. You land Thursday night.",
-    summary: "Fly out Wednesday. You land Thursday night.",
+    summary: "The goal is flying out Wednesday and landing Thursday night. There are no bonus stops on this travel day. Look for the Shinjuku landing plan the next night.\nFOOD: No planned food stop. This is the fly-out day.",
     stops: [],
   },
   {
@@ -29,7 +29,7 @@ export const days2027 = [
     keyword: "Shinjuku",
     title: "Shinjuku",
     note: "Landing night. Sushiro, then the shrine walk.",
-    summary: "Landing night in Shinjuku. Dinner is Sushiro Shinjuku Higashiguchi, then the Hanazono Shrine walk.",
+    summary: "The goal is a small landing night in Shinjuku. Dinner at Sushiro Shinjuku Higashiguchi is the bonus, then the Hanazono Shrine walk. Look for the vermilion gate behind Golden Gai, and keep shopping off this night.\nFOOD: Dinner is Sushiro Shinjuku Higashiguchi.",
     stops: [
       {
         time: "Night",
@@ -59,7 +59,7 @@ export const days2027 = [
     keyword: "Todoroki",
     title: "Meiji & Shibuya",
     note: "Meiji Shrine, then the Shibuya walk. Todoroki Valley is the forest hop from this Shibuya day.",
-    summary: "Meiji Shrine and Yoyogi Park, then Harajuku, Cat Street, and the Omotesando walk toward Shibuya. The afternoon is the Shibuya highlights and the record walk. Todoroki Valley is the forest hop from this Shibuya day.",
+    summary: "The goal is Meiji Shrine, Yoyogi Park, Harajuku, and the Shibuya walk. Bonus stops are Todoroki Valley, the record walk, and the optional Shimokitazawa hop. Look for Tower Records vinyl, the scramble, and Saturday-only Discland Jaro.\nFOOD: Harajuku street food — Le Shiner, Totti Candy Factory, Marion Crêpes. If hungry, TsuruTonTan or Hirokatsu. No dinner restaurant is named.",
     stops: [
       {
         time: "Morning",
@@ -171,7 +171,7 @@ export const days2027 = [
     chef: "Michiba",
     title: "Akihabara",
     note: "Koishikawa Korakuen in the morning, Akihabara through the afternoon, then Kanda Myojin. Dinner is Michiba at Hibiya Rokusantei.",
-    summary: "Koishikawa Korakuen in the morning, then Akihabara through the afternoon. Kanda Myojin comes after Akihabara. Dinner is Michiba at Hibiya Rokusantei.",
+    summary: "The goal is Koishikawa Korakuen in the morning, then Akihabara. Mandarake Complex is already on the afternoon hunt, with Kanda Myojin after. Look for vintage mecha figures, art books, and soundtrack CDs on the upper floors, then dinner with Michiba at Hibiya Rokusantei.\nFOOD: Sasamaki Kenuki Sushi if they have not sold out, Dashiya if nearby, dinner at Hibiya Rokusantei.",
     stops: [
       {
         time: "Morning",
@@ -236,7 +236,7 @@ export const days2027 = [
     keyword: "Odaiba",
     title: "Toyosu / Tsukiji & Odaiba",
     note: "Market breakfast by the bay, then a waterfront day. Toyosu Market is closed this Sunday.",
-    summary: "Toyosu Market is closed this Sunday, so breakfast starts at Tsukiji Outer Market. The daytime plan stays on the bay, from Toyosu to Odaiba. Tokyo Tower is the evening stop.",
+    summary: "The goal is a bay day from Tsukiji to Odaiba, because Toyosu Market is closed this Sunday. Bonus stops are teamLab Planets, the Unicorn Gundam, and Tokyo Tower at night. Look for open Tsukiji counters, and skip Nomura and New Myondon because they close Sunday.\nFOOD: Tsukiji Outer Market breakfast. Nomura and New Myondon are closed this Sunday, so no dinner restaurant is planned.",
     stops: [
       {
         time: "9:00 AM",
@@ -302,7 +302,7 @@ export const days2027 = [
     chef: "Chen",
     title: "Tokyo on foot",
     note: "Cody's 12-stop walk, about 7.6 km, from Kaminarimon to Yanaka Ginza. Dinner is Chen at Shisen Hanten.",
-    summary: "Cody's walk starts at Kaminarimon and runs through Asakusa, Ueno, and Yanaka. Yanaka Ginza is the end of the walk. Dinner is Chen at Shisen Hanten.",
+    summary: "The goal is Cody's walk from Kaminarimon to Yanaka Ginza. The bonus is the numbered stops through Asakusa, Ueno, and Yanaka. Look for Nakamise, Senso-ji, and dinner with Chen at Shisen Hanten.\nFOOD: Nakamise and Ameyoko snacks on the walk, dinner at Akasaka Shisen Hanten.",
     image: "tokyo-on-foot.jpg",
     imageAlt: "Illustrated Tokyo on foot map of the 12 stops from Kaminarimon Gate to Yanaka Ginza",
     stops: [
@@ -406,7 +406,7 @@ export const days2027 = [
     keyword: "Train",
     title: "Train to Osaka",
     note: "Travel day. After check-in, the short card walk from the hotel. These shops close around 20:00.",
-    summary: "Shinkansen to Shin-Osaka, then check in at the hotel. After check-in, the short card walk starts at Pokémon Center OSAKA DX. The shops on that walk close around 20:00.",
+    summary: "The goal is the Shinkansen to Osaka and hotel check-in. After check-in, the bonus is the short card walk from Pokémon Center OSAKA DX through NastyDog, Toreca no Mori, and MAGIC PLANET. Look for shops that close around 20:00.\nFOOD: No planned food stop. Check in, then the card walk.",
     stops: [
       {
         time: "Day",
@@ -451,7 +451,7 @@ export const days2027 = [
     keyword: "Pokemon",
     title: "Pokémon Centers",
     note: "Umeda in the morning, including the One Piece Mugiwara Store and the RX-78F00/E Gundam Head on LUCUA South, then Shinsaibashi in the afternoon, jazz in that neighborhood after.",
-    summary: "Umeda in the morning, with Pokémon Center OSAKA, the One Piece Mugiwara Store, and the RX-78F00/E Gundam Head in the same building. The afternoon is Pokémon Center OSAKA DX and the Shinsaibashi shrines. Jazz in that neighborhood comes after.",
+    summary: "The goal is the Pokémon Centers: OSAKA in Umeda, then OSAKA DX in Shinsaibashi. Bonus stops are the Mugiwara Store, the Gundam Head, Ohatsu Tenjin, and the Shinsaibashi shrines. Look for jazz at bird, Milk, and Bar JAZZ after.\nFOOD: Evening jazz at bird, Milk Bar, and Bar JAZZ. No dinner restaurant is named.",
     stops: [
       {
         time: "Late morning",
@@ -519,7 +519,7 @@ export const days2027 = [
     keyword: "USJ",
     title: "Universal Studios",
     note: "Park day. Harry Potter first, then the coasters and Super Nintendo World.",
-    summary: "Universal Studios Japan is the park day. Harry Potter comes first, including the Forbidden Journey, Hogsmeade, and Hogwarts Castle. Then the coasters, Super Nintendo World, and the shows.",
+    summary: "The goal is Universal Studios Japan, starting with Super Nintendo World at rope drop. Bonus stops are The Flying Dinosaur, Harry Potter and the Forbidden Journey, the other coasters, and the shows. Look for Mine-Cart Madness and Mario Kart first, then Forbidden Journey in the midday rush.\nFOOD: Early lunch at Kinopio's Café or Three Broomsticks, then park snacks.",
     mapImage: "usj-park-map.jpg",
     mapImageAlt: "Universal Studios Japan park map",
     stops: [
@@ -653,7 +653,7 @@ export const days2027 = [
     keyword: "Dotonbori",
     title: "Osaka on foot",
     note: "Merged Minami walk from the 8-spot graphic and the 15-spot list. Optional early start: Hinomaru Market at Osaka Gokoku Shrine, 7:00–15:00, then back to Namba. Start at Namba Yasaka Shrine, finish in American Village, then ride north for Fuku no Ne.",
-    summary: "Hinomaru Market is an optional early subway detour. The walk starts at Namba Yasaka Shrine, passes Kuromon and Dotonbori, and finishes in American Village. Dinner is Fuku no Ne in Kitashinchi, with Kafka after.",
+    summary: "The goal is the Osaka on foot walk from Namba Yasaka Shrine to American Village. Hinomaru Market is the optional early bonus, and dinner is Fuku no Ne with Kafka after. Look for Kuromon, Dotonbori, and the Glico sign from Ebisu Bridge.\nFOOD: Kuromon Market, Naruto Taiyaki, Hozenji Yokocho, then dinner at Fuku no Ne Kitashinchi and Kafka after.",
     image: "dotonbori-route.jpg",
     imageAlt: "Dotonbori walking route photos and numbered map of the 15 stops",
     image2: "osaka-on-foot.png",
@@ -800,7 +800,7 @@ export const days2027 = [
     keyword2: "Castle",
     title: "Den Den Town",
     note: "Optional early start: Koshin-do Early Morning Fair at Shitenno-ji, 7:00–9:00. Osaka Castle is the morning, then Otaroad card shops, the shrines around Namba, jazz toward Tanimachi, and dinner east at Imazato.",
-    summary: "Koshin-do Early Morning Fair is an optional start. Osaka Castle is the morning: the park, the keep, and Nishinomaru Garden. Then Otaroad card shops, the Namba and Nipponbashi shrines, SUB Jazz Cafe, and dinner at Ittouya Oimazato.",
+    summary: "The goal is Osaka Castle in the morning, then Den Den Town. Bonus stops are Koshin-do Early Morning Fair, SURUGA-YA Osaka Nipponbashi, Mandarake Grand Chaos, the Namba shrines, and SUB Jazz Cafe. Look for older Sunrise titles, figures, and Yoko Kanno / Seatbelts CDs, then dinner at Ittouya Oimazato.\nFOOD: SUB Jazz Cafe, then dinner at Ittouya Oimazato.",
     stops: [
       {
         time: "Optional",
@@ -856,6 +856,20 @@ export const days2027 = [
         ],
       },
       {
+        time: "After the cards",
+        title: "SURUGA-YA Osaka Nipponbashi Main Building",
+        kind: "shop",
+        detail:
+          "Cowboy Bebop merch hunt. 4-11-3 Nipponbashi, Naniwa-ku, in Den Den Town. Multi-floor secondhand anime: pre-owned figures, clear files, and Yoko Kanno / Seatbelts CDs. Daily 10:00–21:00, so this Sunday afternoon works. About 7 minutes from Nankai Namba. 06-6641-2500.",
+      },
+      {
+        time: "Same stretch",
+        title: "Mandarake Grand Chaos",
+        kind: "shop",
+        detail:
+          "Cowboy Bebop merch hunt. 4-12-6 Nipponbashi, Naniwa-ku, in Den Den Town. Best Kansai stop for older Sunrise titles, figures, manga and art books, and out-of-print goods. Daily 12:00–20:00, buy-back until 19:30. About 6 minutes from Ebisucho Station. 06-6636-7077.",
+      },
+      {
         time: "Between shops",
         title: "Namba and Nipponbashi shrines",
         kind: "sight",
@@ -890,7 +904,7 @@ export const days2027 = [
     keyword2: "Kiyomizu",
     title: "Kyoto",
     note: "Wednesday. South-to-east spine: train from Osaka, drop bags and lunch, then Fushimi Inari, Higashiyama, and Gion. Heian-jingu is optional.",
-    summary: "Train from Osaka to Kyoto, then drop bags and lunch. Fushimi Inari is 12:30–14:00, then a transit buffer to Kiyomizu-dera and the Sannenzaka walk to Yasaka before dusk. Gion dinner closes the day, with Heian-jingu optional if energy permits.",
+    summary: "The goal is the Kyoto south-to-east spine: Fushimi Inari, then Kiyomizu-dera and the walk to Yasaka. Bonus is Heian-jingu if energy permits, plus Gion dinner. Look for the torii path, the wooden stage, and finishing the Yasaka walk before dusk.\nFOOD: Lunch after dropping bags, then Gion dinner. No restaurant is named.",
     stops: [
       {
         time: "Morning",
@@ -957,7 +971,7 @@ export const days2027 = [
     keyword2: "Bamboo",
     title: "Kawaramachi",
     note: "Thursday. Kawaramachi TCG circuit, then taxi to Kinkaku-ji and Arashiyama Bamboo Grove. Stay in Kyoto.",
-    summary: "Kawaramachi starts with Pokémon Center KYOTO and Nishiki Market, then the card shops. Taxi north to Kinkaku-ji with a 45-minute traffic buffer, then taxi west to Arashiyama Bamboo Grove for fading light. Stay in Kyoto tonight.",
+    summary: "The goal is the Kawaramachi circuit, then Kinkaku-ji and Arashiyama Bamboo Grove. Bonus is SURUGA-YA Kyoto Teramachi after Nishiki, plus the card shops. Look for pre-owned figures, books, and retro goods, then fading light on the bamboo path.\nFOOD: Nishiki Market for lunch and grazing. No dinner restaurant is named.",
     stops: [
       {
         time: "10:00–10:45",
@@ -972,6 +986,13 @@ export const days2027 = [
         kind: "food",
         detail:
           "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Lunch and grazing. The market has no closing day as a whole; each shop sets its own hours. The official FAQ notes that many shops close on Wednesday. This day is Thursday. The market asks visitors not to walk and eat. https://www.kyoto-nishiki.or.jp/en/contact/",
+      },
+      {
+        time: "After Nishiki",
+        title: "SURUGA-YA Kyoto Teramachi Store",
+        kind: "shop",
+        detail:
+          "Cowboy Bebop merch hunt. Teramachi Shopping Arcade, 534-2 Ebisunocho, Shimogyo-ku. Pre-owned figures, books, and retro goods. This Thursday is a weekday, so hours are 12:00–22:00. About 3 minutes from Hankyu Kawaramachi. Nishiki ends between Takakura and Teramachi, so this is the next arcade over. 075-361-5553.",
       },
       {
         time: "12:00–12:40",
@@ -1042,7 +1063,7 @@ export const days2027 = [
     keyword: "Tokyo",
     title: "Back to Tokyo",
     note: "Friday. Breakfast and a wander in Kyoto, optional Heian-jingu, then the Nozomi from Kyoto Station to Tokyo. Tokyo stay starts today.",
-    summary: "Breakfast and a wander in Kyoto, with an optional Heian-jingu detour before the train. Then the Nozomi from Kyoto Station to Tokyo, about 2 hours 15 minutes. The Tokyo stay starts today.",
+    summary: "The goal is the Nozomi from Kyoto Station back to Tokyo. Bonus is breakfast, a short wander, and optional Heian-jingu. Look for a departure that leaves about 2 hours 15 minutes for the ride, then the Tokyo stay starts.\nFOOD: Breakfast in Kyoto. No shop is named, and no dinner is planned.",
     stops: [
       {
         time: "Morning",
@@ -1072,7 +1093,7 @@ export const days2027 = [
     keyword: "Fuji",
     title: "Mount Fuji",
     note: "Winter day trip from Shinjuku. Chureito Pagoda, the Fujiyoshida streets, then Kawaguchiko, Tenku no Torii, Oishi Park, and the Lawson.",
-    summary: "Limited express from Shinjuku, then Chureito Pagoda and the Fujiyoshida streets. Kawaguchiko Station is lunch, then Tenku no Torii, Oishi Park, and Lawson Kawaguchiko Ekimae. The Fuji Excursion returns to Shinjuku.",
+    summary: "The goal is the Mount Fuji day trip from Shinjuku. Bonus stops are Gekkouji 7-Eleven, Honcho Street, Kanadorii Torii, Tenku no Torii, Oishi Park, and the Lawson. Look for the pagoda view in the morning and the Fuji shot from the Lawson pavement.\nFOOD: Lunch at Kawaguchiko Station, optional Gekkouji 7-Eleven, and Lawson Kawaguchiko Ekimae. No dinner restaurant is named.",
     stops: [
       {
         time: "07:30–09:13",
@@ -1153,7 +1174,7 @@ export const days2027 = [
     chef: "Kobe",
     title: "Setagaya walk",
     note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici. Hours are not posted, so confirm before you go.",
-    summary: "The Setagaya walk starts at Gotokuji Station and Gōtoku-ji, then Shiro-Hige's cream puffs and Shimokitazawa. Sky Carrot and Sangenjaya Sankaku Chitai come in the late afternoon. Dinner is Cantina degli Amici.",
+    summary: "The goal is the Setagaya walk from Gotokuji through Shimokitazawa. Bonus stops are Sky Carrot and Sangenjaya Sankaku Chitai. Look for Totoro cream puffs, Disk Union, and dinner at Cantina degli Amici.\nFOOD: Shiro-Hige's cream puffs, lunch at Rojiura Curry SAMURAI, dinner at Cantina degli Amici.",
     stops: [
       {
         time: "9:00 AM",
@@ -1219,7 +1240,7 @@ export const days2027 = [
     keyword: "Yokohama",
     title: "Yokohama",
     note: "Pokémon Center Yokohama first, then Surugaya Yokohama. MINT is on the same 7th floor. magi, Card Box, and Full Comp are across the station on the West Exit side, then Minato Mirai and the waterfront. Toreca Top is closed this Monday.",
-    summary: "Pokémon Center Yokohama is first, then Surugaya Yokohama. MINT, magi, Card Box, and Full Comp come after that, then the Minato Mirai waterfront walk.",
+    summary: "The goal is Pokémon Center Yokohama, then Surugaya Yokohama. Bonus stops are MINT, magi, Card Box, Full Comp, and the Minato Mirai waterfront. Look for Surugaya one floor below the Center, and skip Toreca Top because it is closed Monday.\nFOOD: Yokohama Chinatown is on the waterfront list. No dinner restaurant is named.",
     stops: [
       {
         time: "First",
@@ -1445,7 +1466,7 @@ export const days2027 = [
     chef: "Sakai",
     title: "Akasaka",
     note: "Walk from Nogi Shrine and Akasaka Ōji Inari to Hikawa, Harry Potter Exit 3B, Toyokawa Inari, and Hie Shrine, then dinner at Sakai at La Rochelle.",
-    summary: "The walk starts at Nogi Shrine and Akasaka Ōji Inari, then Akasaka Hikawa Shrine and Harry Potter Exit 3B. Toyokawa Inari Betsuin and Hie Shrine come after that. Dinner is Sakai at La Rochelle Sanno.",
+    summary: "The goal is the Akasaka walk from Nogi Shrine to Hie Shrine. Bonus is Harry Potter Exit 3B, the café, and Mahou Dokoro. Look for the red torii at Hie, then dinner with Sakai at La Rochelle Sanno.\nFOOD: Harry Potter Café if you stop, dinner at La Rochelle Sanno.",
     stops: [
       {
         time: "1",
@@ -1509,7 +1530,7 @@ export const days2027 = [
     keyword: "Home",
     title: "Fly home",
     note: "Fly home.",
-    summary: "Fly home.",
+    summary: "The goal is flying home. There are no bonus stops on this last day. Look for the airport transfer and keep the morning clear.\nFOOD: No planned food stop. Fly home.",
     stops: [],
   },
 ];
