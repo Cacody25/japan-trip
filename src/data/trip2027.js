@@ -520,6 +520,8 @@ export const days2027 = [
     title: "Universal Studios",
     note: "Park day. Harry Potter first, then the coasters and Super Nintendo World.",
     summary: "Universal Studios Japan is the park day. Harry Potter comes first, including the Forbidden Journey, Hogsmeade, and Hogwarts Castle. Then the coasters, Super Nintendo World, and the shows.",
+    mapImage: "usj-park-map.jpg",
+    mapImageAlt: "Universal Studios Japan park map",
     stops: [
       {
         time: "Plan",
