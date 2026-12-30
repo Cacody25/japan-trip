@@ -1232,6 +1232,112 @@ export const days2027 = [
           "The other direction from the card walk, up the hill by Sakuragicho. JR Negishi Line one stop from Yokohama to Sakuragicho, then about 10 minutes on foot. 64 Miyazakicho. Grounds 6:00–20:00. This is Yokohama's main shrine.",
       },
     ],
+    listImage: "yokohama-day-map.jpg",
+    listImageAlt: "Numbered map of 12 Yokohama stops from Minato Mirai to Yamate",
+    listStops: [
+      {
+        time: "List",
+        title: "Waterfront & Landmarks",
+        kind: "note",
+      },
+      {
+        time: "1",
+        title: "Minato Mirai 21",
+        kind: "sight",
+        detail:
+          "Harborfront district; Air Cabin ropeway, Kishamichi Promenade, Queen's Square, Pokemon Center, Art Museum, Manyo Club baths.",
+      },
+      {
+        time: "2",
+        title: "Yokohama Landmark Tower",
+        kind: "sight",
+        detail:
+          "296.3m tower; Landmark Plaza & Dockyard Garden. (Note: Sky Garden closed from Dec 31, 2025 for renovations; expected 2028+.)",
+      },
+      {
+        time: "3",
+        title: "Sail Training Ship Nippon Maru",
+        kind: "sight",
+        detail: "1930 training ship + Yokohama Port Museum.",
+      },
+      {
+        time: "4",
+        title: "Yokohama Cosmo World",
+        kind: "sight",
+        detail: "Free entry amusement park; Cosmo Clock 21 Ferris wheel, Vanish coaster, Ice World.",
+      },
+      {
+        time: "5",
+        title: "Cup Noodles Museum",
+        kind: "sight",
+        detail: "My CUPNOODLES Factory, Chicken Ramen workshop (reserve ahead), Noodles Bazaar.",
+      },
+      {
+        time: "6",
+        title: "Yokohama Red Brick Warehouse",
+        kind: "shop",
+        detail: "Restored warehouses; shopping, glass-crafting, bills, Red Brick Park.",
+      },
+      {
+        time: "7",
+        title: "Osanbashi Pier",
+        kind: "sight",
+        detail: "Free 24/7 pier; Whale's Back deck, harbor views, Subzero dining.",
+      },
+      {
+        time: "8",
+        title: "Yamashita Park",
+        kind: "nature",
+        detail: "Seaside park; rose gardens, NYK Hikawamaru ship, Sea Bass water bus.",
+      },
+      {
+        time: "9",
+        title: "Yokohama Marine Tower",
+        kind: "sight",
+        detail: "106m tower; 30th-floor views, Media Art Gallery after 6 PM.",
+      },
+      {
+        time: "List",
+        title: "Food, Shopping & Historic Streets",
+        kind: "note",
+      },
+      {
+        time: "10",
+        title: "Yokohama Chinatown",
+        kind: "food",
+        detail: "600+ shops/restaurants; nikuman, xiao long bao, Kanteibyo Temple.",
+      },
+      {
+        time: "11",
+        title: "Yokohama Motomachi Shopping Street",
+        kind: "shop",
+        detail: "Fashion street; Kitamura, Mihama, Uchiki Pan bakery.",
+      },
+      {
+        time: "12",
+        title: "Yamatecho",
+        kind: "sight",
+        detail: "Former foreign settlement; Western-style houses, Harbor View Park, cafes.",
+      },
+      {
+        time: "List",
+        title: "Transit Notes",
+        kind: "note",
+      },
+      {
+        time: "From Tokyo",
+        title: "From Tokyo",
+        kind: "train",
+        detail:
+          "JR Tokaido Line (Tokyo Stn, ~25m, ¥490), Tokyu Toyoko Line (Shibuya, ~28m, ¥310), JR Ueno-Tokyo Line (Ueno, ~32m, ¥580).",
+      },
+      {
+        time: "Local",
+        title: "Local",
+        kind: "train",
+        detail: "Minatomirai Line, JR Negishi Line, Akai Kutsu Loop Bus (¥220), Suica/PASMO.",
+      },
+    ],
   },
   {
     date: "2027-02-13",
