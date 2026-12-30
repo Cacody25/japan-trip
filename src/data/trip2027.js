@@ -569,6 +569,40 @@ export const days2027 = [
         ],
       },
     ],
+    listStops: [
+      {
+        time: "Notes",
+        title: "Best Rides",
+        kind: "sight",
+        items: [
+          "Mine-Cart Madness (Donkey Kong Country): The headliner addition to Super Nintendo World—a fast, bounce-style mine-cart coaster with track-illusion drops and big wait times.",
+          "Mario Kart: Koopa's Challenge: An indoor AR-goggle dark ride through Bowser's Castle where you steer, aim shells, and chase scores rather than just sit through a screen ride.",
+          "The Flying Dinosaur (Jurassic Park): Easily the most intense coaster in the park, flipping you face-down into a flying position for big drops and inversions.",
+          "Hollywood Dream – The Ride (and Backdrop): A smooth, crowd-pleasing coaster with onboard audio selection—and the backwards Backdrop run is a fan favorite (note: scheduled maintenance windows in early 2027 can affect availability, so double-check the app before you go).",
+          "Harry Potter and the Forbidden Journey: Still one of the best castle-queue-to-ride pairings anywhere, combining motion-base thrills with practical sets.",
+          "JAWS: Worth hitting for pure retro charm and practical fire/boat effects that are harder to find at newer parks.",
+        ],
+      },
+      {
+        time: "Notes",
+        title: "Best Things to Eat & Drink",
+        kind: "food",
+        items: [
+          "Kinopio's Café (Super Nintendo World): Best for sit-down theming and photo ops; Mario's Bacon Cheeseburger (mushroom-themed bun, pecorino, souvenir pick) is one of the most reliable picks.",
+          "Jungle Beat Shakes / DK Crush Sundae: Banana-chocolate treat territory with salty/crunchy contrast—great if you want a souvenir mug without committing to a full meal.",
+          "Butterbeer & Three Broomsticks fare (Wizarding World): Classic cold/frozen/hot Butterbeer (try carts deeper toward the castle if the entrance wagon is slammed), plus hearty pub plates when you need a break from walking.",
+          "Handheld & Cart Snacks: Look for specialty turkey/chicken legs, seasonal anime/collaboration plates (which rotate often), and hot drinks in winter—USJ's cart food is a big part of pacing a long day.",
+        ],
+      },
+      {
+        time: "Notes",
+        title: "Quick Planning Notes",
+        kind: "note",
+        items: [
+          "Timed Entry & Express: Super Nintendo World access and peak rides move fast; grab an Area Timed Entry eTicket in the USJ app as soon as you scan in (or bundle via Express Pass if your schedule is tight).",
+        ],
+      },
+    ],
   },
   {
     date: "2027-01-30",
