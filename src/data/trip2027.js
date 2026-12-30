@@ -1141,36 +1141,36 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Yokohama",
     title: "Yokohama",
-    note: "Pokémon Center, then the card shops. East side first, then west through Okano to the shrines at Hiranumabashi, and back through 2-chome after 1:00. Toreca Top is closed this Monday.",
-    summary: "Pokémon Center YOKOHAMA is first, on the east side of the station. Then the West Exit card shops, the Okano cluster, and the shrines at Hiranumabashi. Toreca Top is closed this Monday.",
+    note: "Pokémon Center Yokohama first, then Surugaya Yokohama. MINT is on the same 7th floor. magi, Card Box, and Full Comp are across the station on the West Exit side, then Minato Mirai and the waterfront. Toreca Top is closed this Monday.",
+    summary: "Pokémon Center Yokohama is first, then Surugaya Yokohama. MINT, magi, Card Box, and Full Comp come after that, then the Minato Mirai waterfront walk.",
     stops: [
       {
-        time: "Morning",
-        title: "JR to Yokohama, East exit",
-        kind: "train",
-        detail:
-          "From Tokyo or Shinjuku to Yokohama. Come out the East exit, Minami-East side. Sky Building is a few minutes toward Takashima. Do this side first: the Center opens at 10:30, and the West Exit card shops open later. You only cross the station once.",
-      },
-      {
-        time: "Late morning",
-        title: "Pokémon Center YOKOHAMA",
+        time: "First",
+        title: "Pokémon Center Yokohama",
         kind: "shop",
         detail:
-          "Yokohama Sky Building 8F, 2-19-12 Takashima, Nishi-ku. Hours 10:30–20:30. This is the official store.",
+          "From Tokyo or Shinjuku to Yokohama. Come out the East exit, Minami-East side. Sky Building is a few minutes toward Takashima. Yokohama Sky Building 8F, 2-19-12 Takashima, Nishi-ku. Hours 10:30–20:30. This is the official store. Do this side first: the Center opens at 10:30, and the West Exit card shops open later. You only cross the station once.",
       },
       {
-        time: "Same building",
-        title: "Suruga-ya Yokohama",
+        time: "Next",
+        title: "Surugaya Yokohama",
         kind: "shop",
         detail:
-          "Sky Building 7F, 2-19-12 Takashima — one floor below the Center, so take it on the way down. The big used floor: Pokémon, games, and other secondhand goods. Hours follow the building, about 10:30–20:30, so Monday morning works. 045-534-3212.",
+          "The used store. Sky Building 7F, 2-19-12 Takashima — one floor below the Center, so take it on the way down. The big used floor: Pokémon, games, and other secondhand goods. Hours follow the building, about 10:30–20:30, so Monday morning works. 045-534-3212.",
+      },
+      {
+        time: "Bonus",
+        title: "West Exit singles",
+        kind: "note",
+        detail:
+          "One quick bonus for your route: since you're looking for singles, MINT Yokohama is right on the 7th floor of the Yokohama Sky Building alongside Surugaya (and one floor below Pokémon Center Yokohama on 8F), and there are a few more TCG shops like magi, Card Box, and Full Comp just across the station on the West Exit side if you want to browse singles before heading down toward Minato Mirai and the waterfront.",
       },
       {
         time: "Same floor",
         title: "MINT Yokohama",
         kind: "tcg",
         detail:
-          "Sky Building 7F, same floor as Suruga-ya. Curated high-end singles. Hours are not listed here, so confirm before you count on a morning visit.",
+          "Right on the 7th floor of the Yokohama Sky Building alongside Surugaya, one floor below Pokémon Center Yokohama on 8F. Curated high-end singles. Hours are not listed here, so confirm before you count on a morning visit.",
       },
       {
         time: "Then",
@@ -1181,10 +1181,31 @@ export const days2027 = [
       },
       {
         time: "West Exit",
+        title: "magi",
+        kind: "tcg",
+        detail:
+          "Just across the station on the West Exit side, if you want to browse singles before heading down toward Minato Mirai and the waterfront.",
+      },
+      {
+        time: "West Exit",
+        title: "Card Box",
+        kind: "tcg",
+        detail:
+          "Just across the station on the West Exit side, if you want to browse singles before heading down toward Minato Mirai and the waterfront.",
+      },
+      {
+        time: "West Exit",
+        title: "Full Comp",
+        kind: "tcg",
+        detail:
+          "Just across the station on the West Exit side, if you want to browse singles before heading down toward Minato Mirai and the waterfront.",
+      },
+      {
+        time: "West Exit",
         title: "Card Shop Assist Yokohama",
         kind: "tcg",
         detail:
-          "1-5-30 Minamisaiwai B1F, Nishi-ku. First stop out of the West Exit. Singles, slabs, and oripa.",
+          "1-5-30 Minamisaiwai B1F, Nishi-ku. West Exit side. Singles, slabs, and oripa.",
       },
       {
         time: "From 12:00",
@@ -1230,6 +1251,112 @@ export const days2027 = [
         kind: "sight",
         detail:
           "The other direction from the card walk, up the hill by Sakuragicho. JR Negishi Line one stop from Yokohama to Sakuragicho, then about 10 minutes on foot. 64 Miyazakicho. Grounds 6:00–20:00. This is Yokohama's main shrine.",
+      },
+    ],
+    listImage: "yokohama-day-map.jpg",
+    listImageAlt: "Numbered map of 12 Yokohama stops from Minato Mirai to Yamate",
+    listStops: [
+      {
+        time: "List",
+        title: "Waterfront & Landmarks",
+        kind: "note",
+      },
+      {
+        time: "1",
+        title: "Minato Mirai 21",
+        kind: "sight",
+        detail:
+          "Harborfront district; Air Cabin ropeway, Kishamichi Promenade, Queen's Square, Pokemon Center, Art Museum, Manyo Club baths.",
+      },
+      {
+        time: "2",
+        title: "Yokohama Landmark Tower",
+        kind: "sight",
+        detail:
+          "296.3m tower; Landmark Plaza & Dockyard Garden. (Note: Sky Garden closed from Dec 31, 2025 for renovations; expected 2028+.)",
+      },
+      {
+        time: "3",
+        title: "Sail Training Ship Nippon Maru",
+        kind: "sight",
+        detail: "1930 training ship + Yokohama Port Museum.",
+      },
+      {
+        time: "4",
+        title: "Yokohama Cosmo World",
+        kind: "sight",
+        detail: "Free entry amusement park; Cosmo Clock 21 Ferris wheel, Vanish coaster, Ice World.",
+      },
+      {
+        time: "5",
+        title: "Cup Noodles Museum",
+        kind: "sight",
+        detail: "My CUPNOODLES Factory, Chicken Ramen workshop (reserve ahead), Noodles Bazaar.",
+      },
+      {
+        time: "6",
+        title: "Yokohama Red Brick Warehouse",
+        kind: "shop",
+        detail: "Restored warehouses; shopping, glass-crafting, bills, Red Brick Park.",
+      },
+      {
+        time: "7",
+        title: "Osanbashi Pier",
+        kind: "sight",
+        detail: "Free 24/7 pier; Whale's Back deck, harbor views, Subzero dining.",
+      },
+      {
+        time: "8",
+        title: "Yamashita Park",
+        kind: "nature",
+        detail: "Seaside park; rose gardens, NYK Hikawamaru ship, Sea Bass water bus.",
+      },
+      {
+        time: "9",
+        title: "Yokohama Marine Tower",
+        kind: "sight",
+        detail: "106m tower; 30th-floor views, Media Art Gallery after 6 PM.",
+      },
+      {
+        time: "List",
+        title: "Food, Shopping & Historic Streets",
+        kind: "note",
+      },
+      {
+        time: "10",
+        title: "Yokohama Chinatown",
+        kind: "food",
+        detail: "600+ shops/restaurants; nikuman, xiao long bao, Kanteibyo Temple.",
+      },
+      {
+        time: "11",
+        title: "Yokohama Motomachi Shopping Street",
+        kind: "shop",
+        detail: "Fashion street; Kitamura, Mihama, Uchiki Pan bakery.",
+      },
+      {
+        time: "12",
+        title: "Yamatecho",
+        kind: "sight",
+        detail: "Former foreign settlement; Western-style houses, Harbor View Park, cafes.",
+      },
+      {
+        time: "List",
+        title: "Transit Notes",
+        kind: "note",
+      },
+      {
+        time: "From Tokyo",
+        title: "From Tokyo",
+        kind: "train",
+        detail:
+          "JR Tokaido Line (Tokyo Stn, ~25m, ¥490), Tokyu Toyoko Line (Shibuya, ~28m, ¥310), JR Ueno-Tokyo Line (Ueno, ~32m, ¥580).",
+      },
+      {
+        time: "Local",
+        title: "Local",
+        kind: "train",
+        detail: "Minatomirai Line, JR Negishi Line, Akai Kutsu Loop Bus (¥220), Suica/PASMO.",
       },
     ],
   },

@@ -304,6 +304,21 @@ export default function Home2027() {
                 ))}
               </div>
             ) : null}
+            {day.listImage ? (
+              <img
+                src={`${import.meta.env.BASE_URL}${String(day.listImage).replace(/^\//, "")}`}
+                alt={day.listImageAlt || day.title || "Day map"}
+                className="mt-2 h-auto w-full rounded-[18px]"
+                decoding="async"
+              />
+            ) : null}
+            {day.listStops?.length ? (
+              <div className="mt-6">
+                {day.listStops.map((stop) => (
+                  <StopRow key={`${day.date}-list-${stop.title}`} stop={stop} />
+                ))}
+              </div>
+            ) : null}
           </article>
         ) : null}
       </div>
