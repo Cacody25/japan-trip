@@ -515,6 +515,40 @@ export const days2027 = [
     summary: "Universal Studios Japan is the park day. Harry Potter comes first, including the Forbidden Journey, Hogsmeade, and Hogwarts Castle. Then the coasters, Super Nintendo World, and the shows.",
     stops: [
       {
+        time: "Plan",
+        title: "Rope Drop (First ~60–90 min): Super Nintendo World",
+        kind: "sight",
+        items: [
+          "Scan in, immediately grab an Area Timed Entry eTicket (if needed), and ride Mine-Cart Madness first.",
+          "Follow with Mario Kart: Koopa's Challenge.",
+        ],
+      },
+      {
+        time: "Plan",
+        title: "Mid-Morning: The Flying Dinosaur",
+        kind: "sight",
+        detail: "Head straight out of Nintendo World while wait times are still manageable; use Single Rider if open.",
+      },
+      {
+        time: "Plan",
+        title: "Early Lunch (10:45–11:30 AM): Kinopio's Café or Three Broomsticks",
+        kind: "food",
+        detail: "Eat before the midday rush.",
+      },
+      {
+        time: "Plan",
+        title: "Midday to Early Afternoon: Harry Potter and the Forbidden Journey",
+        kind: "sight",
+        detail:
+          "Ride inside the castle during peak crowd hours (Single Rider when available), then take a snack/coffee break.",
+      },
+      {
+        time: "Plan",
+        title: "Late Afternoon to Close: Re-ride & Backup",
+        kind: "sight",
+        detail: "Re-ride your #1 from the morning, or swap in JAWS only if lines are short.",
+      },
+      {
         time: "All day",
         title: "Universal Studios Japan",
         kind: "sight",
