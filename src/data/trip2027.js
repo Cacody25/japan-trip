@@ -56,7 +56,7 @@ export const days2027 = [
         title: "Hanazono Shrine walk",
         kind: "sight",
         detail:
-          "The Shinjuku shrine from last trip. Vermilion gate directly behind Golden Gai. Walk over from the east side through Kabukicho, loop the grounds, and head back. Shopping and bars stay off this night.",
+          "The Shinjuku shrine from last trip. Vermilion gate directly behind Golden Gai. Walk over from the east side through Kabukicho, loop the grounds, and head back. Bars stay off this night.",
       },
     ],
   },
