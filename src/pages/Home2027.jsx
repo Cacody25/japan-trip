@@ -285,7 +285,7 @@ export default function Home2027() {
               {day.note || "One word for this day goes here. Shibuya, Disney, whatever the idea is."}
             </p>
             {day.summary ? (
-              <p className="mt-4 text-[14px] leading-relaxed text-foreground/90">{day.summary}</p>
+              <p className="mt-4 whitespace-pre-line text-[14px] leading-relaxed text-foreground/90">{day.summary}</p>
             ) : null}
             {day.mapImage ? (
               <div className="mt-5">

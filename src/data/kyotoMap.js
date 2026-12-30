@@ -119,6 +119,16 @@ export const kyotoPlaces = [
     note: "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Lunch and grazing.",
   }),
   place({
+    id: "surugaya-teramachi",
+    name: "SURUGA-YA Kyoto Teramachi Store",
+    area: "Teramachi",
+    kind: "shop",
+    days: [FEB4],
+    lat: 35.00103,
+    lng: 135.76701,
+    note: "534-2 Ebisunocho, Teramachi Shopping Arcade. Pre-owned figures, books, and retro goods. Weekdays 12:00–22:00, weekends 10:00–22:00.",
+  }),
+  place({
     id: "treca-capital",
     name: "Treca Capital EDION 6F",
     area: "Kawaramachi",
