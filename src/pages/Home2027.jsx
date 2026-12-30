@@ -14,6 +14,7 @@ import TripSwitch from "@/components/TripSwitch";
 import StopRow from "@/components/StopRow";
 import GyozaIcon from "@/components/GyozaIcon";
 import PlaceMap from "@/components/map/PlaceMap";
+import ZoomableImage from "@/components/map/ZoomableImage";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -286,7 +287,15 @@ export default function Home2027() {
             {day.summary ? (
               <p className="mt-4 text-[14px] leading-relaxed text-foreground/90">{day.summary}</p>
             ) : null}
-            {dayMap?.places?.length ? (
+            {day.mapImage ? (
+              <div className="mt-5">
+                <p className="mb-3 text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Park map</p>
+                <ZoomableImage
+                  src={`${import.meta.env.BASE_URL}${String(day.mapImage).replace(/^\//, "")}`}
+                  alt={day.mapImageAlt || day.title || "Park map"}
+                />
+              </div>
+            ) : dayMap?.places?.length ? (
               <div className="mt-5">
                 <div className="mb-3 flex items-center justify-between gap-3">
                   <p className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Where you are heading</p>
