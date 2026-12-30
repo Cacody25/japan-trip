@@ -1141,36 +1141,36 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Yokohama",
     title: "Yokohama",
-    note: "Pokémon Center, then the card shops. East side first, then west through Okano to the shrines at Hiranumabashi, and back through 2-chome after 1:00. Toreca Top is closed this Monday.",
-    summary: "Pokémon Center YOKOHAMA is first, on the east side of the station. Then the West Exit card shops, the Okano cluster, and the shrines at Hiranumabashi. Toreca Top is closed this Monday.",
+    note: "Pokémon Center Yokohama first, then Surugaya Yokohama. MINT is on the same 7th floor. magi, Card Box, and Full Comp are across the station on the West Exit side, then Minato Mirai and the waterfront. Toreca Top is closed this Monday.",
+    summary: "Pokémon Center Yokohama is first, then Surugaya Yokohama. MINT, magi, Card Box, and Full Comp come after that, then the Minato Mirai waterfront walk.",
     stops: [
       {
-        time: "Morning",
-        title: "JR to Yokohama, East exit",
-        kind: "train",
-        detail:
-          "From Tokyo or Shinjuku to Yokohama. Come out the East exit, Minami-East side. Sky Building is a few minutes toward Takashima. Do this side first: the Center opens at 10:30, and the West Exit card shops open later. You only cross the station once.",
-      },
-      {
-        time: "Late morning",
-        title: "Pokémon Center YOKOHAMA",
+        time: "First",
+        title: "Pokémon Center Yokohama",
         kind: "shop",
         detail:
-          "Yokohama Sky Building 8F, 2-19-12 Takashima, Nishi-ku. Hours 10:30–20:30. This is the official store.",
+          "From Tokyo or Shinjuku to Yokohama. Come out the East exit, Minami-East side. Sky Building is a few minutes toward Takashima. Yokohama Sky Building 8F, 2-19-12 Takashima, Nishi-ku. Hours 10:30–20:30. This is the official store. Do this side first: the Center opens at 10:30, and the West Exit card shops open later. You only cross the station once.",
       },
       {
-        time: "Same building",
-        title: "Suruga-ya Yokohama",
+        time: "Next",
+        title: "Surugaya Yokohama",
         kind: "shop",
         detail:
-          "Sky Building 7F, 2-19-12 Takashima — one floor below the Center, so take it on the way down. The big used floor: Pokémon, games, and other secondhand goods. Hours follow the building, about 10:30–20:30, so Monday morning works. 045-534-3212.",
+          "The used store. Sky Building 7F, 2-19-12 Takashima — one floor below the Center, so take it on the way down. The big used floor: Pokémon, games, and other secondhand goods. Hours follow the building, about 10:30–20:30, so Monday morning works. 045-534-3212.",
+      },
+      {
+        time: "Bonus",
+        title: "West Exit singles",
+        kind: "note",
+        detail:
+          "One quick bonus for your route: since you're looking for singles, MINT Yokohama is right on the 7th floor of the Yokohama Sky Building alongside Surugaya (and one floor below Pokémon Center Yokohama on 8F), and there are a few more TCG shops like magi, Card Box, and Full Comp just across the station on the West Exit side if you want to browse singles before heading down toward Minato Mirai and the waterfront.",
       },
       {
         time: "Same floor",
         title: "MINT Yokohama",
         kind: "tcg",
         detail:
-          "Sky Building 7F, same floor as Suruga-ya. Curated high-end singles. Hours are not listed here, so confirm before you count on a morning visit.",
+          "Right on the 7th floor of the Yokohama Sky Building alongside Surugaya, one floor below Pokémon Center Yokohama on 8F. Curated high-end singles. Hours are not listed here, so confirm before you count on a morning visit.",
       },
       {
         time: "Then",
@@ -1181,10 +1181,31 @@ export const days2027 = [
       },
       {
         time: "West Exit",
+        title: "magi",
+        kind: "tcg",
+        detail:
+          "Just across the station on the West Exit side, if you want to browse singles before heading down toward Minato Mirai and the waterfront.",
+      },
+      {
+        time: "West Exit",
+        title: "Card Box",
+        kind: "tcg",
+        detail:
+          "Just across the station on the West Exit side, if you want to browse singles before heading down toward Minato Mirai and the waterfront.",
+      },
+      {
+        time: "West Exit",
+        title: "Full Comp",
+        kind: "tcg",
+        detail:
+          "Just across the station on the West Exit side, if you want to browse singles before heading down toward Minato Mirai and the waterfront.",
+      },
+      {
+        time: "West Exit",
         title: "Card Shop Assist Yokohama",
         kind: "tcg",
         detail:
-          "1-5-30 Minamisaiwai B1F, Nishi-ku. First stop out of the West Exit. Singles, slabs, and oripa.",
+          "1-5-30 Minamisaiwai B1F, Nishi-ku. West Exit side. Singles, slabs, and oripa.",
       },
       {
         time: "From 12:00",
