@@ -45,6 +45,16 @@ export const osakaPlaces = [
     note: "LUCUA South 13F, 3-1-1 Umeda. About 5 minutes from JR Osaka. 10:00–20:00.",
   }),
   place({
+    id: "mugiwara-umeda",
+    name: "One Piece Mugiwara Store (Umeda)",
+    area: "Umeda",
+    kind: "shop",
+    days: [FEB1],
+    lat: 34.70295,
+    lng: 135.49605,
+    note: "LUCUA SOUTH 13F, 3-1-1 Umeda. Same floor as Pokémon Center OSAKA. Official hours 10:00–20:00.",
+  }),
+  place({
     id: "gundam-head",
     name: "RX-78F00/E Gundam Head",
     area: "Umeda",

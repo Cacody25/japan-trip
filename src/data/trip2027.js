@@ -450,8 +450,8 @@ export const days2027 = [
     city: "Osaka",
     keyword: "Pokemon",
     title: "Pokémon Centers",
-    note: "Umeda in the morning, including the RX-78F00/E Gundam Head on LUCUA South 10F, then Shinsaibashi in the afternoon, jazz in that neighborhood after.",
-    summary: "Umeda in the morning, with Pokémon Center OSAKA and the RX-78F00/E Gundam Head in the same building. The afternoon is Pokémon Center OSAKA DX and the Shinsaibashi shrines. Jazz in that neighborhood comes after.",
+    note: "Umeda in the morning, including the One Piece Mugiwara Store and the RX-78F00/E Gundam Head on LUCUA South, then Shinsaibashi in the afternoon, jazz in that neighborhood after.",
+    summary: "Umeda in the morning, with Pokémon Center OSAKA, the One Piece Mugiwara Store, and the RX-78F00/E Gundam Head in the same building. The afternoon is Pokémon Center OSAKA DX and the Shinsaibashi shrines. Jazz in that neighborhood comes after.",
     stops: [
       {
         time: "Late morning",
@@ -459,6 +459,13 @@ export const days2027 = [
         kind: "shop",
         detail:
           "LUCUA SOUTH 13F, 3-1-1 Umeda, Kita-ku. About 5 minutes from JR Osaka Station central exit. Official hours 10:00–20:00 daily — confirm before you go. Start in Umeda, then ride the Midosuji Line south.",
+      },
+      {
+        time: "Same morning",
+        title: "One Piece Mugiwara Store (Umeda)",
+        kind: "shop",
+        detail:
+          "Located in the Daimaru Umeda building right at Osaka Station, this is an official, standalone One Piece flagship store packed with exclusives you won't find anywhere else. The store is now on LUCUA SOUTH 13F, 3-1-1 Umeda, the same floor as Pokémon Center OSAKA. Official hours 10:00–20:00, following LUCUA SOUTH.",
       },
       {
         time: "Same morning",
