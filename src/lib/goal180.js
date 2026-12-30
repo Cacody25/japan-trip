@@ -75,8 +75,12 @@ export function dayHasEntry(day) {
   return day.weight != null || day.calories != null || day.circuit || day.bike30 || day.bikeBonus > 0;
 }
 
+export function workoutDone(day) {
+  return Boolean(day.circuit || day.bike30);
+}
+
 export function dayComplete(day) {
-  return day.weight != null && day.calories != null && day.circuit && day.bike30;
+  return day.weight != null && day.calories != null && workoutDone(day);
 }
 
 export function latestWeight(log, throughIso) {
@@ -124,15 +128,8 @@ export function makeUpDays(log, today) {
   return GOAL_DAYS.filter((iso) => {
     if (iso >= today || !inGoalRange(iso)) return false;
     const day = getDay(log, iso);
-    return !day.circuit || !day.bike30;
-  }).map((iso) => {
-    const day = getDay(log, iso);
-    return {
-      iso,
-      circuit: !day.circuit,
-      bike: !day.bike30,
-    };
-  });
+    return !workoutDone(day);
+  }).map((iso) => ({ iso }));
 }
 
 export function calorieAverage(log) {

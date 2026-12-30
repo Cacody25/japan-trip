@@ -28,6 +28,7 @@ import {
   progressionSeries,
   saveGoalLog,
   weightTrend,
+  workoutDone,
 } from "@/lib/goal180";
 import { cn } from "@/lib/utils";
 
@@ -139,7 +140,7 @@ function DayCell({ iso, day, selected, today, log, onSelect }) {
   const complete = dayComplete(entry);
   const started = dayHasEntry(entry);
   const future = iso > today;
-  const missed = iso < today && (!entry.circuit || !entry.bike30);
+  const missed = iso < today && !workoutDone(entry);
   const isSelected = selected === iso;
   const isToday = today === iso;
   const trend = weightTrend(log, iso);
@@ -229,6 +230,12 @@ export default function Goal180() {
       next.bikeBonus = Math.max(0, Math.min(BIKE_BONUS_BOXES, Math.round(Number(next.bikeBonus) || 0)));
       if (next.bikeBonus > 0) next.bike30 = true;
       if (!next.bike30) next.bikeBonus = 0;
+      if (patch.circuit === true) {
+        next.bike30 = false;
+        next.bikeBonus = 0;
+      } else if (patch.bike30 === true || (patch.bikeBonus != null && next.bikeBonus > 0)) {
+        next.circuit = false;
+      }
       return { ...prev, [iso]: next };
     });
   }
@@ -310,8 +317,8 @@ export default function Goal180() {
           </div>
 
           <p className="mt-3 text-[12.5px] leading-relaxed text-muted-foreground">
-            {GOAL_180.circuit}. Then {GOAL_180.bike}. Checking in daily is the standard; missed circuit or bike days can
-            still be made up.
+            {GOAL_180.circuit}, or {GOAL_180.bike}. One or the other, not both. Checking in daily is the standard; a
+            missed workout day can still be made up.
           </p>
 
           <div className="mt-5 grid grid-cols-2 gap-3">
@@ -366,14 +373,14 @@ export default function Goal180() {
               checked={selectedDay.circuit}
               disabled={!canEdit}
               label="20 × 3"
-              hint="20 push-ups, 20 squats, 20 lunges, three rounds"
+              hint="20 push-ups, 20 squats, 20 lunges, three rounds. Or the bike, not both."
               onToggle={() => updateDay(selected, { circuit: !selectedDay.circuit })}
             />
             <CheckRow
               checked={selectedDay.bike30}
               disabled={!canEdit}
               label="Bike 30"
-              hint="Standard ride"
+              hint="Standard ride. Or the bodyweight set, not both."
               onToggle={() =>
                 updateDay(selected, {
                   bike30: !selectedDay.bike30,
@@ -442,7 +449,7 @@ export default function Goal180() {
               {makeUps.length} day{makeUps.length === 1 ? "" : "s"} still open
             </h2>
             <p className="mt-2 text-[12.5px] leading-relaxed text-muted-foreground">
-              Open a missed day and check off the circuit or bike when you make it up.
+              Open a missed day and check off the bodyweight set or the bike when you make it up.
             </p>
             <div className="mt-4 space-y-2">
               {makeUps.map((item) => (
@@ -456,7 +463,7 @@ export default function Goal180() {
                     {formatGoalDate(item.iso, { weekday: "short", month: "short", day: "numeric" })}
                   </span>
                   <span className="text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-                    {[item.circuit ? "20×3" : null, item.bike ? "Bike" : null].filter(Boolean).join(" · ")}
+                    Workout
                   </span>
                 </button>
               ))}
