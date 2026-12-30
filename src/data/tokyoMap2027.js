@@ -70,6 +70,16 @@ export const tokyo2027Places = [
     note: "Vermilion gate behind Golden Gai. Walk over from the east side through Kabukicho.",
   }),
   place({
+    id: "kagaya-shinjuku",
+    name: "Kagaya Shinjuku",
+    area: "Shinjuku",
+    kind: "shop",
+    days: [JAN28],
+    lat: 35.691921,
+    lng: 139.702774,
+    note: "Kinokuniya Building 1F, 3-17-7 Shinjuku. The Peace tin cigarette. Official hours 12:00–19:00.",
+  }),
+  place({
     id: "kyoto-station-return",
     name: "Kyoto Station",
     area: "Kyoto",
