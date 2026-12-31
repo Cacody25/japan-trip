@@ -34,7 +34,7 @@ const apps2027 = [
 
 const food2027App = {
   to: "/food-2027",
-  label: "Food!",
+  label: "Chains!",
   Icon: GyozaIcon,
   color: "#E4573D",
 };

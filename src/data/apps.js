@@ -53,7 +53,7 @@ export const appIcons = [
   },
   {
     to: "/food",
-    label: "Food!",
+    label: "Backup!",
     Icon: Utensils,
     color: "#E4573D",
   },
