@@ -29,13 +29,20 @@ export const days2027 = [
     keyword: "Shinjuku",
     title: "Shinjuku",
     note: "Landing night. Sushiro, then the shrine walk.",
-    summary: "The goal is a small landing night in Shinjuku. Dinner at Sushiro Shinjuku Higashiguchi is the bonus, then the Hanazono Shrine walk. Look for the vermilion gate behind Golden Gai, and keep shopping off this night.\nFOOD: Dinner is Sushiro Shinjuku Higashiguchi.",
+    summary: "The goal is a small landing night in Shinjuku. Dinner at Sushiro Shinjuku Higashiguchi is the bonus, then the Hanazono Shrine walk, and Kagaya Shinjuku for The Peace tin cigarette. Look for the vermilion gate behind Golden Gai. Kagaya closes at 19:00.\nFOOD: Dinner is Sushiro Shinjuku Higashiguchi.",
     stops: [
       {
         time: "Night",
         title: "Land and get to Shinjuku",
         kind: "transit",
         detail: "Keep the evening small. Dinner, then the shrine, then done.",
+      },
+      {
+        time: "Before dinner",
+        title: "Kagaya Shinjuku",
+        kind: "shop",
+        detail:
+          "kagaya 新宿店. The Peace tin cigarette (ザ・ピース). Kinokuniya Building 1F, 3-17-7 Shinjuku, Shinjuku-ku. Official hours 12:00–19:00. This Thursday is a regular day after the New Year reopening, so go before 19:00. 03-3352-3689.",
       },
       {
         time: "Dinner",
@@ -49,7 +56,7 @@ export const days2027 = [
         title: "Hanazono Shrine walk",
         kind: "sight",
         detail:
-          "The Shinjuku shrine from last trip. Vermilion gate directly behind Golden Gai. Walk over from the east side through Kabukicho, loop the grounds, and head back. Shopping and bars stay off this night.",
+          "The Shinjuku shrine from last trip. Vermilion gate directly behind Golden Gai. Walk over from the east side through Kabukicho, loop the grounds, and head back. Bars stay off this night.",
       },
     ],
   },
