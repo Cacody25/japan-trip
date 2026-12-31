@@ -9,6 +9,7 @@ import Goal180 from "@/pages/Goal180";
 import Days from "@/pages/Days";
 import Food from "@/pages/Food";
 import Food2027 from "@/pages/Food2027";
+import Info2027 from "@/pages/Info2027";
 import MomAndPop from "@/pages/MomAndPop";
 import JazzCafes from "@/pages/JazzCafes";
 import Bars from "@/pages/Bars";
@@ -43,6 +44,7 @@ function App() {
           <Route path="/days" element={<Days />} />
           <Route path="/food" element={<Food />} />
           <Route path="/food-2027" element={<Food2027 />} />
+          <Route path="/info" element={<Info2027 />} />
           <Route path="/mom-and-pop" element={<MomAndPop />} />
           <Route path="/jazz-cafes" element={<JazzCafes />} />
           <Route path="/bars" element={<Bars />} />
