@@ -406,8 +406,8 @@ export const days2027 = [
     keyword: "Train",
     title: "Train to Osaka",
     note: "Travel day. After check-in, the short card walk from the hotel. These shops close around 20:00.",
-    summary: "The goal is the Shinkansen to Osaka and hotel check-in. After check-in, the bonus is the short card walk from Pokémon Center OSAKA DX through NastyDog, Toreca no Mori, and MAGIC PLANET. Look for shops that close around 20:00.\nFOOD: No planned food stop. Check in, then the card walk.",
-    stops: [
+    summary: "The goal is the Shinkansen to Osaka and hotel check-in. After check-in, the bonus is the short card walk from Pokémon Center OSAKA DX through NastyDog, Toreca no Mori, and MAGIC PLANET. Look for shops that close around 20:00.\nFOOD: Tokyo Station ekiben from Precious Deli Tokyo or Daimaru Tokyo. Check in, then the card walk.",
+    planStops: [
       {
         time: "Plan",
         title: "Tokyo to Shin-Osaka Shinkansen Game Plan (10:30 AM Departure)",
@@ -485,6 +485,8 @@ export const days2027 = [
           "Settle into your seat and enjoy your bento.",
         ],
       },
+    ],
+    stops: [
       {
         time: "Day",
         title: "Shinkansen to Shin-Osaka",
