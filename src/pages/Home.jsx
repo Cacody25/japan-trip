@@ -1,8 +1,17 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { appIcons, dockApps } from "@/data/apps";
+import { appIcons, dockApps, maps2026 } from "@/data/apps";
 import { trip } from "@/data/itinerary";
 import TripSwitch from "@/components/TripSwitch";
+import MapsMenu from "@/components/MapsMenu";
+import GyozaIcon from "@/components/GyozaIcon";
+
+const food2027App = {
+  to: "/food-2027",
+  label: "Food!",
+  Icon: GyozaIcon,
+  color: "#E4573D",
+};
 
 function AppTile({ app, showLabel = true }) {
   const { to, label, Icon, color } = app;
@@ -94,14 +103,19 @@ export default function Home() {
         </header>
 
         <div className="mt-10 grid grid-cols-4 gap-x-3 gap-y-6 px-1">
+          <MapsMenu maps={maps2026} align="start" gapClassName="gap-2" />
           {appIcons.map((app) => (
-            <AppTile key={app.to} app={app} />
+            <React.Fragment key={app.to}>
+              <AppTile app={app} />
+              {app.to === "/food" ? <AppTile app={food2027App} /> : null}
+            </React.Fragment>
           ))}
         </div>
 
         <div className="mt-auto pt-12">
           <div className="rounded-[28px] border border-white/10 bg-white/[0.08] px-4 py-3.5 backdrop-blur-2xl">
-            <div className="grid grid-cols-5 gap-2">
+            <div className="grid grid-cols-4 gap-2">
+              <MapsMenu maps={maps2026} align="start" showLabel={false} gapClassName="gap-2" />
               {dockApps.map((app) => (
                 <AppTile key={`dock-${app.to}`} app={app} showLabel={false} />
               ))}
