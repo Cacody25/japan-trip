@@ -115,6 +115,16 @@ export const osakaPlaces = [
     note: "1-2-3 Namba. About 9 minutes south of the hotel. Daily 12:00–22:00.",
   }),
   place({
+    id: "shiko",
+    name: "Shikō (司光)",
+    area: "Sennichimae",
+    kind: "shop",
+    days: [JAN29],
+    lat: 34.667896,
+    lng: 135.503074,
+    note: "1-2-1 Namba. Tobacco shop next door to MAGIC PLANET. Monday–Saturday 10:00–22:00, Sunday 10:00–21:30. Ask for The Peace tin; listings do not confirm stock. Tobacco is cash only.",
+  }),
+  place({
     id: "mint-daimaru",
     name: "MINT Daimaru Shinsaibashi",
     area: "Shinsaibashi",

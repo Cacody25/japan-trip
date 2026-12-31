@@ -405,8 +405,8 @@ export const days2027 = [
     city: "Osaka",
     keyword: "Train",
     title: "Train to Osaka",
-    note: "Travel day. After check-in, the short card walk from the hotel. These shops close around 20:00.",
-    summary: "The goal is the Shinkansen to Osaka and hotel check-in. After check-in, the bonus is the short card walk from Pokémon Center OSAKA DX through NastyDog, Toreca no Mori, and MAGIC PLANET. Look for shops that close around 20:00.\nFOOD: Tokyo Station ekiben from Precious Deli Tokyo or Daimaru Tokyo. Check in, then the card walk.",
+    note: "Travel day. After check-in, the short card walk from the hotel, then Shikō next to MAGIC PLANET. The card shops close around 20:00. Shikō stays open until 22:00.",
+    summary: "The goal is the Shinkansen to Osaka and hotel check-in. After check-in, the bonus is the short card walk from Pokémon Center OSAKA DX through NastyDog, Toreca no Mori, and MAGIC PLANET, then Shikō next door to ask for The Peace tin. Look for card shops that close around 20:00. Shikō is open until 22:00 this Friday.\nFOOD: Tokyo Station ekiben from Precious Deli Tokyo or Daimaru Tokyo. Check in, then the card walk.",
     planStops: [
       {
         time: "Plan",
@@ -520,7 +520,14 @@ export const days2027 = [
         title: "TCG Shop MAGIC PLANET Sennichimae",
         kind: "tcg",
         detail:
-          "1-2-3 Namba. About 9 minutes south of the hotel, so it is the far end of this walk. Daily 12:00–22:00. Do it last if the train gets in late.",
+          "1-2-3 Namba. About 9 minutes south of the hotel, so it is the far end of this walk. Daily 12:00–22:00. Do it last among the card shops if the train gets in late.",
+      },
+      {
+        time: "Next door",
+        title: "Shikō (司光)",
+        kind: "shop",
+        detail:
+          "Tobacco shop at 1-2-1 Namba, Chuo-ku, next door to MAGIC PLANET at 1-2-3. Sennichimae listing: Monday–Saturday 10:00–22:00, Sunday 10:00–21:30. This Friday is 10:00–22:00, so it still fits after check-in and the card walk. Ask for The Peace tin. Listings do not confirm they stock it. Tobacco is cash only. 06-6211-4891.",
       },
     ],
   },
