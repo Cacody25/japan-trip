@@ -50,8 +50,12 @@ export function loadGoalLog() {
   const stored = readStoredLog();
   const days = {};
   for (const iso of GOAL_DAYS) {
-    if (stored && Object.prototype.hasOwnProperty.call(stored, iso)) {
-      days[iso] = normalizeDay(stored[iso]);
+    const hasStoredDay = Boolean(stored && Object.prototype.hasOwnProperty.call(stored, iso));
+    const storedDay = hasStoredDay ? normalizeDay(stored[iso]) : null;
+    // A saved day with a real check-in wins. An empty saved day does not block the seed,
+    // so a phone that already opened the tracker still picks up a newly seeded weigh-in.
+    if (storedDay && (dayHasEntry(storedDay) || !GOAL_SEED[iso])) {
+      days[iso] = storedDay;
     } else if (GOAL_SEED[iso]) {
       days[iso] = normalizeDay(GOAL_SEED[iso]);
     }
