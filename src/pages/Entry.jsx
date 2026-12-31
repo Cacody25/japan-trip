@@ -18,6 +18,9 @@ export default function Entry() {
           <p className="text-[15px] leading-relaxed text-foreground">
             This is the QR code to enter Japan.
           </p>
+          <p className="mt-2 text-[15px] leading-relaxed text-foreground">
+            Updated for arrival on January 28, 2027.
+          </p>
           <div className="mt-4 rounded-3xl bg-white p-5">
             <img
               src={qrSrc}
