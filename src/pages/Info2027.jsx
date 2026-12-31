@@ -1,6 +1,8 @@
 import { info2027Flights, info2027Hotels } from "@/data/info2027";
 import SectionHeading from "@/components/SectionHeading";
 
+const entryQrSrc = `${import.meta.env.BASE_URL}japan-entry-qr.png`;
+
 function InfoCard({ label, title, lines }) {
   return (
     <section className="rounded-3xl border border-white/[0.07] bg-card/60 p-6">
@@ -27,6 +29,22 @@ export default function Info2027() {
       />
 
       <div className="space-y-10 px-5 pt-8 md:px-8">
+        <section>
+          <p className="text-[15px] leading-relaxed text-foreground">
+            This is the QR code to enter Japan.
+          </p>
+          <div className="mt-4 rounded-3xl bg-white p-5">
+            <img
+              src={entryQrSrc}
+              alt="QR code to enter Japan"
+              width={493}
+              height={474}
+              className="mx-auto h-auto w-full max-w-[340px] [image-rendering:pixelated]"
+              decoding="async"
+            />
+          </div>
+        </section>
+
         <section>
           <h2 className="font-display text-[26px] leading-none text-foreground">Flights</h2>
           <div className="mt-4 grid gap-3 md:grid-cols-2 md:gap-4">
