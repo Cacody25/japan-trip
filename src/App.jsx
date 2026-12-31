@@ -18,7 +18,7 @@ import Halloween from "@/pages/Halloween";
 import Gifts from "@/pages/Gifts";
 import Entry from "@/pages/Entry";
 import Intro from "@/pages/Intro";
-import CheckIn from "@/pages/CheckIn";
+import MeetUp from "@/pages/MeetUp";
 import Notes from "@/pages/Notes";
 import Translate from "@/pages/Translate";
 import Table from "@/pages/Table";
@@ -53,7 +53,8 @@ function App() {
           <Route path="/gifts" element={<Gifts />} />
           <Route path="/entry" element={<Entry />} />
           <Route path="/intro" element={<Intro />} />
-          <Route path="/check-in" element={<CheckIn />} />
+          <Route path="/meet-up" element={<MeetUp />} />
+          <Route path="/check-in" element={<Navigate to="/meet-up" replace />} />
           <Route path="/map" element={<MapPage />} />
           <Route path="/map-osaka" element={<OsakaMapPage />} />
           <Route path="/map-kyoto" element={<KyotoMapPage />} />

@@ -6,7 +6,7 @@ import {
   Wine,
   Zap,
   Package,
-  Camera,
+  Users,
   NotebookPen,
   Languages,
   Watch,
@@ -88,9 +88,9 @@ export const appIcons = [
     color: "#F07A28",
   },
   {
-    to: "/check-in",
-    label: "Check In!",
-    Icon: Camera,
+    to: "/meet-up",
+    label: "Meet up!",
+    Icon: Users,
     color: "#7EC8C3",
   },
   {
