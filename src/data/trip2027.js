@@ -406,7 +406,86 @@ export const days2027 = [
     keyword: "Train",
     title: "Train to Osaka",
     note: "Travel day. After check-in, the short card walk from the hotel. These shops close around 20:00.",
-    summary: "The goal is the Shinkansen to Osaka and hotel check-in. After check-in, the bonus is the short card walk from Pokémon Center OSAKA DX through NastyDog, Toreca no Mori, and MAGIC PLANET. Look for shops that close around 20:00.\nFOOD: No planned food stop. Check in, then the card walk.",
+    summary: "The goal is the Shinkansen to Osaka and hotel check-in. After check-in, the bonus is the short card walk from Pokémon Center OSAKA DX through NastyDog, Toreca no Mori, and MAGIC PLANET. Look for shops that close around 20:00.\nFOOD: Tokyo Station ekiben from Precious Deli Tokyo or Daimaru Tokyo. Check in, then the card walk.",
+    planStops: [
+      {
+        time: "Plan",
+        title: "Tokyo to Shin-Osaka Shinkansen Game Plan (10:30 AM Departure)",
+        kind: "train",
+        detail:
+          "Route: Tokyo Metro Subway (Higashi-Shinjuku -> Shinjuku-sanchome -> Tokyo Station). Goal: Leave hotel at 9:00 AM, allow a 15-min tourist buffer, buy an ekiben, and board the Green Car stress-free.",
+      },
+      {
+        time: "09:00 AM",
+        title: "Hotel Checkout & Walk to Subway",
+        kind: "transit",
+        items: [
+          "Check out of APA Hotel Higashi-Shinjuku Kabukicho Higashi (ahead of the 10:00 AM rush).",
+          "Walk ~2 minutes to Higashi-Shinjuku Station and tap in with your Suica card.",
+        ],
+      },
+      {
+        time: "09:08 AM",
+        title: "Subway Ride to Tokyo Station (~25 mins total)",
+        kind: "train",
+        items: [
+          "Board the brown Tokyo Metro Fukutoshin Line (bound for Motomachi-Chukagai / Shibuya) for 1 stop (~2 mins) to Shinjuku-sanchome Station.",
+          "Follow signs to transfer to the red Tokyo Metro Marunouchi Line (bound for Ikebukuro).",
+          "Ride 8 stops (~17 mins) to Tokyo Station.",
+        ],
+      },
+      {
+        time: "09:33 AM",
+        title: "Arrive at Tokyo Station & Cross to Yaesu Side (15-Min Buffer)",
+        kind: "train",
+        items: [
+          "Tap out of the Marunouchi Line subway gates with your Suica card (you are on the Marunouchi / West side of the station).",
+          "Look up and follow the blue signs for Tokaido Shinkansen and Yaesu Exit (East Side).",
+          "Walk through the underground free passageway (such as the Northern Free Passage / 北自由通路) across to the Yaesu side (~8–10 mins).",
+        ],
+      },
+      {
+        time: "09:45 AM",
+        title: "Grab Bento & Drinks (Before Scanning QR Code)",
+        kind: "food",
+        detail:
+          "Once on the Yaesu side (outside the ticket gates), grab your bento and drinks before entering the Shinkansen gates:",
+        items: [
+          "Precious Deli Tokyo (near Yaesu North Exit, 1F) – great curated ekiben, sandwiches, and drinks right before the gates.",
+          "Daimaru Tokyo (B1F Hoppetown Food Hall) – massive gourmet bento selection directly connected to the Yaesu North side (opens at 10:00 AM, so better if you want to wait a few minutes).",
+          "Backup option: Scan your Shinkansen QR code first and buy a quick bento inside at PLUSTA Bento or Delica Station in the Shinkansen concourse/platforms.",
+        ],
+      },
+      {
+        time: "10:05 AM",
+        title: "Enter Blue Shinkansen Gates",
+        kind: "train",
+        items: [
+          "Walk to the Yaesu Central Gate or Yaesu South Gate (look for the blue Tokaido Shinkansen signage).",
+          "Scan your SmartEX QR code at a gate marked with the QR symbol (or tap your linked Suica card).",
+          "Check the electronic departure board for your Nozomi train number and platform (Platforms 14–19).",
+        ],
+      },
+      {
+        time: "10:15 AM",
+        title: "Line Up at Green Car Platform",
+        kind: "train",
+        items: [
+          "Head up to your assigned platform (Platforms 14–19).",
+          "Walk to the boarding markers for the Green Car (Cars 8, 9, or 10 — look for the green four-leaf clover symbol).",
+          "Line up in your car's lane with your bags ready.",
+        ],
+      },
+      {
+        time: "10:30 AM",
+        title: "Departure!",
+        kind: "train",
+        items: [
+          "Board promptly (doors only stay open ~1–2 minutes).",
+          "Settle into your seat and enjoy your bento.",
+        ],
+      },
+    ],
     stops: [
       {
         time: "Day",

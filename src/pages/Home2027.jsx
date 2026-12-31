@@ -242,6 +242,13 @@ export default function Home2027() {
             {day.summary ? (
               <p className="mt-4 whitespace-pre-line text-[14px] leading-relaxed text-foreground/90">{day.summary}</p>
             ) : null}
+            {day.planStops?.length ? (
+              <div className="mt-6">
+                {day.planStops.map((stop) => (
+                  <StopRow key={`${day.date}-plan-${stop.title}`} stop={stop} />
+                ))}
+              </div>
+            ) : null}
             {day.mapImage ? (
               <div className="mt-5">
                 <p className="mb-3 text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Park map</p>
