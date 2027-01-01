@@ -440,7 +440,6 @@ export const days = [
     dateLabel: "Nov 5",
     city: "Tokyo",
     title: "Ueno, Asakusa & Skytree Town",
-    reserved: ["COIN LUCK Tokyo — booked at 12:30"],
     blurb: "Quieter Yanaka first, then temples, market food and knives — classic east side (Ginza Line links Ueno ↔ Asakusa).",
     accent: "#7FB069",
     stops: [
