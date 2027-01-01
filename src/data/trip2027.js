@@ -1266,8 +1266,8 @@ export const days2027 = [
     keyword: "Setagaya",
     chef: "Kobe",
     title: "Setagaya walk",
-    note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici, booked. Hours are not posted, so confirm before you go.",
-    summary: "The goal is the Setagaya walk from Gotokuji through Shimokitazawa. Bonus stops are Sky Carrot and Sangenjaya Sankaku Chitai. Look for Totoro cream puffs, Disk Union, and booked dinner at Cantina degli Amici.\nFOOD: Shiro-Hige's cream puffs, lunch at Rojiura Curry SAMURAI, booked dinner at Cantina degli Amici.",
+    note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici, booked at 7:00 PM. Hours are not posted, so confirm before you go.",
+    summary: "The goal is the Setagaya walk from Gotokuji through Shimokitazawa. Bonus stops are Sky Carrot and Sangenjaya Sankaku Chitai. Look for Totoro cream puffs, Disk Union, and booked dinner at Cantina degli Amici at 7:00 PM.\nFOOD: Shiro-Hige's cream puffs, lunch at Rojiura Curry SAMURAI, booked dinner at Cantina degli Amici at 7:00 PM.",
     stops: [
       {
         time: "9:00 AM",
@@ -1316,10 +1316,10 @@ export const days2027 = [
         title: "Sangenjaya Sankaku Chitai",
         kind: "sight",
         detail:
-          "2 Chome-13-9 Sangenjaya, Setagaya City, Tokyo 154-0024. Then booked dinner at Cantina degli Amici.",
+          "2 Chome-13-9 Sangenjaya, Setagaya City, Tokyo 154-0024. Then booked dinner at Cantina degli Amici at 7:00 PM.",
       },
       {
-        time: "Dinner",
+        time: "7:00 PM",
         title: "Cantina degli Amici Ebisu — booked",
         kind: "food",
         detail:
