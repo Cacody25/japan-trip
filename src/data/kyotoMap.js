@@ -39,16 +39,6 @@ export const kyotoPlaces = [
     note: "68 Fukakusa Yabunouchicho. Grounds and the torii path are open 24 hours. JR Inari Station is beside the shrine.",
   }),
   place({
-    id: "nintendo-museum",
-    name: "Nintendo Museum",
-    area: "Uji",
-    kind: "sight",
-    days: [FEB3],
-    lat: 34.8928,
-    lng: 135.78417,
-    note: "56 Kaguraden, Ogura-cho, Uji-shi. JR Nara Line from Inari to JR Ogura, then about 8 minutes from the north exit. Hours 10:00–20:00. Timed ticket required in advance; this plan does not say one is booked. Feb 3 after Fushimi Inari.",
-  }),
-  place({
     id: "heian-jingu",
     name: "Heian-jingu",
     area: "Okazaki",
@@ -127,6 +117,16 @@ export const kyotoPlaces = [
     lat: 35.0050244,
     lng: 135.7655699,
     note: "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Feb 4 walk-through for atmosphere. Skip sit-down meals.",
+  }),
+  place({
+    id: "nintendo-kyoto",
+    name: "Nintendo KYOTO",
+    area: "Kawaramachi",
+    kind: "shop",
+    days: [FEB4],
+    lat: 35.00353,
+    lng: 135.76826,
+    note: "Official Nintendo store at Kyoto Takashimaya S.C. T8, 7F, 35 Otabicho. Hours 10:30–20:00. Hankyu Kyoto-Kawaramachi is connected underground. Feb 4 after Nishiki, before the hobby shops.",
   }),
   place({
     id: "surugaya-teramachi",
