@@ -954,7 +954,7 @@ export const tokyo2027Places = [
     days: [FEB10],
     lat: 35.6461048,
     lng: 139.7148209,
-    note: "Kobayashi Tekko Building 1F, 1-23-22 Ebisu. Confirm Wednesday hours before you go.",
+    note: "Kobayashi Tekko Building 1F, 1-23-22 Ebisu. Booked at 7:00 PM. Confirm Wednesday hours before you go.",
   }),
   place({
     id: "korakuen",
@@ -1307,7 +1307,7 @@ export const tokyo2027Places = [
     days: [FEB13],
     lat: 35.6737,
     lng: 139.74,
-    note: "Tokyu Capitol Tower 1F, 2-10-3 Nagatacho.",
+    note: "Tokyu Capitol Tower 1F, 2-10-3 Nagatacho. Booked Saturday Feb 13 at 7:00 PM.",
   }),
   place({
     id: "le-shiner",
