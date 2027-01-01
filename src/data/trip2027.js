@@ -177,8 +177,8 @@ export const days2027 = [
     keyword2: "Myojin",
     chef: "Michiba",
     title: "Akihabara",
-    note: "Koishikawa Korakuen in the morning, Akihabara through the afternoon, then Kanda Myojin. Dinner is Michiba at Hibiya Rokusantei.",
-    summary: "The goal is Koishikawa Korakuen in the morning, then Akihabara. Mandarake Complex is already on the afternoon hunt, with Kanda Myojin after. Look for vintage mecha figures, art books, and soundtrack CDs on the upper floors, then dinner with Michiba at Hibiya Rokusantei.\nFOOD: Sasamaki Kenuki Sushi if they have not sold out, Dashiya if nearby, dinner at Hibiya Rokusantei.",
+    note: "Koishikawa Korakuen in the morning, Akihabara through the afternoon, then Kanda Myojin. Dinner is Michiba at Hibiya Rokusantei, booked at 7:00 PM for 1 person.",
+    summary: "The goal is Koishikawa Korakuen in the morning, then Akihabara. Mandarake Complex is already on the afternoon hunt, with Kanda Myojin after. Look for vintage mecha figures, art books, and soundtrack CDs on the upper floors, then booked dinner with Michiba at Hibiya Rokusantei at 7:00 PM for 1 person.\nFOOD: Sasamaki Kenuki Sushi if they have not sold out, Dashiya if nearby, booked dinner at Hibiya Rokusantei at 7:00 PM for 1 person.",
     stops: [
       {
         time: "Morning",
@@ -229,11 +229,11 @@ export const days2027 = [
           "Not in Akihabara — Nihombashi Takashimaya East 5F, the flagship from this day last trip. Reserve the café if you want it. Station Master Pikachu is a different shop, on Tokyo Station Character Street.",
       },
       {
-        time: "Dinner",
-        title: "Hibiya Rokusantei (日比谷ろくさん亭)",
+        time: "7:00 PM",
+        title: "Hibiya Rokusantei (日比谷ろくさん亭) — booked",
         kind: "food",
         detail:
-          "Michiba Rokusan’s soba kaiseki, same dinner as the first trip. Tokyo Midtown Hibiya 3F, 1-1-2 Yurakucho, connected to Hibiya Station. Leave Akihabara around 6:00 — Hibiya Line, one stop. About 25 seats. Dinner 17:30–21:00, last order 20:30. Closed Wednesday, so this Thursday is an open night. Rokuzan Tasting Course ¥13,000. Drinks about ¥1,500. Service ¥1,450 (10%). About ¥15,950. Not booked yet. Call 03-6812-7123.",
+          "Booked Thursday Feb 11 at 7:00 PM for 1 person. Michiba Rokusan’s soba kaiseki, same dinner as the first trip. Tokyo Midtown Hibiya 3F, 1-1-2 Yurakucho, connected to Hibiya Station. Leave Akihabara around 6:00 — Hibiya Line, one stop. About 25 seats. Dinner 17:30–21:00, last order 20:30. Closed Wednesday, so this Thursday is an open night. Rokuzan Tasting Course ¥13,000. Drinks about ¥1,500. Service ¥1,450 (10%). About ¥15,950. 03-6812-7123.",
       },
     ],
   },
