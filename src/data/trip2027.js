@@ -1558,8 +1558,8 @@ export const days2027 = [
     keyword2: "Nogi",
     chef: "Sakai",
     title: "Akasaka",
-    note: "Walk from Nogi Shrine and Akasaka Ōji Inari to Hikawa, Harry Potter Exit 3B, Toyokawa Inari, and Hie Shrine, then dinner at Sakai at La Rochelle.",
-    summary: "The goal is the Akasaka walk from Nogi Shrine to Hie Shrine. Bonus is Harry Potter Exit 3B, the café, and Mahou Dokoro. Look for the red torii at Hie, then dinner with Sakai at La Rochelle Sanno.\nFOOD: Harry Potter Café if you stop, dinner at La Rochelle Sanno.",
+    note: "Walk from Nogi Shrine and Akasaka Ōji Inari to Hikawa, Harry Potter Exit 3B, Toyokawa Inari, and Hie Shrine, then booked dinner at Sakai at La Rochelle at 7:00 PM.",
+    summary: "The goal is the Akasaka walk from Nogi Shrine to Hie Shrine. Bonus is Harry Potter Exit 3B, the café, and Mahou Dokoro. Look for the red torii at Hie, then booked dinner with Sakai at La Rochelle Sanno at 7:00 PM.\nFOOD: Harry Potter Café if you stop, booked dinner at La Rochelle Sanno at 7:00 PM.",
     stops: [
       {
         time: "1",
@@ -1609,11 +1609,11 @@ export const days2027 = [
           "Akasaka — striking red torii staircase up the hill. Short walk from Tameike-Sanno / Kokkai-gijomae before dinner at Sakai.",
       },
       {
-        time: "Dinner",
-        title: "La Rochelle Sanno",
+        time: "7:00 PM",
+        title: "La Rochelle Sanno — booked",
         kind: "food",
         detail:
-          "Iron Chef Hiroyuki Sakai. Tokyu Capitol Tower 1F, 2-10-3 Nagatacho — the entrance faces the street, not the hotel lobby. Tameike-Sanno Exit 5 (Ginza or Namboku) or Kokkai-gijidomae Exit 5 (Marunouchi or Chiyoda). Dinner from 18:00, last order 20:00. Closed Monday and Tuesday except national holidays, so this Saturday is an open night. The February calendar is not posted yet. Standard Seasonal Dinner ¥16,500. Drinks about ¥1,800. Service ¥1,830 (10%). About ¥20,130. Reservations open 60 days ahead. Not booked yet. Call 03-3500-1031.",
+          "Booked Saturday Feb 13 at 7:00 PM. Iron Chef Hiroyuki Sakai. Tokyu Capitol Tower 1F, 2-10-3 Nagatacho — the entrance faces the street, not the hotel lobby. Tameike-Sanno Exit 5 (Ginza or Namboku) or Kokkai-gijidomae Exit 5 (Marunouchi or Chiyoda). Dinner from 18:00, last order 20:00. Closed Monday and Tuesday except national holidays, so this Saturday is an open night. The February calendar is not posted yet. Standard Seasonal Dinner ¥16,500. Drinks about ¥1,800. Service ¥1,830 (10%). About ¥20,130. Reservations open 60 days ahead. Call 03-3500-1031.",
       },
     ],
   },

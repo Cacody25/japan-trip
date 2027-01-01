@@ -1307,7 +1307,7 @@ export const tokyo2027Places = [
     days: [FEB13],
     lat: 35.6737,
     lng: 139.74,
-    note: "Tokyu Capitol Tower 1F, 2-10-3 Nagatacho.",
+    note: "Tokyu Capitol Tower 1F, 2-10-3 Nagatacho. Booked Saturday Feb 13 at 7:00 PM.",
   }),
   place({
     id: "le-shiner",
