@@ -12,6 +12,7 @@ export const GOAL_180 = {
 // Calories and the bike ride were not logged that day.
 // Dec 29, 2026: 195.8 lb and the bodyweight set. Bike was not logged.
 // Dec 30, 2026: 193 lb. No bodyweight set and no bike.
+// Dec 31, 2026: 192.8 lb. No bodyweight set and no bike.
 export const GOAL_SEED = {
   "2026-12-28": {
     weight: 196,
@@ -29,6 +30,13 @@ export const GOAL_SEED = {
   },
   "2026-12-30": {
     weight: 193,
+    calories: null,
+    circuit: false,
+    bike30: false,
+    bikeBonus: 0,
+  },
+  "2026-12-31": {
+    weight: 192.8,
     calories: null,
     circuit: false,
     bike30: false,
