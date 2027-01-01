@@ -998,8 +998,8 @@ export const days2027 = [
     keyword: "Fushimi",
     keyword2: "Kiyomizu",
     title: "Kyoto",
-    note: "Wednesday. Check out of Osaka Teikoku Hotel, train to Kyoto, drop bags and lunch, then Fushimi Inari, Higashiyama, and a Gion evening walk. Heian-jingu moved to Friday morning.",
-    summary: "The goal is the Kyoto south-to-east spine: Fushimi Inari, then Kiyomizu-dera and the walk through Matsubara, Sannenzaka, Yasaka Pagoda, Ninenzaka, and Yasaka. Bonus is the Gion evening walk via Hanamikoji, with an optional Pontocho loop. Look for the torii path, the wooden stage, and clearing Yasaka before dusk, about 17:25–17:28.\nFOOD: Lunch after dropping bags, then dinner TBD. No restaurant is named.",
+    note: "Wednesday. Check out of Osaka Teikoku Hotel, train to Kyoto, drop bags and lunch, then Fushimi Inari, Nintendo Museum in Uji, Higashiyama, and a Gion evening walk. Heian-jingu moved to Friday morning. Nintendo Museum needs a timed ticket bought in advance; this plan does not say one is booked.",
+    summary: "The goal is the Kyoto south-to-east spine: Fushimi Inari, then Kiyomizu-dera and the walk through Matsubara, Sannenzaka, Yasaka Pagoda, Ninenzaka, and Yasaka. Bonus is Nintendo Museum in Uji after Fushimi, then the Gion evening walk via Hanamikoji, with an optional Pontocho loop. Look for the torii path, the wooden stage, and Yasaka lanterns after dusk; Nintendo Museum needs a timed ticket bought in advance, and this plan does not say one is booked.\nFOOD: Lunch after dropping bags, then dinner TBD. No restaurant is named.",
     stops: [
       {
         time: "Morning",
@@ -1020,31 +1020,45 @@ export const days2027 = [
         title: "Fushimi Inari Taisha",
         kind: "sight",
         detail:
-          "68 Fukakusa Yabunouchicho, Fushimi-ku. The grounds and the torii path are open 24 hours, and entry is free. JR Inari Station is beside the shrine. Keihan Fushimi-Inari is about 5 minutes east. If arrival is after 13:00, skip the upper climb and go on to Higashiyama.",
+          "68 Fukakusa Yabunouchicho, Fushimi-ku. The grounds and the torii path are open 24 hours, and entry is free. JR Inari Station is beside the shrine. Keihan Fushimi-Inari is about 5 minutes east. If arrival is after 13:00, skip the upper climb and go on toward Uji.",
       },
       {
-        time: "14:00–14:45",
-        title: "Transit buffer to Higashiyama",
+        time: "14:00–14:30",
+        title: "Train to Nintendo Museum",
         kind: "train",
         detail:
-          "JR or Keihan from Fushimi, then a walk or taxi into Higashiyama. This buffer keeps Kiyomizu-dera at 14:45.",
+          "From Fushimi Inari, JR Inari Station is beside the shrine. Take the JR Nara Line south to JR Ogura, then walk about 8 minutes from the north exit. Nintendo Museum asks visitors to use public transportation and not to arrive by taxi.",
       },
       {
-        time: "14:45–16:00",
+        time: "14:30–16:30",
+        title: "Nintendo Museum",
+        kind: "sight",
+        detail:
+          "Nintendo Museum (ニンテンドーミュージアム), 56 Kaguraden, Ogura-cho, Uji-shi, Kyoto 611-0042. Hours 10:00–20:00. Closed Tuesdays, and closed Wednesday when Tuesday is a national holiday. This Wednesday is a regular open day. Tickets are for a specific date and time and must be bought in advance on the official ticketing site; they are not sold at the museum. Adult ticket ¥3,300. This plan does not say a ticket is booked. Bring a passport; that is the accepted ID for non-Japanese nationals. The café and shop are inside and open only to ticket holders. https://museum.nintendo.com/en/index.html",
+      },
+      {
+        time: "16:30–17:15",
+        title: "Transit to Higashiyama",
+        kind: "train",
+        detail:
+          "From JR Ogura, take the JR Nara Line back toward Kyoto, then a walk or taxi into Higashiyama. This buffer puts Kiyomizu-dera at 17:15, before the 18:00 close.",
+      },
+      {
+        time: "17:15–18:00",
         title: "Kiyomizu-dera",
         kind: "sight",
         detail:
-          "1-294 Kiyomizu, Higashiyama-ku. Opens at 06:00 and closes at 18:00 outside the night-viewing dates. Adults ¥500 at the gate. The wooden stage looks over the city. Include Otowa Waterfall and Tainai Meguri if time allows.",
-      },
-      {
-        time: "16:00–17:30",
-        title: "Matsubara, Sannenzaka, Yasaka Pagoda, Ninenzaka, and Yasaka Shrine",
-        kind: "sight",
-        detail:
-          "Walk Matsubara Street as a pass-through, then Sannenzaka, a quick photo stop at Yasaka Pagoda, Ninenzaka, and Yasaka Shrine, 625 Gionmachi Kitagawa, Higashiyama-ku, at the east end of Shijo. Aim to clear this walk before dusk. Early-February sunset is about 17:25–17:28. The shrine grounds are open 24 hours, and entry is free. The lanterns are lit at dusk.",
+          "1-294 Kiyomizu, Higashiyama-ku. Opens at 06:00 and closes at 18:00 outside the night-viewing dates. Adults ¥500 at the gate. The wooden stage looks over the city. This window is shorter than the earlier afternoon slot, so keep Otowa Waterfall and Tainai Meguri only if time allows before close.",
       },
       {
         time: "18:00+",
+        title: "Matsubara, Sannenzaka, Yasaka Pagoda, Ninenzaka, and Yasaka Shrine",
+        kind: "sight",
+        detail:
+          "Walk Matsubara Street as a pass-through, then Sannenzaka, a quick photo stop at Yasaka Pagoda, Ninenzaka, and Yasaka Shrine, 625 Gionmachi Kitagawa, Higashiyama-ku, at the east end of Shijo. This walk now starts after Kiyomizu-dera closes. Early-February sunset is about 17:25–17:28, so the lanes are after dusk. The shrine grounds are open 24 hours, and entry is free. The lanterns are lit at dusk.",
+      },
+      {
+        time: "After Yasaka",
         title: "Gion evening walk",
         kind: "sight",
         detail:

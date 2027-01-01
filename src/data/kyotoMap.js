@@ -39,6 +39,16 @@ export const kyotoPlaces = [
     note: "68 Fukakusa Yabunouchicho. Grounds and the torii path are open 24 hours. JR Inari Station is beside the shrine.",
   }),
   place({
+    id: "nintendo-museum",
+    name: "Nintendo Museum",
+    area: "Uji",
+    kind: "sight",
+    days: [FEB3],
+    lat: 34.8928,
+    lng: 135.78417,
+    note: "56 Kaguraden, Ogura-cho, Uji-shi. JR Nara Line from Inari to JR Ogura, then about 8 minutes from the north exit. Hours 10:00–20:00. Timed ticket required in advance; this plan does not say one is booked. Feb 3 after Fushimi Inari.",
+  }),
+  place({
     id: "heian-jingu",
     name: "Heian-jingu",
     area: "Okazaki",
