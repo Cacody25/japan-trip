@@ -615,7 +615,7 @@ export const days2027 = [
     title: "Universal Studios",
     reserved: ["Universal Studios Japan — ticket booked"],
     note: "Park day. Harry Potter first, then the coasters and Super Nintendo World.",
-    summary: "The goal is Universal Studios Japan, starting with Super Nintendo World at rope drop. Bonus stops are The Flying Dinosaur, Harry Potter and the Forbidden Journey, the other coasters, and the shows. Look for Mine-Cart Madness and Mario Kart first, then Forbidden Journey in the midday rush.\nFOOD: Early lunch at Kinopio's Café or Three Broomsticks, then park snacks.",
+    summary: "The goal is Universal Studios Japan, starting with Super Nintendo World at rope drop. Bonus stops are The Flying Dinosaur, Harry Potter and the Forbidden Journey, the other coasters, and the shows. Look for Mine-Cart Madness and Mario Kart first, then Forbidden Journey in the midday rush.\nFOOD: Early lunch at Kinopio's Café or Three Broomsticks, then park snacks. After the park, dinner at Yakiniku King Namba HIPS, then Dotonbori.",
     mapImage: "usj-park-map.jpg",
     mapImageAlt: "Universal Studios Japan park map",
     stops: [
@@ -739,6 +739,36 @@ export const days2027 = [
         kind: "note",
         items: [
           "Timed Entry & Express: Super Nintendo World access and peak rides move fast; grab an Area Timed Entry eTicket in the USJ app as soon as you scan in (or bundle via Express Pass if your schedule is tight).",
+        ],
+      },
+      {
+        time: "Dinner",
+        title: "Yakiniku King Namba HIPS",
+        kind: "food",
+        detail:
+          "After Universal. namBa HIPS 7F, 1-chōme-8-16 Namba, Chuo Ward. About 12–15 min walk west from the Airbnb. https://www.airbnb.com.sg/osaka-japan/stays Open until 11:00 PM. Aim to arrive or book for 8:15 PM or 8:30 PM.",
+        items: [
+          "King Course (きんぐコース) — ¥4,158 tax included. 100 mins total. Last order at 80 mins.",
+          "Water is free. Optional Soft Drink Bar: +¥429.",
+          "Tabletop touchscreen tablet, English available, plus express delivery lane.",
+          "Order 2–3 plates at a time and avoid leftovers.",
+          "Thin beef/wagyu: light sear 10–20 sec per side, keep pink inside.",
+          "Pork/chicken/offal: cook all the way through on the outer edges.",
+          "Tap Change Grill Net (網交換) on the tablet when the grate chars.",
+          "Top cuts to tap first: King Kalbi (きんぐカルビ), 23cm Dragon Harami (ドラゴンハラミ), Garlic Butter Soy Sauce Thick Harami, Seared Sukiyaki Kalbi (炙りすき焼カルビ).",
+          "Reset sides: Kimchi, crisp cabbage, or lettuce wraps (sanchu).",
+        ],
+      },
+      {
+        time: "10:00 PM",
+        title: "Dotonbori, Hozenji, and late bars",
+        kind: "sight",
+        detail: "Post-dinner wander, about 10:00 PM – 11:00 PM.",
+        items: [
+          "Dotonbori Canal and Ebisubashi Bridge — right outside Namba HIPS for neon lights.",
+          "Hozenji Yokocho — 1 block south of Dotonbori, quiet lantern-lit stone alley.",
+          "Optional: Milk Bar, record bar — 1-6-23-4F Higashishinsaibashi. Open until 12:00 AM. ¥1,000 cover. 4 min from Airbnb. https://tabelog.com/en/osaka/A2701/A270201/27103546/",
+          "Optional: bird/56 — 1-6-18 Namba. Open until 2:00 AM. 7 min from Airbnb. https://www.tripadvisor.com/Restaurant_Review-g14134988-d9965327-Reviews-Bird_56-Namba_Chuo_Osaka_Osaka_Prefecture_Kinki.html",
         ],
       },
     ],
