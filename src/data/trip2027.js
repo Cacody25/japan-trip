@@ -1008,8 +1008,8 @@ export const days2027 = [
     keyword: "Fushimi",
     keyword2: "Kiyomizu",
     title: "Kyoto",
-    note: "Wednesday. South-to-east spine: train from Osaka, drop bags and lunch, then Fushimi Inari, Higashiyama, and Gion. Heian-jingu is optional.",
-    summary: "The goal is the Kyoto south-to-east spine: Fushimi Inari, then Kiyomizu-dera and the walk to Yasaka. Bonus is Heian-jingu if energy permits, plus Gion dinner. Look for the torii path, the wooden stage, and finishing the Yasaka walk before dusk.\nFOOD: Lunch after dropping bags, then Gion dinner. No restaurant is named.",
+    note: "Wednesday. Check out of Osaka Teikoku Hotel, train to Kyoto, drop bags and lunch, then Fushimi Inari, Higashiyama, and a Gion evening walk. Heian-jingu moved to Friday morning.",
+    summary: "The goal is the Kyoto south-to-east spine: Fushimi Inari, then Kiyomizu-dera and the walk through Matsubara, Sannenzaka, Yasaka Pagoda, Ninenzaka, and Yasaka. Bonus is the Gion evening walk via Hanamikoji, with an optional Pontocho loop. Look for the torii path, the wooden stage, and clearing Yasaka before dusk, about 17:25–17:28.\nFOOD: Lunch after dropping bags, then dinner TBD. No restaurant is named.",
     stops: [
       {
         time: "Morning",
@@ -1023,7 +1023,7 @@ export const days2027 = [
         title: "Drop bags and lunch",
         kind: "rest",
         detail:
-          "Drop bags at the Kyoto hotel or in coin lockers, then have lunch. No Kyoto hotel is named in this plan.",
+          "Drop bags at the Kyoto hotel or in coin lockers, then have lunch. No restaurant is named. No Kyoto hotel is named in this plan.",
       },
       {
         time: "12:30–14:00",
@@ -1044,121 +1044,120 @@ export const days2027 = [
         title: "Kiyomizu-dera",
         kind: "sight",
         detail:
-          "1-294 Kiyomizu, Higashiyama-ku. Opens at 06:00 and closes at 18:00 outside the night-viewing dates. Adults ¥500 at the gate. The wooden stage looks over the city.",
+          "1-294 Kiyomizu, Higashiyama-ku. Opens at 06:00 and closes at 18:00 outside the night-viewing dates. Adults ¥500 at the gate. The wooden stage looks over the city. Include Otowa Waterfall and Tainai Meguri if time allows.",
       },
       {
         time: "16:00–17:30",
-        title: "Sannenzaka, Ninenzaka, and Yasaka Shrine",
+        title: "Matsubara, Sannenzaka, Yasaka Pagoda, Ninenzaka, and Yasaka Shrine",
         kind: "sight",
         detail:
-          "Walk downhill from Kiyomizu-dera through Sannenzaka and Ninenzaka toward Yasaka Shrine, 625 Gionmachi Kitagawa, Higashiyama-ku, at the east end of Shijo. Finish this walk before dusk, about 17:25. The shrine grounds are open 24 hours, and entry is free. The lanterns are lit at dusk.",
+          "Walk Matsubara Street as a pass-through, then Sannenzaka, a quick photo stop at Yasaka Pagoda, Ninenzaka, and Yasaka Shrine, 625 Gionmachi Kitagawa, Higashiyama-ku, at the east end of Shijo. Aim to clear this walk before dusk. Early-February sunset is about 17:25–17:28. The shrine grounds are open 24 hours, and entry is free. The lanterns are lit at dusk.",
       },
       {
         time: "18:00+",
-        title: "Gion dinner and evening walk",
-        kind: "food",
-        detail:
-          "Dinner and a walk in Gion. Stay in Kyoto tonight. No hotel is named in this plan.",
-      },
-      {
-        time: "Optional",
-        title: "Heian-jingu Shrine",
+        title: "Gion evening walk",
         kind: "sight",
         detail:
-          "Optional if energy permits. Better suited as a quick detour on Friday morning before the Nozomi. 97 Okazaki Nishitennocho, Sakyo-ku. From November through the end of February the shrine closes at 17:00. The garden reception ends at 16:30. This stop is the shrine grounds.",
+          "Evening walk in Gion via Hanamikoji Street. Respect geiko and maiko restrictions: do not stop, follow, touch, or photograph them without permission, and stay off private roads. Optional Pontocho Alley loop. Dinner TBD. No restaurant is named. Stay in Kyoto tonight. No hotel is named in this plan.",
       },
     ],
   },
   {
     date: "2027-02-04",
     city: "Kyoto",
-    keyword: "Kinkaku",
-    keyword2: "Bamboo",
-    title: "Kawaramachi",
-    note: "Thursday. Kawaramachi TCG circuit, then taxi to Kinkaku-ji and Arashiyama Bamboo Grove. Stay in Kyoto.",
-    summary: "The goal is the Kawaramachi circuit, then Kinkaku-ji and Arashiyama Bamboo Grove. Bonus is SURUGA-YA Kyoto Teramachi after Nishiki, plus the card shops. Look for pre-owned figures, books, and retro goods, then fading light on the bamboo path.\nFOOD: Nishiki Market for lunch and grazing. No dinner restaurant is named.",
+    keyword: "Arashiyama",
+    keyword2: "Kinkaku",
+    title: "Arashiyama",
+    note: "Thursday. Morning Arashiyama Bamboo Grove, then Kinkaku-ji, then the Kawaramachi TCG and hobby run. Stay in Kyoto. Late-night ramen after 18:30; verify hours before walking.",
+    summary: "The goal is morning Arashiyama Bamboo Grove, then Kinkaku-ji, then the Kawaramachi shops. Bonus is SURUGA-YA Kyoto Teramachi, Treca Capital, CARD MIXX, and magi, with coffee and arcade time after. Look for morning canopy light on the bamboo path, an unrushed Golden Pavilion visit, and magi closer to its 14:00 open.\nFOOD: Konbini chicken katsu on the way to Arashiyama. Nishiki Market is a walk-through with no sit-down meal. Late-night ramen after 18:30; Ichiran or a nearby backup is an example only, and Kyoto branch hours need a check before walking.",
     stops: [
       {
-        time: "10:00–10:45",
-        title: "Pokémon Center KYOTO",
-        kind: "shop",
-        detail:
-          "Kyoto Economy Center SUINA Muromachi 2F, 78 Higashi-iru Hakoyahokomachi, Muromachi, Shijo-dori. Hankyu Karasuma Exit 26 connects to the building. Subway Shijo Station is the other way in. Official hours Monday–Sunday 10:00–20:00. This Thursday is an open day. https://shop.pokemon.co.jp/en/shop/pokemoncenter-kyoto/",
-      },
-      {
-        time: "11:00–12:00",
-        title: "Nishiki Market",
-        kind: "food",
-        detail:
-          "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Lunch and grazing. The market has no closing day as a whole; each shop sets its own hours. The official FAQ notes that many shops close on Wednesday. This day is Thursday. The market asks visitors not to walk and eat. https://www.kyoto-nishiki.or.jp/en/contact/",
-      },
-      {
-        time: "After Nishiki",
-        title: "SURUGA-YA Kyoto Teramachi Store",
-        kind: "shop",
-        detail:
-          "Cowboy Bebop merch hunt. Teramachi Shopping Arcade, 534-2 Ebisunocho, Shimogyo-ku. Pre-owned figures, books, and retro goods. This Thursday is a weekday, so hours are 12:00–22:00. About 3 minutes from Hankyu Kawaramachi. Nishiki ends between Takakura and Teramachi, so this is the next arcade over. 075-361-5553.",
-      },
-      {
-        time: "12:00–12:40",
-        title: "Treca Capital EDION 6F",
-        kind: "tcg",
-        detail:
-          "EDION Kyoto Kawaramachi 6F, 68 Higashi-iru Shincho, Kawaramachi, Shijo-dori. Hankyu Kyoto-Kawaramachi Exit 2 connects to the store. Weekdays 10:30–21:00. About 80 duel seats, plus new packs, singles, and buyback.",
-      },
-      {
-        time: "12:45–13:20",
-        title: "TCG SHOP CARD MIXX KYOTO",
-        kind: "tcg",
-        detail:
-          "Shinkyogoku-dori, 520-1 Higashigawacho, Nakagyo-ku, just south of Takoyakushi. About 3–4 minutes from Hankyu Kyoto-Kawaramachi Exit 9. The plan uses a 12:00 open. Pokémon and One Piece boxes, singles, and PSA cards.",
-      },
-      {
-        time: "13:25–13:50",
-        title: "magi Kawaramachi 5F",
-        kind: "tcg",
-        detail:
-          "Kawaramachi New Tokyo Building 5F, 391 Yoneya-cho, Kawaramachi-dori, Shijo-agaru. About 1 minute from Hankyu Kyoto-Kawaramachi. Daily 14:00–19:30, so this slot starts before the listed open. Pokémon, Yu-Gi-Oh!, and One Piece. No duel space. If magi runs late, Kinkaku-ji is the first stop to drop.",
-      },
-      {
-        time: "13:50–14:15",
-        title: "Coffee and arcade buffer",
-        kind: "rest",
-        detail: "Stay around Kawaramachi after the card shops, then take the taxi north.",
-      },
-      {
-        time: "14:15–15:00",
-        title: "Taxi north to Kinkaku-ji",
-        kind: "train",
-        detail: "Take a taxi north from Kawaramachi to Kinkaku-ji. This slot is a 45-minute traffic buffer.",
-      },
-      {
-        time: "15:00–15:45",
-        title: "Kinkaku-ji",
-        kind: "sight",
-        detail:
-          "Rokuon-ji, 1 Kinkakuji-cho, Kita-ku. Hours 9:00–17:00, open all year. Hours may change for special exhibitions. General admission ¥500. City buses stop at Kinkakuji-michi. If magi runs late, drop this stop first. https://www.shokoku-ji.jp/en/kinkakuji/access/",
-      },
-      {
-        time: "15:45–16:30",
-        title: "Taxi west to Arashiyama Bamboo Grove",
+        time: "07:45–08:30",
+        title: "Taxi or transit to Arashiyama",
         kind: "train",
         detail:
-          "Take a taxi west from Kinkaku-ji to Arashiyama Bamboo Grove. This slot is a 45-minute traffic buffer. If Kinkaku-ji was dropped, leave from Kawaramachi instead.",
+          "Leave early to beat commuter congestion. Grab a konbini chicken katsu item beforehand for on-the-go fuel. No konbini is named.",
       },
       {
-        time: "16:30–17:30",
+        time: "08:30–09:30",
         title: "Arashiyama Bamboo Grove",
         kind: "nature",
         detail:
-          "竹林の小径, Sagatenryuji Susukinobabacho, Ukyo-ku. The path runs about 400 meters from Nonomiya Shrine past the north gate of Tenryu-ji toward Okochi Sanso. This window is fading light and dusk. JR Saga-Arashiyama is about a 13-minute walk, Randen Arashiyama about 10 minutes, and Hankyu Arashiyama about 21 minutes. The Kyoto City tourism page does not list hours. https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=2683",
+          "竹林の小径, Sagatenryuji Susukinobabacho, Ukyo-ku. The path runs about 400 meters from Nonomiya Shrine past the north gate of Tenryu-ji toward Okochi Sanso. This morning window is for peak canopy light and lower crowds before tour groups stack up. JR Saga-Arashiyama is about a 13-minute walk, Randen Arashiyama about 10 minutes, and Hankyu Arashiyama about 21 minutes. The Kyoto City tourism page does not list hours. https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=2683",
       },
       {
-        time: "Evening",
-        title: "Night in Kyoto",
-        kind: "rest",
+        time: "09:30–10:05",
+        title: "Taxi to Kinkaku-ji",
+        kind: "train",
+        detail: "Cross-town hop north and east from Arashiyama to Kinkaku-ji while traffic is still manageable.",
+      },
+      {
+        time: "10:05–10:55",
+        title: "Kinkaku-ji",
+        kind: "sight",
         detail:
-          "Stay in Kyoto. No hotel is named in this plan. Tomorrow's train to Tokyo leaves from Kyoto Station.",
+          "Rokuon-ji, 1 Kinkakuji-cho, Kita-ku. Hours 9:00–17:00, open all year. Hours may change for special exhibitions. General admission ¥500. City buses stop at Kinkakuji-michi. This morning visit is unrushed, with no pressure from the 17:00 close. https://www.shokoku-ji.jp/en/kinkakuji/access/",
+      },
+      {
+        time: "10:55–11:40",
+        title: "Taxi or transit to Kawaramachi",
+        kind: "train",
+        detail: "Head back downtown from Kinkaku-ji with a real cushion before the afternoon hobby run.",
+      },
+      {
+        time: "11:40–12:25",
+        title: "Pokémon Center KYOTO",
+        kind: "shop",
+        detail:
+          "Kyoto Economy Center SUINA Muromachi 2F, 78 Higashi-iru Hakoyahokomachi, Muromachi, Shijo-dori. Hankyu Karasuma Exit 26 connects to the building. Subway Shijo Station is the other way in. Official hours Monday–Sunday 10:00–20:00. This Thursday is an open day. Plenty of time to browse without clock-watching. https://shop.pokemon.co.jp/en/shop/pokemoncenter-kyoto/",
+      },
+      {
+        time: "12:25–13:05",
+        title: "Nishiki Market walk-through",
+        kind: "food",
+        detail:
+          "Nishikikoji-dori, one block north of Shijo, between Takakura and Teramachi. Quick pass-through for atmosphere. Skip sit-down meals. The market has no closing day as a whole; each shop sets its own hours. The official FAQ notes that many shops close on Wednesday. This day is Thursday. The market asks visitors not to walk and eat. https://www.kyoto-nishiki.or.jp/en/contact/",
+      },
+      {
+        time: "13:05–15:30",
+        title: "SURUGA-YA Kyoto Teramachi Store",
+        kind: "shop",
+        detail:
+          "Kawaramachi TCG and hobby run. Cowboy Bebop merch hunt. Teramachi Shopping Arcade, 534-2 Ebisunocho, Shimogyo-ku. Pre-owned figures, books, and retro goods. This Thursday is a weekday, so hours are 12:00–22:00. About 3 minutes from Hankyu Kawaramachi. Nishiki ends between Takakura and Teramachi, so this is the next arcade over. 075-361-5553.",
+      },
+      {
+        time: "13:05–15:30",
+        title: "Treca Capital EDION 6F",
+        kind: "tcg",
+        detail:
+          "Kawaramachi TCG and hobby run. EDION Kyoto Kawaramachi 6F, 68 Higashi-iru Shincho, Kawaramachi, Shijo-dori. Hankyu Kyoto-Kawaramachi Exit 2 connects to the store. Weekdays 10:30–21:00. About 80 duel seats, plus new packs, singles, and buyback.",
+      },
+      {
+        time: "13:05–15:30",
+        title: "TCG SHOP CARD MIXX KYOTO",
+        kind: "tcg",
+        detail:
+          "Kawaramachi TCG and hobby run. Shinkyogoku-dori, 520-1 Higashigawacho, Nakagyo-ku, just south of Takoyakushi. About 3–4 minutes from Hankyu Kyoto-Kawaramachi Exit 9. The plan uses a 12:00 open. Pokémon and One Piece boxes, singles, and PSA cards.",
+      },
+      {
+        time: "13:05–15:30",
+        title: "magi Kawaramachi 5F",
+        kind: "tcg",
+        detail:
+          "Kawaramachi TCG and hobby run. Kawaramachi New Tokyo Building 5F, 391 Yoneya-cho, Kawaramachi-dori, Shijo-agaru. About 1 minute from Hankyu Kyoto-Kawaramachi. Daily 14:00–19:30. This window is closer to that 14:00 open, so do not burn the buffer waiting. Do the other shops first if magi is still closed. Pokémon, Yu-Gi-Oh!, and One Piece. No duel space.",
+      },
+      {
+        time: "15:30–16:30",
+        title: "Coffee and arcade buffer",
+        kind: "rest",
+        detail: "Extra breathing room before evening, and margin if any shop line runs long.",
+      },
+      {
+        time: "18:30+",
+        title: "Late-night ramen",
+        kind: "food",
+        detail:
+          "After dark. Verify Kyoto branch hours before walking. Ichiran or a nearby backup is an example only, and this stop is not booked. Official Ichiran pages currently list Kyoto Kawaramachi, 598 Uraderacho, Nakagyo-ku, Monday–Thursday 9:00–22:00 with last order 21:45, and Kyoto Karasuma, Muse 389 2F, daily 10:00–22:00 with last order 21:45. Hours can change. Stay in Kyoto tonight. No hotel is named in this plan. Tomorrow's train to Tokyo leaves from Kyoto Station. https://ichiran.com/shop/kinki/kyoto-kawaramachi/",
       },
     ],
   },
@@ -1168,8 +1167,8 @@ export const days2027 = [
     keyword: "Tokyo",
     title: "Back to Tokyo",
     reserved: ["APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline"],
-    note: "Friday. Breakfast and a wander in Kyoto, optional Heian-jingu, then the Nozomi from Kyoto Station to Tokyo. Tokyo stay starts today.",
-    summary: "The goal is the Nozomi from Kyoto Station back to Tokyo. Bonus is breakfast, a short wander, and optional Heian-jingu. Look for a departure that leaves about 2 hours 15 minutes for the ride, then the Tokyo stay starts.\nFOOD: Breakfast in Kyoto. No shop is named, and no dinner is planned.",
+    note: "Friday. Breakfast and a short wander in Kyoto. Spillover options, picked by train time: Kodai-ji, Nene no Michi, Ishibe-koji, and Heian-jingu. Then the Nozomi from Kyoto Station to Tokyo. Tokyo stay starts today.",
+    summary: "The goal is the Nozomi from Kyoto Station back to Tokyo. Bonus is breakfast, a short wander, and spillover options picked by train time: Kodai-ji, Nene no Michi, Ishibe-koji, and Heian-jingu. Look for a departure that leaves about 2 hours 15 minutes for the ride, then the Tokyo stay starts.\nFOOD: Breakfast in Kyoto. No shop is named, and no dinner is planned.",
     stops: [
       {
         time: "Morning",
@@ -1179,10 +1178,29 @@ export const days2027 = [
       },
       {
         time: "Optional",
+        title: "Kodai-ji Temple",
+        kind: "sight",
+        detail:
+          "Spillover option. Pick by train time. 526 Shimogawara-cho, Kodaiji, Higashiyama-ku. Hours 9:00–17:00, gates close at 17:30, last entry 17:00. Adults ¥800. https://www.kodaiji.com/e_fee.html",
+      },
+      {
+        time: "Optional",
+        title: "Nene no Michi",
+        kind: "sight",
+        detail: "Spillover option. Pick by train time. Stone lane near Kodai-ji in Higashiyama.",
+      },
+      {
+        time: "Optional",
+        title: "Ishibe-koji",
+        kind: "sight",
+        detail: "Spillover option. Pick by train time. Alley in Higashiyama.",
+      },
+      {
+        time: "Optional",
         title: "Heian-jingu Shrine",
         kind: "sight",
         detail:
-          "Optional quick detour this morning before the Nozomi. 97 Okazaki Nishitennocho, Sakyo-ku. From November through the end of February the shrine closes at 17:00. The garden reception ends at 16:30. This stop is the shrine grounds.",
+          "Spillover option, moved here from Wednesday. Pick by train time. 97 Okazaki Nishitennocho, Sakyo-ku. From November through the end of February the shrine closes at 17:00. The garden reception ends at 16:30. This stop is the shrine grounds.",
       },
       {
         time: "Day",

@@ -87,7 +87,7 @@ export const tokyo2027Places = [
     days: [FEB5],
     lat: 34.985444,
     lng: 135.757778,
-    note: "Breakfast and a wander in Kyoto, optional Heian-jingu, then the Nozomi to Tokyo.",
+    note: "Breakfast and a wander in Kyoto, spillover options picked by train time including Heian-jingu, then the Nozomi to Tokyo.",
   }),
   place({
     id: "meiji",
