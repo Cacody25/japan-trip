@@ -1111,7 +1111,7 @@ export const tokyo2027Places = [
     days: [FEB11],
     lat: 35.6736,
     lng: 139.7597,
-    note: "Tokyo Midtown Hibiya 3F. Dinner 17:30–21:00.",
+    note: "Tokyo Midtown Hibiya 3F. Booked Thursday Feb 11 at 7:00 PM for 1 person. Dinner 17:30–21:00.",
   }),
   place({
     id: "kaminarimon",
