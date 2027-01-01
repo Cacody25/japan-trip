@@ -9,6 +9,7 @@ import Goal180 from "@/pages/Goal180";
 import Days from "@/pages/Days";
 import Food from "@/pages/Food";
 import Food2027 from "@/pages/Food2027";
+import Info2027 from "@/pages/Info2027";
 import MomAndPop from "@/pages/MomAndPop";
 import JazzCafes from "@/pages/JazzCafes";
 import Bars from "@/pages/Bars";
@@ -17,13 +18,15 @@ import Halloween from "@/pages/Halloween";
 import Gifts from "@/pages/Gifts";
 import Entry from "@/pages/Entry";
 import Intro from "@/pages/Intro";
-import CheckIn from "@/pages/CheckIn";
+import MeetUp from "@/pages/MeetUp";
 import Notes from "@/pages/Notes";
 import Translate from "@/pages/Translate";
 import Table from "@/pages/Table";
 import Watches from "@/pages/Watches";
 import MapPage from "@/pages/MapPage";
 import OsakaMapPage from "@/pages/OsakaMapPage";
+import KyotoMapPage from "@/pages/KyotoMapPage";
+import TokyoMap2027Page from "@/pages/TokyoMap2027Page";
 
 const baseUrl = import.meta.env.BASE_URL ?? "/";
 const basename = baseUrl === "/" ? undefined : baseUrl.replace(/\/$/, "");
@@ -41,6 +44,7 @@ function App() {
           <Route path="/days" element={<Days />} />
           <Route path="/food" element={<Food />} />
           <Route path="/food-2027" element={<Food2027 />} />
+          <Route path="/info" element={<Info2027 />} />
           <Route path="/mom-and-pop" element={<MomAndPop />} />
           <Route path="/jazz-cafes" element={<JazzCafes />} />
           <Route path="/bars" element={<Bars />} />
@@ -49,9 +53,12 @@ function App() {
           <Route path="/gifts" element={<Gifts />} />
           <Route path="/entry" element={<Entry />} />
           <Route path="/intro" element={<Intro />} />
-          <Route path="/check-in" element={<CheckIn />} />
+          <Route path="/meet-up" element={<MeetUp />} />
+          <Route path="/check-in" element={<Navigate to="/meet-up" replace />} />
           <Route path="/map" element={<MapPage />} />
           <Route path="/map-osaka" element={<OsakaMapPage />} />
+          <Route path="/map-kyoto" element={<KyotoMapPage />} />
+          <Route path="/map-tokyo" element={<TokyoMap2027Page />} />
           <Route path="/notes" element={<Notes />} />
           <Route path="/translate" element={<Translate />} />
           <Route path="/table" element={<Table />} />

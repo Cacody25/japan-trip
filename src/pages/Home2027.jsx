@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   cityTone,
@@ -8,10 +8,20 @@ import {
   trip2027,
   tripMonthCells,
 } from "@/data/trip2027";
+import { dayMapForDate } from "@/data/dayMaps";
 import TripSwitch from "@/components/TripSwitch";
 import StopRow from "@/components/StopRow";
-import GyozaIcon from "@/components/GyozaIcon";
+import InfoIcon from "@/components/InfoIcon";
+import MapsMenu from "@/components/MapsMenu";
+import PlaceMap from "@/components/map/PlaceMap";
+import ZoomableImage from "@/components/map/ZoomableImage";
 import { cn } from "@/lib/utils";
+
+const MAP_APPS = [
+  { to: "/map-osaka", label: "Osaka", color: "#8FB0EA" },
+  { to: "/map-kyoto", label: "Kyoto", color: "#7DCEA0" },
+  { to: "/map-tokyo", label: "Tokyo", color: "#E4573D" },
+];
 
 const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
 const MONTHS = [
@@ -124,6 +134,7 @@ export default function Home2027() {
   const [now, setNow] = useState(() => new Date());
   const day = daysByDate[selected];
   const tone = day ? cityTone[day.city] : null;
+  const dayMap = useMemo(() => (day ? dayMapForDate(day.date) : null), [day]);
 
   useEffect(() => {
     const tick = () => setNow(new Date());
@@ -164,23 +175,23 @@ export default function Home2027() {
           </div>
           <p className="mt-5 text-[10px] uppercase tracking-[0.28em] text-gold/85">{trip2027.year}</p>
           <div className="mt-2 grid grid-cols-[62px_1fr_62px] items-center gap-2">
-            <Link to="/food-2027" aria-label="Food!" className="group flex flex-col items-center gap-1.5">
+            <Link to="/info" aria-label="Info" className="group flex flex-col items-center gap-1.5">
               <span
                 className="relative flex h-[62px] w-[62px] items-center justify-center overflow-hidden rounded-[16px] shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition-transform duration-200 group-active:scale-90"
-                style={{ backgroundColor: "#E4573D" }}
+                style={{ backgroundColor: "#4C7FD1" }}
               >
                 <span className="absolute inset-0 bg-gradient-to-b from-white/25 to-black/35" />
-                <GyozaIcon className="relative h-7 w-7 text-white drop-shadow" strokeWidth={1.7} />
+                <InfoIcon className="relative h-7 w-7 text-[28px] text-white drop-shadow" />
               </span>
               <span className="max-w-[72px] truncate text-center text-[11px] font-medium leading-tight text-foreground/95">
-                Food!
+                Info
               </span>
             </Link>
             <div>
               <h1 className="font-display text-[40px] leading-none text-foreground">{trip2027.name}</h1>
               <p className="mt-2 text-[13px] text-muted-foreground">{trip2027.range}</p>
             </div>
-            <span aria-hidden="true" />
+            <MapsMenu maps={MAP_APPS} align="end" />
           </div>
         </header>
 
@@ -229,12 +240,53 @@ export default function Home2027() {
               {day.note || "One word for this day goes here. Shibuya, Disney, whatever the idea is."}
             </p>
             {day.summary ? (
-              <p className="mt-4 text-[14px] leading-relaxed text-foreground/90">{day.summary}</p>
+              <p className="mt-4 whitespace-pre-line text-[14px] leading-relaxed text-foreground/90">{day.summary}</p>
+            ) : null}
+            {day.planStops?.length ? (
+              <div className="mt-6">
+                {day.planStops.map((stop) => (
+                  <StopRow key={`${day.date}-plan-${stop.title}`} stop={stop} />
+                ))}
+              </div>
+            ) : null}
+            {day.mapImage ? (
+              <div className="mt-5">
+                <p className="mb-3 text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Park map</p>
+                <ZoomableImage
+                  src={`${import.meta.env.BASE_URL}${String(day.mapImage).replace(/^\//, "")}`}
+                  alt={day.mapImageAlt || day.title || "Park map"}
+                />
+              </div>
+            ) : dayMap?.places?.length ? (
+              <div className="mt-5">
+                <div className="mb-3 flex items-center justify-between gap-3">
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Where you are heading</p>
+                  <Link to={dayMap.mapTo} className="text-[11px] uppercase tracking-[0.16em] text-gold">
+                    {dayMap.mapLabel}
+                  </Link>
+                </div>
+                <PlaceMap places={dayMap.places} center={dayMap.center} compact />
+              </div>
             ) : null}
             {day.stops?.length ? (
               <div className="mt-6">
                 {day.stops.map((stop) => (
                   <StopRow key={`${day.date}-${stop.title}`} stop={stop} />
+                ))}
+              </div>
+            ) : null}
+            {day.listImage ? (
+              <img
+                src={`${import.meta.env.BASE_URL}${String(day.listImage).replace(/^\//, "")}`}
+                alt={day.listImageAlt || day.title || "Day map"}
+                className="mt-2 h-auto w-full rounded-[18px]"
+                decoding="async"
+              />
+            ) : null}
+            {day.listStops?.length ? (
+              <div className="mt-6">
+                {day.listStops.map((stop) => (
+                  <StopRow key={`${day.date}-list-${stop.title}`} stop={stop} />
                 ))}
               </div>
             ) : null}

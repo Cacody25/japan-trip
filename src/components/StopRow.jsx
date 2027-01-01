@@ -48,7 +48,7 @@ export default function StopRow({ stop }) {
             <img
               src={`${import.meta.env.BASE_URL}${String(stop.image).replace(/^\//, "")}`}
               alt={stop.imageAlt || stop.title}
-              className="h-auto w-[168px] max-w-full"
+              className={stop.imageClassName || "h-auto w-[168px] max-w-full"}
               decoding="async"
             />
           </div>

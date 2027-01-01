@@ -6,9 +6,6 @@ const JAN30 = "2027-01-30";
 const JAN31 = "2027-01-31";
 const FEB1 = "2027-02-01";
 const FEB2 = "2027-02-02";
-const FEB3 = "2027-02-03";
-const FEB4 = "2027-02-04";
-const FEB5 = "2027-02-05";
 
 const whenFor = {
   [JAN29]: "Jan 29",
@@ -16,9 +13,6 @@ const whenFor = {
   [JAN31]: "Jan 31",
   [FEB1]: "Feb 1",
   [FEB2]: "Feb 2",
-  [FEB3]: "Feb 3",
-  [FEB4]: "Feb 4",
-  [FEB5]: "Feb 5",
 };
 
 function place(entry) {
@@ -37,9 +31,6 @@ export const osakaDayOptions = [
   { value: JAN31, label: "Jan 31" },
   { value: FEB1, label: "Feb 1" },
   { value: FEB2, label: "Feb 2" },
-  { value: FEB3, label: "Feb 3" },
-  { value: FEB4, label: "Feb 4" },
-  { value: FEB5, label: "Feb 5" },
 ];
 
 export const osakaPlaces = [
@@ -52,6 +43,16 @@ export const osakaPlaces = [
     lat: 34.70285,
     lng: 135.49615,
     note: "LUCUA South 13F, 3-1-1 Umeda. About 5 minutes from JR Osaka. 10:00–20:00.",
+  }),
+  place({
+    id: "mugiwara-umeda",
+    name: "One Piece Mugiwara Store (Umeda)",
+    area: "Umeda",
+    kind: "shop",
+    days: [FEB1],
+    lat: 34.70295,
+    lng: 135.49605,
+    note: "LUCUA SOUTH 13F, 3-1-1 Umeda. Same floor as Pokémon Center OSAKA. Official hours 10:00–20:00.",
   }),
   place({
     id: "gundam-head",
@@ -112,6 +113,16 @@ export const osakaPlaces = [
     lat: 34.66778,
     lng: 135.50304,
     note: "1-2-3 Namba. About 9 minutes south of the hotel. Daily 12:00–22:00.",
+  }),
+  place({
+    id: "shiko",
+    name: "Shikō (司光)",
+    area: "Sennichimae",
+    kind: "shop",
+    days: [JAN29],
+    lat: 34.667896,
+    lng: 135.503074,
+    note: "1-2-1 Namba. Tobacco shop next door to MAGIC PLANET. Monday–Saturday 10:00–22:00, Sunday 10:00–21:30. Ask for The Peace tin; listings do not confirm stock. Tobacco is cash only.",
   }),
   place({
     id: "mint-daimaru",
@@ -208,10 +219,20 @@ export const osakaPlaces = [
     name: "Osaka Castle",
     area: "Osaka Castle",
     kind: "sight",
-    days: [FEB4],
+    days: [JAN31],
     lat: 34.6873,
     lng: 135.5262,
-    note: "Park and keep. About 18 minutes on foot from Tanimachi 4-chome. Keep 9:00–18:00. Nishinomaru Garden 9:00–16:30 in February.",
+    note: "Sunday morning, before Den Den Town. About 18 minutes on foot from Tanimachi 4-chome. Keep 9:00–18:00. Nishinomaru Garden 9:00–16:30 in February, closed Mondays.",
+  }),
+  place({
+    id: "nishinomaru",
+    name: "Nishinomaru Garden",
+    area: "Osaka Castle",
+    kind: "sight",
+    days: [JAN31],
+    lat: 34.6857368,
+    lng: 135.5241532,
+    note: "West side of Osaka Castle Park. February hours 9:00–16:30, last entry 16:00. Closed Mondays, so this Sunday is open. Adult ¥300.",
   }),
   place({
     id: "usj",
@@ -502,6 +523,26 @@ export const osakaPlaces = [
     lat: 34.6642,
     lng: 135.5042,
     note: "2-1-3 Namba-naka, Kawai Building. Singles, supplies, and retro. Weekdays 12:00–20:00, Saturday 11:00–20:00, Sunday 11:00–19:00.",
+  }),
+  place({
+    id: "surugaya-nipponbashi",
+    name: "SURUGA-YA Osaka Nipponbashi Main Building",
+    area: "Nipponbashi",
+    kind: "shop",
+    days: [JAN31],
+    lat: 34.6602,
+    lng: 135.50571,
+    note: "4-11-3 Nipponbashi. Multi-floor secondhand anime: figures, clear files, and Yoko Kanno / Seatbelts CDs. Daily 10:00–21:00.",
+  }),
+  place({
+    id: "mandarake-grand-chaos",
+    name: "Mandarake Grand Chaos",
+    area: "Nipponbashi",
+    kind: "shop",
+    days: [JAN31],
+    lat: 34.65916,
+    lng: 135.50548,
+    note: "4-12-6 Nipponbashi. Older Sunrise titles, figures, manga and art books, out-of-print goods. Daily 12:00–20:00.",
   }),
   place({
     id: "yasaka",

@@ -1,24 +1,54 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Home as HomeIcon } from "lucide-react";
-import { appIcons } from "@/data/apps";
+import { Home as HomeIcon, Map as MapIcon } from "lucide-react";
+import { appIcons, maps2026 } from "@/data/apps";
 import GyozaIcon from "@/components/GyozaIcon";
+import InfoIcon from "@/components/InfoIcon";
 
 const apps2027 = [
   {
-    to: "/food-2027",
-    label: "Food!",
-    Icon: GyozaIcon,
+    to: "/map-tokyo",
+    label: "Tokyo",
+    Icon: MapIcon,
     color: "#E4573D",
   },
+  {
+    to: "/map-osaka",
+    label: "Osaka",
+    Icon: MapIcon,
+    color: "#8FB0EA",
+  },
+  {
+    to: "/map-kyoto",
+    label: "Kyoto",
+    Icon: MapIcon,
+    color: "#7DCEA0",
+  },
+  {
+    to: "/info",
+    label: "Info",
+    Icon: InfoIcon,
+    color: "#4C7FD1",
+  },
 ];
+
+const food2027App = {
+  to: "/food-2027",
+  label: "Chains!",
+  Icon: GyozaIcon,
+  color: "#E4573D",
+};
 
 export default function AppDock() {
   const { pathname } = useLocation();
   if (pathname === "/" || pathname === "/2026" || pathname === "/185" || pathname === "/180") return null;
 
   const current2027 = apps2027.find((app) => app.to === pathname);
-  const current = current2027 ?? appIcons.find((app) => app.to === pathname);
+  const current =
+    current2027 ??
+    (pathname === food2027App.to ? food2027App : null) ??
+    maps2026.find((app) => app.to === pathname) ??
+    appIcons.find((app) => app.to === pathname);
   const homeTo = current2027 ? "/" : "/2026";
   const homeLabel = current2027 ? "Japan 2.0" : "Japan 2026";
 

@@ -6,7 +6,7 @@ import {
   Wine,
   Zap,
   Package,
-  Camera,
+  Users,
   NotebookPen,
   Languages,
   Watch,
@@ -16,8 +16,7 @@ import {
   Map as MapIcon,
 } from "lucide-react";
 
-// Order is the home-screen layout: Map first, Days second.
-export const appIcons = [
+export const maps2026 = [
   {
     to: "/map",
     label: "Tokyo",
@@ -30,6 +29,10 @@ export const appIcons = [
     Icon: MapIcon,
     color: "#8FB0EA",
   },
+];
+
+// Order is the home-screen layout: Maps first, then these apps.
+export const appIcons = [
   {
     to: "/days",
     label: "Days",
@@ -50,7 +53,7 @@ export const appIcons = [
   },
   {
     to: "/food",
-    label: "Food!",
+    label: "Backup!",
     Icon: Utensils,
     color: "#E4573D",
   },
@@ -85,9 +88,9 @@ export const appIcons = [
     color: "#F07A28",
   },
   {
-    to: "/check-in",
-    label: "Check In!",
-    Icon: Camera,
+    to: "/meet-up",
+    label: "Meet up!",
+    Icon: Users,
     color: "#7EC8C3",
   },
   {
@@ -117,6 +120,5 @@ export const appIcons = [
 ];
 
 export const dockApps = appIcons.filter(
-  (app) =>
-    app.to === "/map" || app.to === "/map-osaka" || app.to === "/days" || app.to === "/intro" || app.to === "/poke",
+  (app) => app.to === "/days" || app.to === "/intro" || app.to === "/poke",
 );

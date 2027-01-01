@@ -2,7 +2,7 @@ import React from "react";
 import { QrCode } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 
-const qrSrc = `${import.meta.env.BASE_URL}visit-japan-web-qr.png`;
+const qrSrc = `${import.meta.env.BASE_URL}japan-entry-qr.png`;
 
 export default function Entry() {
   return (
@@ -14,7 +14,26 @@ export default function Entry() {
       />
 
       <div className="px-5 pt-8 md:px-8">
-        <section className="mx-auto max-w-[420px] rounded-[28px] border border-white/[0.07] bg-card/60 p-6">
+        <section>
+          <p className="text-[15px] leading-relaxed text-foreground">
+            This is the QR code to enter Japan.
+          </p>
+          <p className="mt-2 text-[15px] leading-relaxed text-foreground">
+            Updated for arrival on January 28, 2027.
+          </p>
+          <div className="mt-4 rounded-3xl bg-white p-5">
+            <img
+              src={qrSrc}
+              alt="QR code to enter Japan"
+              width={493}
+              height={474}
+              className="mx-auto h-auto w-full max-w-[340px] [image-rendering:pixelated]"
+              decoding="async"
+            />
+          </div>
+        </section>
+
+        <section className="mx-auto mt-8 max-w-[420px] rounded-[28px] border border-white/[0.07] bg-card/60 p-6">
           <div className="flex items-start gap-3.5">
             <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.03]">
               <QrCode className="h-3.5 w-3.5 text-gold" strokeWidth={1.6} />
@@ -26,17 +45,6 @@ export default function Entry() {
                 Visit Japan Web registration for immigration and customs. Hold the phone steady at the scanner.
               </p>
             </div>
-          </div>
-
-          <div className="mt-6 rounded-2xl bg-white p-5">
-            <img
-              src={qrSrc}
-              alt="Visit Japan Web entry QR code"
-              width={300}
-              height={300}
-              className="mx-auto h-auto w-full max-w-[280px]"
-              decoding="async"
-            />
           </div>
 
           <ol className="mt-6 space-y-2.5 border-t border-white/[0.06] pt-5 text-[12.5px] leading-relaxed text-muted-foreground">

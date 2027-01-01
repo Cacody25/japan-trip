@@ -10,11 +10,35 @@ export const GOAL_180 = {
 
 // Recovered from this machine's tracker storage for Dec 28, 2026.
 // Calories and the bike ride were not logged that day.
+// Dec 29, 2026: 195.8 lb and the bodyweight set. Bike was not logged.
+// Dec 30, 2026: 193 lb. No bodyweight set and no bike.
+// Dec 31, 2026: 192.8 lb. No bodyweight set and no bike.
 export const GOAL_SEED = {
   "2026-12-28": {
     weight: 196,
     calories: null,
     circuit: true,
+    bike30: false,
+    bikeBonus: 0,
+  },
+  "2026-12-29": {
+    weight: 195.8,
+    calories: null,
+    circuit: true,
+    bike30: false,
+    bikeBonus: 0,
+  },
+  "2026-12-30": {
+    weight: 193,
+    calories: null,
+    circuit: false,
+    bike30: false,
+    bikeBonus: 0,
+  },
+  "2026-12-31": {
+    weight: 192.8,
+    calories: null,
+    circuit: false,
     bike30: false,
     bikeBonus: 0,
   },

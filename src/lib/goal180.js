@@ -50,8 +50,12 @@ export function loadGoalLog() {
   const stored = readStoredLog();
   const days = {};
   for (const iso of GOAL_DAYS) {
-    if (stored && Object.prototype.hasOwnProperty.call(stored, iso)) {
-      days[iso] = normalizeDay(stored[iso]);
+    const hasStoredDay = Boolean(stored && Object.prototype.hasOwnProperty.call(stored, iso));
+    const storedDay = hasStoredDay ? normalizeDay(stored[iso]) : null;
+    // A saved day with a real check-in wins. An empty saved day does not block the seed,
+    // so a phone that already opened the tracker still picks up a newly seeded weigh-in.
+    if (storedDay && (dayHasEntry(storedDay) || !GOAL_SEED[iso])) {
+      days[iso] = storedDay;
     } else if (GOAL_SEED[iso]) {
       days[iso] = normalizeDay(GOAL_SEED[iso]);
     }
@@ -75,8 +79,12 @@ export function dayHasEntry(day) {
   return day.weight != null || day.calories != null || day.circuit || day.bike30 || day.bikeBonus > 0;
 }
 
+export function workoutDone(day) {
+  return Boolean(day.circuit || day.bike30);
+}
+
 export function dayComplete(day) {
-  return day.weight != null && day.calories != null && day.circuit && day.bike30;
+  return day.weight != null && day.calories != null && workoutDone(day);
 }
 
 export function latestWeight(log, throughIso) {
@@ -124,15 +132,8 @@ export function makeUpDays(log, today) {
   return GOAL_DAYS.filter((iso) => {
     if (iso >= today || !inGoalRange(iso)) return false;
     const day = getDay(log, iso);
-    return !day.circuit || !day.bike30;
-  }).map((iso) => {
-    const day = getDay(log, iso);
-    return {
-      iso,
-      circuit: !day.circuit,
-      bike: !day.bike30,
-    };
-  });
+    return !workoutDone(day);
+  }).map((iso) => ({ iso }));
 }
 
 export function calorieAverage(log) {

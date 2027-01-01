@@ -6,19 +6,22 @@ import { PLACE_KINDS } from "@/data/mapPlaces";
 const TOKYO = { lat: 35.6812, lng: 139.7671 };
 
 // Dark, low-saturation map style that matches the app's theme.
+// Hide Google's default POI marks, transit stations, and road labels.
+// Cody's trip pins stay on the map as Marker overlays.
 const MAP_STYLE = [
   { elementType: "geometry", stylers: [{ color: "#1a1d24" }] },
   { elementType: "labels.text.stroke", stylers: [{ color: "#1a1d24" }] },
   { elementType: "labels.text.fill", stylers: [{ color: "#8b93a7" }] },
   { featureType: "administrative.locality", elementType: "labels.text.fill", stylers: [{ color: "#c4cbd9" }] },
-  { featureType: "poi", elementType: "labels.text.fill", stylers: [{ color: "#8b93a7" }] },
-  { featureType: "poi.park", elementType: "geometry", stylers: [{ color: "#222831" }] },
+  { featureType: "poi", stylers: [{ visibility: "off" }] },
+  { featureType: "poi.park", elementType: "geometry", stylers: [{ visibility: "on" }, { color: "#222831" }] },
   { featureType: "road", elementType: "geometry", stylers: [{ color: "#2a2f3a" }] },
   { featureType: "road", elementType: "labels", stylers: [{ visibility: "off" }] },
   { featureType: "road.highway", elementType: "geometry", stylers: [{ color: "#353c4a" }] },
   { featureType: "road.highway", elementType: "labels", stylers: [{ visibility: "off" }] },
   { featureType: "road.highway", elementType: "labels.icon", stylers: [{ visibility: "off" }] },
-  { featureType: "transit", elementType: "geometry", stylers: [{ color: "#2a2f3a" }] },
+  { featureType: "transit", stylers: [{ visibility: "off" }] },
+  { featureType: "transit.station", stylers: [{ visibility: "off" }] },
   { featureType: "water", elementType: "geometry", stylers: [{ color: "#0e1419" }] },
   { featureType: "water", elementType: "labels.text.fill", stylers: [{ color: "#5a6678" }] },
 ];
@@ -71,7 +74,7 @@ function buildContent(place) {
   </div>`;
 }
 
-export default function PlaceMap({ places, center = TOKYO }) {
+export default function PlaceMap({ places, center = TOKYO, compact = false }) {
   const containerRef = useRef(null);
   const mapRef = useRef(null);
   const infoRef = useRef(null);
@@ -110,6 +113,7 @@ export default function PlaceMap({ places, center = TOKYO }) {
           center,
           zoom: 11,
           styles: MAP_STYLE,
+          renderingType: g.RenderingType?.RASTER ?? "RASTER",
           scrollwheel: false,
           gestureHandling: "cooperative",
           zoomControl: false,
@@ -212,7 +216,10 @@ export default function PlaceMap({ places, center = TOKYO }) {
         </button>
       </div>
       <div className="relative z-0 overflow-hidden rounded-3xl border border-white/[0.07] bg-card/60">
-        <div ref={containerRef} className="h-[56vh] min-h-[360px] w-full md:h-[64vh]" />
+        <div
+          ref={containerRef}
+          className={compact ? "h-[240px] min-h-[220px] w-full" : "h-[56vh] min-h-[360px] w-full md:h-[64vh]"}
+        />
         {(loading || error) && (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-card/80 text-center backdrop-blur-sm">
             {loading ? (

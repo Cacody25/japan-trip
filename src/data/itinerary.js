@@ -20,8 +20,9 @@ export const days = [
         kind: "note",
         detail:
           "Open Entry on the home screen (or scroll here) and turn brightness up. Show this QR at immigration, then again at customs after baggage.",
-        image: "visit-japan-web-qr.png",
-        imageAlt: "Visit Japan Web entry QR code",
+        image: "japan-entry-qr.png",
+        imageAlt: "QR code to enter Japan",
+        imageClassName: "h-auto w-full max-w-[280px] [image-rendering:pixelated]",
       },
       { time: "5:00 PM", title: "Land in Tokyo", kind: "transit", detail: "Touch down and clear immigration with the Visit Japan Web QR." },
       {
