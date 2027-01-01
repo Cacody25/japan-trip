@@ -1238,7 +1238,7 @@ export const tokyo2027Places = [
     days: [FEB12],
     lat: 35.6797,
     lng: 139.7395,
-    note: "Zenkoku Ryokan Kaikan 5F/6F, 2-5-5 Hirakawacho.",
+    note: "Zenkoku Ryokan Kaikan 5F/6F, 2-5-5 Hirakawacho. Booked Friday Feb 12 at 7:00 PM.",
   }),
   place({
     id: "nogi",
