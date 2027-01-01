@@ -11,6 +11,7 @@ import {
 import { dayMapForDate } from "@/data/dayMaps";
 import TripSwitch from "@/components/TripSwitch";
 import StopRow from "@/components/StopRow";
+import ReservedBanner from "@/components/ReservedBanner";
 import InfoIcon from "@/components/InfoIcon";
 import MapsMenu from "@/components/MapsMenu";
 import PlaceMap from "@/components/map/PlaceMap";
@@ -233,6 +234,7 @@ export default function Home2027() {
                 {day.city}
               </p>
             </div>
+            <ReservedBanner items={day.reserved} />
             <h2 className="mt-3 font-display text-[32px] leading-none text-foreground">
               {day.title || day.keyword || "Open"}
             </h2>

@@ -206,6 +206,7 @@ export const days = [
     dateLabel: "Nov 2",
     city: "Tokyo",
     title: "Imperial Palace, Ginza & Akihabara",
+    reserved: ["Hibiya Rokusantei — booked at 6:30 PM"],
     blurb: "Old Tokyo, luxury retail, then deep otaku hunting.",
     accent: "#4FA3A5",
     stops: [
@@ -362,6 +363,7 @@ export const days = [
     dateLabel: "Nov 4",
     city: "Tokyo",
     title: "Tokyo DisneySea",
+    reserved: ["Tokyo DisneySea — ticket booked"],
     blurb: "Ticket is booked — full day at the park. The Shinjuku walk and Ikebukuro stay as backups.",
     accent: "#B47FD8",
     stops: [
@@ -438,6 +440,7 @@ export const days = [
     dateLabel: "Nov 5",
     city: "Tokyo",
     title: "Ueno, Asakusa & Skytree Town",
+    reserved: ["COIN LUCK Tokyo — booked at 12:30"],
     blurb: "Quieter Yanaka first, then temples, market food and knives — classic east side (Ginza Line links Ueno ↔ Asakusa).",
     accent: "#7FB069",
     stops: [
@@ -577,6 +580,7 @@ export const days = [
     dateLabel: "Nov 7",
     city: "Tokyo",
     title: "Free Day & Fine Dining",
+    reserved: ["La Rochelle Sanno — booked ahead"],
     blurb: "Iron Chef Sakai — French-Japanese, booked ahead.",
     accent: "#C9A24A",
     stops: [
