@@ -613,6 +613,7 @@ export const days2027 = [
     city: "Osaka",
     keyword: "USJ",
     title: "Universal Studios",
+    reserved: ["Universal Studios Japan — ticket booked"],
     note: "Park day. Harry Potter first, then the coasters and Super Nintendo World.",
     summary: "The goal is Universal Studios Japan, starting with Super Nintendo World at rope drop. Bonus stops are The Flying Dinosaur, Harry Potter and the Forbidden Journey, the other coasters, and the shows. Look for Mine-Cart Madness and Mario Kart first, then Forbidden Journey in the midday rush.\nFOOD: Early lunch at Kinopio's Café or Three Broomsticks, then park snacks.",
     mapImage: "usj-park-map.jpg",
@@ -657,7 +658,7 @@ export const days2027 = [
         title: "Universal Studios Japan",
         kind: "sight",
         detail:
-          "2-1-33 Sakurajima, Konohana-ku. From Osaka Station, take the JR Loop Line to Nishikujo, then the Yumesaki Line one stop to Universal City. The entrance is a short walk from the station. Super Nintendo World is an area inside the park, not a separate ticket. A Studio Pass gets you into the park. On a busy day you also need an Area Timed Entry from the official app after you are inside, or an Express Pass that includes the area. Park hours change by date, so check the schedule when you buy the ticket.",
+          "2-1-33 Sakurajima, Konohana-ku. From Osaka Station, take the JR Loop Line to Nishikujo, then the Yumesaki Line one stop to Universal City. The entrance is a short walk from the station. Super Nintendo World is an area inside the park, not a separate ticket. A Studio Pass gets you into the park. On a busy day you also need an Area Timed Entry from the official app after you are inside, or an Express Pass that includes the area. Park hours change by date, so check the schedule for the booked ticket.",
       },
       {
         time: "Start here",
