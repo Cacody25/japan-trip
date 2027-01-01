@@ -1,5 +1,6 @@
 import React from "react";
 import StopRow from "@/components/StopRow";
+import ReservedBanner from "@/components/ReservedBanner";
 
 export default function DayCard({ day }) {
   return (
@@ -16,6 +17,7 @@ export default function DayCard({ day }) {
             </span>
             <span className="text-[10px] uppercase tracking-[0.24em] text-muted-foreground">{day.city}</span>
           </div>
+          <ReservedBanner items={day.reserved} />
           <p className="mt-5 text-[10.5px] uppercase tracking-[0.26em] text-gold md:mt-4">
             {day.weekday} · {day.dateLabel}
           </p>

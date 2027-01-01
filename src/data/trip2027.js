@@ -19,6 +19,7 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Fly",
     title: "Fly out",
+    reserved: ["ZIPAIR — booking #EDCE2E"],
     note: "Fly out Wednesday. You land Thursday night.",
     summary: "The goal is flying out Wednesday and landing Thursday night. There are no bonus stops on this travel day. Look for the Shinjuku landing plan the next night.\nFOOD: No planned food stop. This is the fly-out day.",
     stops: [],
@@ -28,6 +29,7 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Shinjuku",
     title: "Shinjuku",
+    reserved: ["APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Klook"],
     note: "Landing night. Sushiro, then the shrine walk.",
     summary: "The goal is a small landing night in Shinjuku. Dinner at Sushiro Shinjuku Higashiguchi is the bonus, then the Hanazono Shrine walk, and Kagaya Shinjuku for The Peace tin cigarette. Look for the vermilion gate behind Golden Gai. Kagaya closes at 19:00.\nFOOD: Dinner is Sushiro Shinjuku Higashiguchi.",
     stops: [
@@ -65,6 +67,7 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Todoroki",
     title: "Meiji & Shibuya",
+    reserved: ["APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline"],
     note: "Meiji Shrine, then the Shibuya walk. Todoroki Valley is the forest hop from this Shibuya day.",
     summary: "The goal is Meiji Shrine, Yoyogi Park, Harajuku, and the Shibuya walk. Bonus stops are Todoroki Valley, the record walk, and the optional Shimokitazawa hop. Look for Tower Records vinyl, the scramble, and Saturday-only Discland Jaro.\nFOOD: Harajuku street food — Le Shiner, Totti Candy Factory, Marion Crêpes. If hungry, TsuruTonTan or Hirokatsu. No dinner restaurant is named.",
     stops: [
@@ -177,6 +180,10 @@ export const days2027 = [
     keyword2: "Myojin",
     chef: "Michiba",
     title: "Akihabara",
+    reserved: [
+      "APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline",
+      "Hibiya Rokusantei — booked at 7:00 PM for 1 person",
+    ],
     note: "Koishikawa Korakuen in the morning, Akihabara through the afternoon, then Kanda Myojin. Dinner is Michiba at Hibiya Rokusantei, booked at 7:00 PM for 1 person.",
     summary: "The goal is Koishikawa Korakuen in the morning, then Akihabara. Mandarake Complex is already on the afternoon hunt, with Kanda Myojin after. Look for vintage mecha figures, art books, and soundtrack CDs on the upper floors, then booked dinner with Michiba at Hibiya Rokusantei at 7:00 PM for 1 person.\nFOOD: Sasamaki Kenuki Sushi if they have not sold out, Dashiya if nearby, booked dinner at Hibiya Rokusantei at 7:00 PM for 1 person.",
     stops: [
@@ -242,6 +249,7 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Odaiba",
     title: "Toyosu / Tsukiji & Odaiba",
+    reserved: ["APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline"],
     note: "Market breakfast by the bay, then a waterfront day. Toyosu Market is closed this Sunday.",
     summary: "The goal is a bay day from Tsukiji to Odaiba, because Toyosu Market is closed this Sunday. Bonus stops are teamLab Planets, the Unicorn Gundam, and Tokyo Tower at night. Look for open Tsukiji counters, and skip Nomura and New Myondon because they close Sunday.\nFOOD: Tsukiji Outer Market breakfast. Nomura and New Myondon are closed this Sunday, so no dinner restaurant is planned.",
     stops: [
@@ -308,6 +316,10 @@ export const days2027 = [
     keyword: "Asakusa",
     chef: "Chen",
     title: "Tokyo on foot",
+    reserved: [
+      "APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline",
+      "Akasaka Shisen Hanten — booked at 7:00 PM",
+    ],
     note: "Cody's 12-stop walk, about 7.6 km, from Kaminarimon to Yanaka Ginza. Dinner is Chen at Shisen Hanten, booked at 7:00 PM.",
     summary: "The goal is Cody's walk from Kaminarimon to Yanaka Ginza. The bonus is the numbered stops through Asakusa, Ueno, and Yanaka. Look for Nakamise, Senso-ji, and booked dinner with Chen at Shisen Hanten at 7:00 PM.\nFOOD: Nakamise and Ameyoko snacks on the walk, booked dinner at Akasaka Shisen Hanten at 7:00 PM.",
     image: "tokyo-on-foot.jpg",
@@ -1155,6 +1167,7 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Tokyo",
     title: "Back to Tokyo",
+    reserved: ["APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline"],
     note: "Friday. Breakfast and a wander in Kyoto, optional Heian-jingu, then the Nozomi from Kyoto Station to Tokyo. Tokyo stay starts today.",
     summary: "The goal is the Nozomi from Kyoto Station back to Tokyo. Bonus is breakfast, a short wander, and optional Heian-jingu. Look for a departure that leaves about 2 hours 15 minutes for the ride, then the Tokyo stay starts.\nFOOD: Breakfast in Kyoto. No shop is named, and no dinner is planned.",
     stops: [
@@ -1185,6 +1198,7 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Fuji",
     title: "Mount Fuji",
+    reserved: ["APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline"],
     note: "Winter day trip from Shinjuku. Chureito Pagoda, the Fujiyoshida streets, then Kawaguchiko, Tenku no Torii, Oishi Park, and the Lawson.",
     summary: "The goal is the Mount Fuji day trip from Shinjuku. Bonus stops are Gekkouji 7-Eleven, Honcho Street, Kanadorii Torii, Tenku no Torii, Oishi Park, and the Lawson. Look for the pagoda view in the morning and the Fuji shot from the Lawson pavement.\nFOOD: Lunch at Kawaguchiko Station, optional Gekkouji 7-Eleven, and Lawson Kawaguchiko Ekimae. No dinner restaurant is named.",
     stops: [
@@ -1266,6 +1280,10 @@ export const days2027 = [
     keyword: "Setagaya",
     chef: "Kobe",
     title: "Setagaya walk",
+    reserved: [
+      "APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline",
+      "Cantina degli Amici — booked at 7:00 PM",
+    ],
     note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici, booked at 7:00 PM. Hours are not posted, so confirm before you go.",
     summary: "The goal is the Setagaya walk from Gotokuji through Shimokitazawa. Bonus stops are Sky Carrot and Sangenjaya Sankaku Chitai. Look for Totoro cream puffs, Disk Union, and booked dinner at Cantina degli Amici at 7:00 PM.\nFOOD: Shiro-Hige's cream puffs, lunch at Rojiura Curry SAMURAI, booked dinner at Cantina degli Amici at 7:00 PM.",
     stops: [
@@ -1332,6 +1350,7 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Yokohama",
     title: "Yokohama",
+    reserved: ["APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline"],
     note: "Pokémon Center Yokohama first, then Surugaya Yokohama. MINT is on the same 7th floor. magi, Card Box, and Full Comp are across the station on the West Exit side, then Minato Mirai and the waterfront. Toreca Top is closed this Monday.",
     summary: "The goal is Pokémon Center Yokohama, then Surugaya Yokohama. Bonus stops are MINT, magi, Card Box, Full Comp, and the Minato Mirai waterfront. Look for Surugaya one floor below the Center, and skip Toreca Top because it is closed Monday.\nFOOD: Yokohama Chinatown is on the waterfront list. No dinner restaurant is named.",
     stops: [
@@ -1558,6 +1577,10 @@ export const days2027 = [
     keyword2: "Nogi",
     chef: "Sakai",
     title: "Akasaka",
+    reserved: [
+      "APA Hotel Higashi Shinjuku Kabukicho Higashi — booked through Priceline",
+      "La Rochelle Sanno — booked at 7:00 PM",
+    ],
     note: "Walk from Nogi Shrine and Akasaka Ōji Inari to Hikawa, Harry Potter Exit 3B, Toyokawa Inari, and Hie Shrine, then booked dinner at Sakai at La Rochelle at 7:00 PM.",
     summary: "The goal is the Akasaka walk from Nogi Shrine to Hie Shrine. Bonus is Harry Potter Exit 3B, the café, and Mahou Dokoro. Look for the red torii at Hie, then booked dinner with Sakai at La Rochelle Sanno at 7:00 PM.\nFOOD: Harry Potter Café if you stop, booked dinner at La Rochelle Sanno at 7:00 PM.",
     stops: [
@@ -1622,6 +1645,7 @@ export const days2027 = [
     city: "Tokyo",
     keyword: "Home",
     title: "Fly home",
+    reserved: ["Hawaiian Airlines — booking #KRKXKM"],
     note: "Fly home.",
     summary: "The goal is flying home. There are no bonus stops on this last day. Look for the airport transfer and keep the morning clear.\nFOOD: No planned food stop. Fly home.",
     stops: [],

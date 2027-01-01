@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import LockStopRow from "@/components/LockStopRow";
+import ReservedBanner from "@/components/ReservedBanner";
 
 export default function LockScreen({ day, total, onClose, onPrev, onNext }) {
   const [chrome, setChrome] = useState(true);
@@ -52,6 +53,7 @@ export default function LockScreen({ day, total, onClose, onPrev, onNext }) {
           </p>
           <p className="mt-3 font-display text-[12px] uppercase tracking-[0.3em] text-white/45">{day.dateLabel} 2026</p>
           <h2 className="mt-4 max-w-[20ch] font-display text-[27px] leading-[1.22] text-white">{day.title}</h2>
+          <ReservedBanner items={day.reserved} />
         </div>
 
         <div className="mt-9 flex-1 overflow-hidden">
