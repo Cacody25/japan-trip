@@ -1266,8 +1266,8 @@ export const days2027 = [
     keyword: "Setagaya",
     chef: "Kobe",
     title: "Setagaya walk",
-    note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici. Hours are not posted, so confirm before you go.",
-    summary: "The goal is the Setagaya walk from Gotokuji through Shimokitazawa. Bonus stops are Sky Carrot and Sangenjaya Sankaku Chitai. Look for Totoro cream puffs, Disk Union, and dinner at Cantina degli Amici.\nFOOD: Shiro-Hige's cream puffs, lunch at Rojiura Curry SAMURAI, dinner at Cantina degli Amici.",
+    note: "Gotokuji, Shimokitazawa, and Sangenjaya. Dinner is Kobe at Cantina degli Amici, booked. Hours are not posted, so confirm before you go.",
+    summary: "The goal is the Setagaya walk from Gotokuji through Shimokitazawa. Bonus stops are Sky Carrot and Sangenjaya Sankaku Chitai. Look for Totoro cream puffs, Disk Union, and booked dinner at Cantina degli Amici.\nFOOD: Shiro-Hige's cream puffs, lunch at Rojiura Curry SAMURAI, booked dinner at Cantina degli Amici.",
     stops: [
       {
         time: "9:00 AM",
@@ -1316,14 +1316,14 @@ export const days2027 = [
         title: "Sangenjaya Sankaku Chitai",
         kind: "sight",
         detail:
-          "2 Chome-13-9 Sangenjaya, Setagaya City, Tokyo 154-0024. Then dinner at Cantina degli Amici.",
+          "2 Chome-13-9 Sangenjaya, Setagaya City, Tokyo 154-0024. Then booked dinner at Cantina degli Amici.",
       },
       {
         time: "Dinner",
-        title: "Cantina degli Amici Ebisu",
+        title: "Cantina degli Amici Ebisu — booked",
         kind: "food",
         detail:
-          "Chef Yohei Yoshida (吉田 洋平). He trained alongside Masahiko Kobe for about twenty years, took over as head chef of Ristorante Massa in 2019, and now leads this wine cantina in the same Ebisu room. Kobayashi Tekko Building 1F, 1-23-22 Ebisu. From JR Ebisu East Exit, walk straight on Ebisu-dori, turn left at the Ebisu 4-chome crossing, and it is on the right. One Yamanote stop from Shibuya. A la carte Italian. The shop page has no hours posted, and the previous restaurant in this room was closed on Wednesday, so confirm this Wednesday night before you go. Book at ristorantemassaclub@gmail.com. Chef's Omakase Prix Fixe ¥10,780. Non-alc about ¥1,500. Service ¥0–¥1,228. About ¥12,280–¥13,508. Not booked yet.",
+          "Chef Yohei Yoshida (吉田 洋平). He trained alongside Masahiko Kobe for about twenty years, took over as head chef of Ristorante Massa in 2019, and now leads this wine cantina in the same Ebisu room. Kobayashi Tekko Building 1F, 1-23-22 Ebisu. From JR Ebisu East Exit, walk straight on Ebisu-dori, turn left at the Ebisu 4-chome crossing, and it is on the right. One Yamanote stop from Shibuya. A la carte Italian. The shop page has no hours posted, and the previous restaurant in this room was closed on Wednesday, so confirm this Wednesday night before you go. Book at ristorantemassaclub@gmail.com. Chef's Omakase Prix Fixe ¥10,780. Non-alc about ¥1,500. Service ¥0–¥1,228. About ¥12,280–¥13,508. Booked.",
       },
     ],
   },

@@ -954,7 +954,7 @@ export const tokyo2027Places = [
     days: [FEB10],
     lat: 35.6461048,
     lng: 139.7148209,
-    note: "Kobayashi Tekko Building 1F, 1-23-22 Ebisu. Confirm Wednesday hours before you go.",
+    note: "Kobayashi Tekko Building 1F, 1-23-22 Ebisu. Booked. Confirm Wednesday hours before you go.",
   }),
   place({
     id: "korakuen",
